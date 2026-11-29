@@ -1,0 +1,133 @@
+{
+ "tipo": "semana",
+ "fecha": "2026-11-29",
+ "caption": "Valladolid no pasa de 7 grados el miércoles y Puigcerdà baja a -2 🥶🧣\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 30: máx. 23°\n☁️ Martes 1: máx. 22°\n☁️ Miércoles 2: máx. 23°\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "VALLADOLID, EN 7 GRADOS",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 97.57,
+ "guion": {
+  "intro": "Valladolid no pasa de 7 grados el miércoles. Semana casi seca, pero fría en el interior. Quédate, que al final va el mejor día y el peor.",
+  "lunes": "Mañana lunes, nubes y seco en casi toda España. En el norte, solo lloviznas en San Sebastián y 12 grados en Lugo. En el interior, Soria amanece a 0 grados y Burgos no pasa de 8, y ojo a la niebla en La Mancha y el Valle del Guadiana, con aviso amarillo. Murcia sube a 19 grados, Cádiz también, con sol, y en Tenerife, posibles lloviznas.",
+  "martes": "El martes, Puigcerdà, en Girona, amanece a 2 bajo cero, lo más frío de España. Madrid baja a 4 de mínima y vuelve la niebla a las Vegas del Guadiana, así que conduce con calma.",
+  "miercoles": "El miércoles, Valladolid se queda en 7 grados y Zaragoza en 9, aunque en Valladolid los modelos bailan de 6 a 12. En Barcelona, alguna llovizna, y Sevilla, con sol y 19 grados.",
+  "jueves": "El jueves, Valladolid amanece a 2 grados, la capital más fría de la semana, y luego sube a 13. Sevilla llega a 20, buen día para tender, y Bilbao amanece con niebla.",
+  "viernes": "El viernes, posibles chubascos flojos en Barcelona y Palma, y sol en Toledo y Zaragoza. Las Palmas, la capital más cálida, con 23 grados. Y chaqueta en Salamanca, que amanece a 2.",
+  "general": "El mejor día, el jueves, seco en casi toda España y con 20 grados en Sevilla. El peor, el miércoles, el más frío, con Valladolid en 7 y Zaragoza en 9.",
+  "cierre": "¿Bufanda o chaqueta el miércoles? Te leo. Y síguenos cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 22 s (desde el 0:10)"
+  ]
+ },
+ "primer_comentario": "¿Paraguas o chanclas mañana en tu ciudad? Escríbela y salimos de dudas 👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-11-29T19:27:41.360Z"
+     },
+     "success": true,
+     "platform_post_id": "7713677016620485921",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7713677016620485921",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 14840438,
+     "post_title": "Valladolid no pasa de 7 grados el miércoles y Puigcerdà baja a -2 🥶🧣\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 30: máx. 23°\n☁️ Martes 1: máx. 22°\n☁️ Miércoles 2: máx. 23°\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 97.567,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7713676658645141537",
+     "first_comment_posted": true,
+     "request_id": "9aaa8adf3a644bc19cda69e6dcd1aaf9",
+     "request_id_logs": "9aaa8adf3a644bc19cda69e6dcd1aaf9",
+     "job_id": "d62b9965fbff4e59a3d9e45678caa437",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-11-29T19:27:41.360Z"
+   },
+   "request_id": "9aaa8adf3a644bc19cda69e6dcd1aaf9"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "yErbCPWrW1A",
+  "url": "https://youtube.com/shorts/yErbCPWrW1A",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-11-29T19:28:58.078Z"
+   },
+   "success": true,
+   "platform_post_id": "18124946497955513",
+   "post_url": "https://www.instagram.com/reel/DgVlKjrSzoS/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 14840438,
+   "post_title": "Valladolid no pasa de 7 grados el miércoles y Puigcerdà baja a -2 🥶🧣\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 30: máx. 23°\n☁️ Martes 1: máx. 22°\n☁️ Miércoles 2: máx. 23°\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Valladolid no pasa de 7 grados el miércoles y Puigcerdà baja a -2 🥶🧣\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 30: máx. 23°\n☁️ Martes 1: máx. 22°\n☁️ Miércoles 2: máx. 23°\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 97.567,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "4e8c7a5201144449b2144cb9d8a12933",
+   "request_id_logs": "4e8c7a5201144449b2144cb9d8a12933",
+   "job_id": "29de583c0b344a11a9078cd117bc86d4",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
