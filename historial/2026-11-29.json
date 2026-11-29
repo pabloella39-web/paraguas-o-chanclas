@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-11-29",
+ "duracion": 69.4,
+ "caption": "Santander suma 17 litros hoy y Molina de Aragón amanece a 2 bajo cero ☔🥶\n\nEl tiempo en España hoy, domingo 29 de noviembre 🇪🇸\n🌧️ Lluvia en Oviedo y Santander\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 4° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Oviedo",
+ "portada_ms": 0,
+ "origen_guion": "manual",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "SANTANDER, 17 LITROS HOY",
+ "voz": "masculina",
+ "guion": {
+  "intro": "Santander suma 17 litros hoy. Lo avisamos el viernes y se cumple. No te vayas sin saber dónde hará más frío.",
+  "norte": "Gente de Santander, paraguas sí o sí esta mañana y esta tarde. Oviedo suma 9 litros y Bilbao 8, y en Galicia, olas de 3 metros.",
+  "islas": "Canarias va a otro ritmo: sol en Lanzarote y Fuerteventura y algún chubasco por la noche en Santa Cruz de Tenerife. Palma, 19 grados.",
+  "interior": "En Madrid, 13 grados y seco, aunque AEMET mantiene aviso amarillo por niebla a primera hora, también en la Mancha conquense.",
+  "mediterraneo": "En el Mediterráneo, ni una gota: Barcelona se queda en 16 grados, Valencia llega a 18 y Alicante a 19. Día de tender la colada.",
+  "sur": "Gente de Sevilla, 20 grados y nubes altas, y en Badajoz, aviso amarillo por niebla a primera hora en el Valle del Guadiana.",
+  "general": "La capital más fría, Pamplona, con 4 grados, pero Molina de Aragón, en Guadalajara, baja a 2 bajo cero. Lo más cálido, Las Palmas, con 23.",
+  "cierre": "Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas. Sigue a Paraguas o Chanclas: hoy, paraguas en el Cantábrico."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "¿Paraguas o chanclas mañana en tu ciudad? Escríbela y salimos de dudas 👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-11-29T06:28:09.519Z"
+     },
+     "success": true,
+     "platform_post_id": "7713476078274137383",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7713476078274137383",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 14160638,
+     "post_title": "Santander suma 17 litros hoy y Molina de Aragón amanece a 2 bajo cero ☔🥶\n\nEl tiempo en España hoy, domingo 29 de noviembre 🇪🇸\n🌧️ Lluvia en Oviedo y Santander\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 4° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Oviedo",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 69.4,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7713474628815112225",
+     "first_comment_posted": true,
+     "request_id": "f0a59e772d894891abed7c6a6f72f6b7",
+     "request_id_logs": "f0a59e772d894891abed7c6a6f72f6b7",
+     "job_id": "7706307f40c64b819a85eb21a83e4c87",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-11-29T06:28:09.519Z"
+   },
+   "request_id": "f0a59e772d894891abed7c6a6f72f6b7"
+  }
+ },
+ "youtube": {
+  "id": "gNbppRcEZBA",
+  "url": "https://youtube.com/shorts/gNbppRcEZBA",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-11-29T06:29:11.024Z"
+   },
+   "success": true,
+   "platform_post_id": "17981290857168740",
+   "post_url": "https://www.instagram.com/reel/DgUL9H2ywdk/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 14160638,
+   "post_title": "Santander suma 17 litros hoy y Molina de Aragón amanece a 2 bajo cero ☔🥶\n\nEl tiempo en España hoy, domingo 29 de noviembre 🇪🇸\n🌧️ Lluvia en Oviedo y Santander\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 4° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Santander suma 17 litros hoy y Molina de Aragón amanece a 2 bajo cero ☔🥶\n\nEl tiempo en España hoy, domingo 29 de noviembre 🇪🇸\n🌧️ Lluvia en Oviedo y Santander\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 4° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 69.4,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "ee341202d4254b59ade546f2dedd769a",
+   "request_id_logs": "ee341202d4254b59ade546f2dedd769a",
+   "job_id": "57b6d916e84a4b4f828a23a2df59338f",
+   "request_total_platforms": 1
+  }
+ }
+}
