@@ -57,16 +57,16 @@
  },
  "2026-11-30": {
   "min": {
-   "valor": -3.5,
+   "valor": -3.9,
    "sitio": "Puerto el Pico",
    "zona": "Ávila",
-   "hora": "2026-11-30T06:00:00+0000"
+   "hora": "2026-11-30T08:00:00+0000"
   },
   "max": {
-   "valor": 21.8,
+   "valor": 22.4,
    "sitio": "el Hierro",
    "zona": "San Cristóbal de La Laguna",
-   "hora": "2026-11-29T23:00:00+0000"
+   "hora": "2026-11-30T09:00:00+0000"
   }
  }
 }
