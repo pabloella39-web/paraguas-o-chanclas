@@ -1,18 +1,4 @@
 {
- "2026-11-26": {
-  "min": {
-   "valor": -4.2,
-   "sitio": "Aguilar de Campoo",
-   "zona": "Palencia",
-   "hora": "2026-11-26T08:00:00+0000"
-  },
-  "max": {
-   "valor": 26.0,
-   "sitio": "Vallehermoso-dama",
-   "zona": "San Cristóbal de La Laguna",
-   "hora": "2026-11-26T12:00:00+0000"
-  }
- },
  "2026-11-27": {
   "min": {
    "valor": -5.5,
@@ -67,6 +53,20 @@
    "sitio": "Fuencaliente-salinas",
    "zona": "Santa Cruz de Tenerife",
    "hora": "2026-11-30T14:00:00+0000"
+  }
+ },
+ "2026-12-01": {
+  "min": {
+   "valor": -5.0,
+   "sitio": "Barruera",
+   "zona": "Lleida",
+   "hora": "2026-12-01T05:00:00+0000"
+  },
+  "max": {
+   "valor": 22.3,
+   "sitio": "el Hierro",
+   "zona": "San Cristóbal de La Laguna",
+   "hora": "2026-11-30T23:00:00+0000"
   }
  }
 }
