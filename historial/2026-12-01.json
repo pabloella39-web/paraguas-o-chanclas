@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-01",
+ "duracion": 68.93,
+ "caption": "Granada amanece a 0 grados y por la tarde roza los 16 🥶☀️\n\nEl tiempo en España hoy, martes 1 de diciembre 🇪🇸\n🌧️ Lluvia en Palma y Las Palmas\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 0° en Granada\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Palma",
+ "portada_ms": 0,
+ "origen_guion": "manual",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "GRANADA, DE 0 A 16",
+ "voz": "femenina",
+ "guion": {
+  "intro": "En Granada, 16 grados de salto hoy. Lo que te anticipé el domingo, confirmado: vuelve la niebla. Al final, dónde hace más frío.",
+  "sur": "Gente de Granada, salís a 0 grados y por la tarde rozáis los 16: bufanda al salir y chaqueta en el brazo. Sevilla y Málaga, 19 y sol.",
+  "islas": "En Palma y Las Palmas, AEMET ve lluvia y los modelos no: como mucho, cuatro gotas. Tenerife, 24 grados.",
+  "interior": "Niebla a primera hora: aviso amarillo de AEMET en La Mancha y las Vegas del Guadiana. Madrid, de 3 a 11 grados, y Burgos se queda en 6.",
+  "mediterraneo": "Valencia, sol y 18 grados. Si eres de Barcelona, 16 grados y esta noche puede caer alguna gota.",
+  "norte": "En el norte, ni una gota: A Coruña y Vigo, 16 grados. Logroño, en 12, y Pamplona amanece a 2.",
+  "general": "Lo prometido: Santa Cruz de Tenerife, 24 grados. Granada, la capital más fría, a 0, pero Griegos, en Teruel, baja a 2 bajo cero.",
+  "cierre": "¿Cuántos grados de salto tienes hoy? Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas. Sigue a Paraguas o Chanclas."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "¿Desde qué pueblo nos ves? Te contesto con tu previsión de mañana 🌦️👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-01T06:27:28.951Z"
+     },
+     "success": true,
+     "platform_post_id": "7714218135867444513",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7714218135867444513",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 12374542,
+     "post_title": "Granada amanece a 0 grados y por la tarde roza los 16 🥶☀️\n\nEl tiempo en España hoy, martes 1 de diciembre 🇪🇸\n🌧️ Lluvia en Palma y Las Palmas\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 0° en Granada\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Palma",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 68.934,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7714217568021776417",
+     "first_comment_posted": true,
+     "request_id": "a61a16e56fe64ee4a407f72b9b5279cb",
+     "request_id_logs": "a61a16e56fe64ee4a407f72b9b5279cb",
+     "job_id": "b04d40610c8a42be83fdf8d125d67f5d",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-01T06:27:28.951Z"
+   },
+   "request_id": "a61a16e56fe64ee4a407f72b9b5279cb"
+  }
+ },
+ "youtube": {
+  "id": "Dv-1WCnltkI",
+  "url": "https://youtube.com/shorts/Dv-1WCnltkI",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-01T06:28:41.777Z"
+   },
+   "success": true,
+   "platform_post_id": "18118903187136862",
+   "post_url": "https://www.instagram.com/reel/DgZVdLEhcv4/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 12374542,
+   "post_title": "Granada amanece a 0 grados y por la tarde roza los 16 🥶☀️\n\nEl tiempo en España hoy, martes 1 de diciembre 🇪🇸\n🌧️ Lluvia en Palma y Las Palmas\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 0° en Granada\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Granada amanece a 0 grados y por la tarde roza los 16 🥶☀️\n\nEl tiempo en España hoy, martes 1 de diciembre 🇪🇸\n🌧️ Lluvia en Palma y Las Palmas\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 0° en Granada\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 68.934,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "6c30437a3aaf4f6ba90d705634b95e59",
+   "request_id_logs": "6c30437a3aaf4f6ba90d705634b95e59",
+   "job_id": "ad6af2789f094ccfad24c6c1c97cefa0",
+   "request_total_platforms": 1
+  }
+ }
+}
