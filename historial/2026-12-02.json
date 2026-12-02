@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-02",
+ "duracion": 74.07,
+ "caption": "Granada pasa hoy de 2 a 16 grados: abrigo al salir y sobra a mediodía 🧥☀️\n\nEl tiempo en España hoy, miércoles 2 de diciembre 🇪🇸\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 1° en Valladolid\n\n#eltiempo #tiempohoy #paraguasochanclas #frio #Tenerife",
+ "portada_ms": 0,
+ "origen_guion": "manual",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "GRANADA SALTA 14 GRADOS",
+ "voz": "femenina",
+ "guion": {
+  "intro": "Granada pega hoy un salto de 14 grados. Lo que te anticipé el domingo, confirmado: Valladolid en 7. Lo más frío y lo más caluroso, al final.",
+  "interior": "Mañana de bufanda en Valladolid y Salamanca, a 1 grado, y nieblas en Burgos, Ávila y el Bierzo, con aviso amarillo. Madrid, sol y 10 grados.",
+  "islas": "Para huir del frío, Canarias: Santa Cruz de Tenerife toca 24 grados. En Baleares, Palma en 18 e Ibiza con alguna gota.",
+  "norte": "Si eres de Bilbao, día de paseo por la ría: sol y 16 grados, como Santander y Oviedo. A Coruña, alguna gota por la noche.",
+  "mediterraneo": "El Mediterráneo, seco y suave: Valencia en 18 grados y Murcia, con sol, en 19. Barcelona, nubes y 16.",
+  "sur": "Y el salto del día: gente de Granada, de 2 grados al amanecer a 16 a mediodía, abrigo al salir y en la mano al comer. Sevilla, 20 con sol.",
+  "general": "Lo más caluroso, Santa Cruz de Tenerife con 24. ¿El frío? Valladolid y Salamanca, con 1, pero Cuéllar, en Segovia, baja a 3 bajo cero.",
+  "cierre": "Hoy ni paraguas ni chanclas: capas. ¿Cuántos grados sube hoy tu ciudad? Te leo. Sigue a Paraguas o Chanclas."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "☔ o 🩴 Dime tu ciudad y te digo cuál te toca mañana",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-02T06:27:39.150Z"
+     },
+     "success": true,
+     "platform_post_id": "7714589238112652583",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7714589238112652583",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 12988476,
+     "post_title": "Granada pasa hoy de 2 a 16 grados: abrigo al salir y sobra a mediodía 🧥☀️\n\nEl tiempo en España hoy, miércoles 2 de diciembre 🇪🇸\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 1° en Valladolid\n\n#eltiempo #tiempohoy #paraguasochanclas #frio #Tenerife",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 74.067,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7714588210957076513",
+     "first_comment_posted": true,
+     "request_id": "48da71d8229345d1b4e6fac17fafbb41",
+     "request_id_logs": "48da71d8229345d1b4e6fac17fafbb41",
+     "job_id": "55985c68399241e18eb719ababe9a316",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-02T06:27:39.150Z"
+   },
+   "request_id": "48da71d8229345d1b4e6fac17fafbb41"
+  }
+ },
+ "youtube": {
+  "id": "A_vqtJPaNn4",
+  "url": "https://youtube.com/shorts/A_vqtJPaNn4",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-02T06:29:34.547Z"
+   },
+   "success": true,
+   "platform_post_id": "18156464578527477",
+   "post_url": "https://www.instagram.com/reel/Dgb6Wd_Iwy-/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 12988476,
+   "post_title": "Granada pasa hoy de 2 a 16 grados: abrigo al salir y sobra a mediodía 🧥☀️\n\nEl tiempo en España hoy, miércoles 2 de diciembre 🇪🇸\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 1° en Valladolid\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Granada pasa hoy de 2 a 16 grados: abrigo al salir y sobra a mediodía 🧥☀️\n\nEl tiempo en España hoy, miércoles 2 de diciembre 🇪🇸\n🔥 Máxima: 24° en S.C. Tenerife\n🥶 Mínima: 1° en Valladolid\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 74.067,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "e57ec3ae5a4641f29586ed276595b82b",
+   "request_id_logs": "e57ec3ae5a4641f29586ed276595b82b",
+   "job_id": "85c67427dd0743c3bf8dea68d9271a89",
+   "request_total_platforms": 1
+  }
+ }
+}
