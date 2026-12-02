@@ -1137,7 +1137,8 @@
   "7714607756606882563",
   "7714616598472770337",
   "7714634453482390294",
-  "7714707685626970913"
+  "7714707685626970913",
+  "7714799818937254695"
  ],
  "hechas": [
   {
@@ -1853,6 +1854,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Hoy en Ponteareas: 12°/9°, 80 % de lluvia → paraguas.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-02",
+   "clave": "valencia|2026-12-03",
+   "lugar": "Valencia",
+   "usuarios": [
+    "joseantoniogarrid036"
+   ],
+   "motor": "solo texto",
+   "resumen": "Mañana en Valencia: 17°/9°, 8 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
