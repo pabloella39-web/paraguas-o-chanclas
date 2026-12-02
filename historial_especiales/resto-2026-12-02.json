@@ -1,0 +1,132 @@
+{
+ "tipo": "resto",
+ "fecha": "2026-12-02",
+ "caption": "Aguilar de Campoo baja a -1 y el agua no vuelve hasta el domingo 🧣☀️\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n☁️ Sábado 5: máx. 23°\n☁️ Domingo 6: máx. 22°\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "SECO HASTA EL DOMINGO",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 128.37,
+ "guion": {
+  "intro": "Puente de la Constitución, seco hasta el domingo. Mañana solo se moja Algeciras, con 5 litros. Al final te digo qué día merece la pena salir y cuál toca quedarse en casa.",
+  "jueves": "Mañana jueves, nubes y casi nada de lluvia. En el norte, Gijón y Vigo llegan a 17 grados, sin paraguas. El interior va frío, con Burgos y León en 7 grados, y Aguilar de Campoo, en Palencia, baja a 1 bajo cero, lo más frío de España. Aviso amarillo por niebla en la meseta de Ávila, la Cantabria del Ebro y el valle del Alagón, en Cáceres, así que ojo al volante. En Valladolid, los modelos bailan entre 6 y 12 grados. En el Mediterráneo, Valencia con 17 y Murcia con 18, sin agua. En el sur, Huelva y Jerez tocan los 20, pero en Algeciras pueden caer 5 litros por metro cuadrado con rachas de 42 kilómetros por hora. Y Las Palmas, 23 grados.",
+  "viernes": "El viernes, más de lo mismo y buen día para tender en el sur, con sol en Sevilla y Málaga. Madrugada helada en Valladolid, a 0 grados, la capital más fría. Niebla en la meseta de Burgos y el Bierzo. Y lo más cálido, Maspalomas, en Gran Canaria, con 24 grados, y Las Palmas con 23.",
+  "sabado": "El sábado arranca el puente con lo mejor del finde en el sur y el Mediterráneo, con 18 grados en Alicante y Murcia y sol en Las Palmas. En el Cantábrico, posibles chubascos en Santander y Bilbao. Madrid se queda en 11 grados, chaqueta para salir.",
+  "domingo": "El domingo, Día de la Constitución, disfrutad del festivo, pero con el paraguas cerca en el Mediterráneo. Posibles chubascos en Valencia, Alicante y Palma, y en Bilbao, con un 41 por ciento. Sevilla y Badajoz, secos, perfectos para pasear.",
+  "general": "Lo prometido. El mejor día para salir, el sábado, seco casi en toda España y con 18 grados en el sur. El peor, el domingo, con chubascos posibles de Bilbao a Valencia.",
+  "cierre": "¿Puente de escapada o de sofá? Te leo, y síguenos para el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 45 s (desde el 0:12)"
+  ]
+ },
+ "primer_comentario": "☔ o 🩴 Dime tu ciudad y te digo cuál te toca mañana",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-02T19:27:36.681Z"
+     },
+     "success": true,
+     "platform_post_id": "7714790263603957031",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7714790263603957031",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 18821785,
+     "post_title": "Aguilar de Campoo baja a -1 y el agua no vuelve hasta el domingo 🧣☀️\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n☁️ Sábado 5: máx. 23°\n☁️ Domingo 6: máx. 22°\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 128.367,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7714789955692120103",
+     "first_comment_posted": true,
+     "request_id": "3ab4bd79953f4112a41d59ab6d18f7ac",
+     "request_id_logs": "3ab4bd79953f4112a41d59ab6d18f7ac",
+     "job_id": "aae57ce9db5448f78de648495595458b",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-02T19:27:36.681Z"
+   },
+   "request_id": "3ab4bd79953f4112a41d59ab6d18f7ac"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "noQCVKwCk9g",
+  "url": "https://youtube.com/shorts/noQCVKwCk9g",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-02T19:29:58.317Z"
+   },
+   "success": true,
+   "platform_post_id": "18140467660783407",
+   "post_url": "https://www.instagram.com/reel/DgdTpVHtBj4/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 18821785,
+   "post_title": "Aguilar de Campoo baja a -1 y el agua no vuelve hasta el domingo 🧣☀️\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n☁️ Sábado 5: máx. 23°\n☁️ Domingo 6: máx. 22°\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Aguilar de Campoo baja a -1 y el agua no vuelve hasta el domingo 🧣☀️\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 3: máx. 23°\n☁️ Viernes 4: máx. 23°\n☁️ Sábado 5: máx. 23°\n☁️ Domingo 6: máx. 22°\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 128.367,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "cf04f5e4fe394f4e8667293cdf44c351",
+   "request_id_logs": "cf04f5e4fe394f4e8667293cdf44c351",
+   "job_id": "651917fd4d834858be47f982dcbafb35",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
