@@ -57,16 +57,16 @@
  },
  "2026-12-02": {
   "min": {
-   "valor": -4.9,
+   "valor": -5.2,
    "sitio": "Puerto el Pico",
    "zona": "Ávila",
-   "hora": "2026-12-02T07:00:00+0000"
+   "hora": "2026-12-02T08:00:00+0000"
   },
   "max": {
-   "valor": 21.1,
-   "sitio": "el Hierro",
-   "zona": "San Cristóbal de La Laguna",
-   "hora": "2026-12-02T05:00:00+0000"
+   "valor": 21.8,
+   "sitio": "Santa Cruz de Tenerife",
+   "zona": "Santa Cruz de Tenerife",
+   "hora": "2026-12-02T09:00:00+0000"
   }
  }
 }
