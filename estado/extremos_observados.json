@@ -1,18 +1,4 @@
 {
- "2026-11-28": {
-  "min": {
-   "valor": -4.4,
-   "sitio": "Martinet",
-   "zona": "Lleida",
-   "hora": "2026-11-28T07:00:00+0000"
-  },
-  "max": {
-   "valor": 27.0,
-   "sitio": "Vallehermoso-dama",
-   "zona": "San Cristóbal de La Laguna",
-   "hora": "2026-11-28T13:00:00+0000"
-  }
- },
  "2026-11-29": {
   "min": {
    "valor": -3.3,
@@ -67,6 +53,20 @@
    "sitio": "Vallehermoso-dama",
    "zona": "San Cristóbal de La Laguna",
    "hora": "2026-12-02T12:00:00+0000"
+  }
+ },
+ "2026-12-03": {
+  "min": {
+   "valor": -5.2,
+   "sitio": "Puerto el Pico",
+   "zona": "Ávila",
+   "hora": "2026-12-03T05:00:00+0000"
+  },
+  "max": {
+   "valor": 21.1,
+   "sitio": "Santa Cruz de Tenerife",
+   "zona": "Santa Cruz de Tenerife",
+   "hora": "2026-12-02T23:00:00+0000"
   }
  }
 }
