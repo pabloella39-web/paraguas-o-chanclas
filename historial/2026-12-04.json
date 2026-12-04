@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-04",
+ "duracion": 69.4,
+ "caption": "Zamora se queda en 5 grados y Canarias llega a 24 en la víspera del puente 🧣🌴\n\nEl tiempo en España hoy, viernes 4 de diciembre 🇪🇸\n🌧️ Lluvia en S.C. Tenerife y Las Palmas\n🔥 Máxima: 24° en Las Palmas\n🥶 Mínima: 0° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Tenerife",
+ "portada_ms": 0,
+ "origen_guion": "manual",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "ZAMORA 5, CANARIAS 24",
+ "voz": "femenina",
+ "guion": {
+  "intro": "Zamora a 5 grados y Canarias a 24. Lo avisamos el miércoles y se cumple. Y aguanta: al final, el pueblo más frío de España.",
+  "islas": "Gente de Tenerife: 24 grados y, esta tarde, AEMET ve chubascos que los modelos casi no ven. Cuatro gotas. Y calima con aviso amarillo en Gran Canaria.",
+  "interior": "Interior gris y de bufanda: Zamora no pasa de 5 grados y Madrid, de 10. Cuenca llega a 13, y Zaragoza, a 11.",
+  "mediterraneo": "Si eres de Alicante o Elche, puede caer algo esta mañana, poca cosa. Barcelona y Valencia, con nubes, rondan los 17 grados.",
+  "sur": "Al sur, sol y 20 grados en Sevilla y Cádiz: día de tender antes del puente. En Cáceres, AEMET mantiene aviso amarillo por niebla.",
+  "norte": "El norte, lo más tranquilo: Bilbao y Oviedo, 16 grados con ratos de sol. Pamplona y Logroño, más frescos, se quedan en torno a 10.",
+  "general": "El pueblo más frío de España: Griegos, en Teruel, con 3 bajo cero. Entre las capitales, Valladolid y Salamanca, a 0 grados.",
+  "cierre": "Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas. ¿Bufanda o manga corta hoy? Sigue a Paraguas o Chanclas."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "Reto: dime el pueblo más pequeño que conozcas y te digo qué tiempo hará mañana allí 😏📍",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-04T06:27:30.603Z"
+     },
+     "success": true,
+     "platform_post_id": "7715331394318191911",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7715331394318191911",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 15966170,
+     "post_title": "Zamora se queda en 5 grados y Canarias llega a 24 en la víspera del puente 🧣🌴\n\nEl tiempo en España hoy, viernes 4 de diciembre 🇪🇸\n🌧️ Lluvia en S.C. Tenerife y Las Palmas\n🔥 Máxima: 24° en Las Palmas\n🥶 Mínima: 0° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Tenerife",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 69.4,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7715330559622416423",
+     "first_comment_posted": true,
+     "request_id": "69100e2432d040708b8c3d02dacf789b",
+     "request_id_logs": "69100e2432d040708b8c3d02dacf789b",
+     "job_id": "fb39456d51e845f29b53ffb52f00084d",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-04T06:27:30.603Z"
+   },
+   "request_id": "69100e2432d040708b8c3d02dacf789b"
+  }
+ },
+ "youtube": {
+  "id": "F-SD3Gm-gB4",
+  "url": "https://youtube.com/shorts/F-SD3Gm-gB4",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-04T06:28:45.157Z"
+   },
+   "success": true,
+   "platform_post_id": "18116759651231079",
+   "post_url": "https://www.instagram.com/reel/DghD2b2B8Cv/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 15966170,
+   "post_title": "Zamora se queda en 5 grados y Canarias llega a 24 en la víspera del puente 🧣🌴\n\nEl tiempo en España hoy, viernes 4 de diciembre 🇪🇸\n🌧️ Lluvia en S.C. Tenerife y Las Palmas\n🔥 Máxima: 24° en Las Palmas\n🥶 Mínima: 0° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Zamora se queda en 5 grados y Canarias llega a 24 en la víspera del puente 🧣🌴\n\nEl tiempo en España hoy, viernes 4 de diciembre 🇪🇸\n🌧️ Lluvia en S.C. Tenerife y Las Palmas\n🔥 Máxima: 24° en Las Palmas\n🥶 Mínima: 0° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 69.4,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "ec3b5b205486479d9d7d2e878564d3fb",
+   "request_id_logs": "ec3b5b205486479d9d7d2e878564d3fb",
+   "job_id": "f0ff263ffc83441c90c0363a4f493206",
+   "request_total_platforms": 1
+  }
+ }
+}
