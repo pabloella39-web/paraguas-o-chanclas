@@ -1,0 +1,132 @@
+{
+ "tipo": "finde",
+ "fecha": "2026-12-04",
+ "caption": "Valencia recoge casi 20 litros el domingo, festivo de la Constitución ☔🌤️\n\nEl tiempo del fin de semana en España, 5-6 de diciembre 🇪🇸\n☀️ Mejor plan: S.C. Tenerife (24° / 23°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Alicante, Almería, Bilbao\n\n#eltiempo #finde #tiempofindesemana #paraguasochanclas",
+ "titular": "20 LITROS EN VALENCIA",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 121.17,
+ "guion": {
+  "intro": "Casi 20 litros en Valencia el festivo. El puente arranca con un sábado seco y templado, pero el domingo el agua vuelve al Mediterráneo. Y atento al final, que ahí va el mejor plan del puente.",
+  "sabado": "Mañana sábado, seco en casi toda España. En el Cantábrico, nubes y alguna llovizna en Santander, con 15 grados, y en Oviedo AEMET ve lluvia, pero ningún modelo la acompaña. Galicia, tranquila, con 17 grados en A Coruña y Vigo y niebla en el centro de Lugo. La meseta pide bufanda. Salamanca, la capital más fría, amanece a 1 bajo cero y Zamora no pasa de 6 grados. Gente de Valladolid, máxima de 8, aunque los modelos dudan entre 6 y 13. Madrid se queda en 11. En el Mediterráneo, sol y 18 grados en Valencia, Alicante y Murcia, y 15 en Barcelona. El sur, lo más templado, con 20 en Almería y Cádiz y 19 en Sevilla y Málaga. Y en Canarias, 24 grados en Santa Cruz de Tenerife, pero con calima y aviso amarillo en Tenerife, Gran Canaria y Lanzarote.",
+  "avisos_domingo": "El domingo, aviso amarillo por lluvia en el litoral sur de Valencia y el norte de Alicante, con hasta 20 litros en una hora, y nieve en Sierra Nevada desde 1.800 metros.",
+  "domingo": "El Día de la Constitución, disfrutad del festivo, cambia el Mediterráneo. Valencia recoge casi 20 litros por metro cuadrado y baja a 13 grados; fíjate en la mancha verde de su costa, ahí cae lo gordo. Lluvia débil en Murcia, Alicante, Málaga y Almería, chubascos en Granada y Zaragoza, y lloviznas en Bilbao y Santander. Madrid, Sevilla y Galicia, secos.",
+  "general": "Lo prometido. El mejor plan del puente está en Sevilla, con sol los dos días y 19 y 17 grados, y en Santa Cruz de Tenerife, con 24. Para sofá y manta, Valencia el domingo, con agua y 13 grados.",
+  "cierre": "¿Paseo o manta el festivo? Te leo. Síguenos para el tiempo diario."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "la ficha de S.C. TENERIFE no cabe junto a su zona y no se pone",
+   "plano casi quieto durante 52 s (desde el 0:13)"
+  ]
+ },
+ "primer_comentario": "Reto: dime el pueblo más pequeño que conozcas y te digo qué tiempo hará mañana allí 😏📍",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-04T19:27:35.765Z"
+     },
+     "success": true,
+     "platform_post_id": "7715532448217582887",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7715532448217582887",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 19576243,
+     "post_title": "Valencia recoge casi 20 litros el domingo, festivo de la Constitución ☔🌤️\n\nEl tiempo del fin de semana en España, 5-6 de diciembre 🇪🇸\n☀️ Mejor plan: S.C. Tenerife (24° / 23°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Alicante, Almería, Bilbao\n\n#eltiempo #finde #tiempofindesemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 121.167,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7715532161754974247",
+     "first_comment_posted": true,
+     "request_id": "f15e7869342e4f91900056be7ada9684",
+     "request_id_logs": "f15e7869342e4f91900056be7ada9684",
+     "job_id": "9cec94a4920d4598aa98e6eb1131cec3",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-04T19:27:35.765Z"
+   },
+   "request_id": "f15e7869342e4f91900056be7ada9684"
+  }
+ },
+ "tipo_youtube": "finde",
+ "youtube": {
+  "id": "FiA2ZSqCEN8",
+  "url": "https://youtube.com/shorts/FiA2ZSqCEN8",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-04T19:28:49.135Z"
+   },
+   "success": true,
+   "platform_post_id": "18137659189773538",
+   "post_url": "https://www.instagram.com/reel/DgidIAdg18Z/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 19576243,
+   "post_title": "Valencia recoge casi 20 litros el domingo, festivo de la Constitución ☔🌤️\n\nEl tiempo del fin de semana en España, 5-6 de diciembre 🇪🇸\n☀️ Mejor plan: S.C. Tenerife (24° / 23°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Alicante, Almería, Bilbao\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempofindesemana #meteorologia",
+   "post_caption": "Valencia recoge casi 20 litros el domingo, festivo de la Constitución ☔🌤️\n\nEl tiempo del fin de semana en España, 5-6 de diciembre 🇪🇸\n☀️ Mejor plan: S.C. Tenerife (24° / 23°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Alicante, Almería, Bilbao\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempofindesemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 121.167,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "20c39a4fcdca419e85840460587b44ab",
+   "request_id_logs": "20c39a4fcdca419e85840460587b44ab",
+   "job_id": "6da1120b2fd648b2a2578a3ea58f8112",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
