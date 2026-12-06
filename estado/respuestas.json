@@ -1160,7 +1160,8 @@
   "7716088116675494678",
   "7716087775821021974",
   "7716085232120136450",
-  "7716197266851693334"
+  "7716197266851693334",
+  "7716226371379659542"
  ],
  "hechas": [
   {
@@ -1909,6 +1910,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Hoy en Ibros: 10°/5°, 95 % de lluvia → paraguas.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-06",
+   "clave": "chiva|2026-12-07",
+   "lugar": "Chiva",
+   "usuarios": [
+    "estrellitavalenc1"
+   ],
+   "motor": "solo texto",
+   "resumen": "Mañana en Chiva: 13°/7°, 28 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
