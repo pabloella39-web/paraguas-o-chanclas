@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-06",
+ "duracion": 73.57,
+ "caption": "Valencia recoge 30 litros en el Día de la Constitución y Málaga se moja por la tarde ☔\n\nEl tiempo en España hoy, domingo 6 de diciembre 🇪🇸\n🌧️ Lluvia en Valencia y Granada\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 2° en Salamanca\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Valencia",
+ "portada_ms": 0,
+ "origen_guion": "manual",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "VALENCIA, 30 LITROS HOY",
+ "voz": "masculina",
+ "guion": {
+  "intro": "Valencia, 30 litros de lluvia hoy. Lo avisamos el viernes y se quedó corto. Atento al final: de la punta más fría a la más caliente.",
+  "sur": "Gente de Málaga, esta tarde llegan chubascos, con aviso amarillo de AEMET en Sol y Guadalhorce. Granada también se moja, y Sevilla, sol y 18 grados.",
+  "mediterraneo": "En Valencia llueve todo el día, con 13 grados, y todos los modelos coinciden. Castellón suma 16 litros, y Murcia y Alicante, lluvia floja.",
+  "interior": "Madrid, seco, con 10 grados y rachas de 40, y nieblas matinales en el sur de la Comunidad. Albacete y Teruel, paraguas.",
+  "islas": "Ibiza se lleva algún chubasco y Palma se queda en 17 grados. Canarias, a lo suyo, con sol y 23.",
+  "norte": "Si eres de Vigo, hoy toca paseo con sol y 17 grados. Niebla por la mañana en Lugo, y Bilbao, cuatro gotas de madrugada.",
+  "general": "La capital más fría, Salamanca, con 2 grados, pero lo más frío está en Griegos, Teruel, con 4 bajo cero. Lo más cálido, Canarias, con 23.",
+  "cierre": "Feliz festivo de la Constitución. Dime tu pueblo en comentarios y te digo qué toca. Sigue a Paraguas o Chanclas: hoy, paraguas en Valencia."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "📍 Tu pueblo + 👇 = tu previsión de mañana. ¡Prueba!",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-06T06:27:28.766Z"
+     },
+     "success": true,
+     "platform_post_id": "7716073508777774369",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7716073508777774369",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 15045596,
+     "post_title": "Valencia recoge 30 litros en el Día de la Constitución y Málaga se moja por la tarde ☔\n\nEl tiempo en España hoy, domingo 6 de diciembre 🇪🇸\n🌧️ Lluvia en Valencia y Granada\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 2° en Salamanca\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Valencia",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 73.567,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7716072347794491425",
+     "first_comment_posted": true,
+     "request_id": "98952b40f9c94ce0a3afc145ce3ca948",
+     "request_id_logs": "98952b40f9c94ce0a3afc145ce3ca948",
+     "job_id": "2b97107141b34fa7b00246c2438da5e1",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-06T06:27:28.766Z"
+   },
+   "request_id": "98952b40f9c94ce0a3afc145ce3ca948"
+  }
+ },
+ "youtube": {
+  "id": "WvLAfn4DETM",
+  "url": "https://youtube.com/shorts/WvLAfn4DETM",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-06T06:28:33.695Z"
+   },
+   "success": true,
+   "platform_post_id": "18112659935352029",
+   "post_url": "https://www.instagram.com/reel/DgmNbsFp6la/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 15045596,
+   "post_title": "Valencia recoge 30 litros en el Día de la Constitución y Málaga se moja por la tarde ☔\n\nEl tiempo en España hoy, domingo 6 de diciembre 🇪🇸\n🌧️ Lluvia en Valencia y Granada\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 2° en Salamanca\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Valencia recoge 30 litros en el Día de la Constitución y Málaga se moja por la tarde ☔\n\nEl tiempo en España hoy, domingo 6 de diciembre 🇪🇸\n🌧️ Lluvia en Valencia y Granada\n🔥 Máxima: 23° en Las Palmas\n🥶 Mínima: 2° en Salamanca\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 73.567,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "d0880fb491bf47c5b4095e1724dbcb8e",
+   "request_id_logs": "d0880fb491bf47c5b4095e1724dbcb8e",
+   "job_id": "398fc6dc09884e45a289d9b67bd71e26",
+   "request_total_platforms": 1
+  }
+ }
+}
