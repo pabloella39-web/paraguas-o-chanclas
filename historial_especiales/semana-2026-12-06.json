@@ -1,0 +1,133 @@
+{
+ "tipo": "semana",
+ "fecha": "2026-12-06",
+ "caption": "Málaga y Ceuta estrenan la semana con lluvia y Molina de Aragón baja a -2 el martes ☔🥶\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 7: máx. 22° · lluvia en Ceuta, Málaga\n☁️ Martes 8: máx. 21°\n☀️ Miércoles 9: máx. 22°\n☁️ Jueves 10: máx. 21°\n☁️ Viernes 11: máx. 22° · lluvia en Santander, Bilbao\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "LLUVIA EN MÁLAGA EL LUNES",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 110.07,
+ "guion": {
+  "intro": "El lunes llueve en Málaga y Ceuta. Después, una Inmaculada seca y fría. Te guardo para el final qué día tender la ropa y cuál no.",
+  "lunes": "Mañana lunes, el agua se queda en el sur y el Mediterráneo. Ceuta recoge 26 litros por metro cuadrado, y aquí no hay duda, Algeciras 18 y Málaga 7, así que paraguas. Fíjate en las zonas en verde y amarillo, ahí caen más de 15 litros. Aviso amarillo por lluvia en el litoral norte de Valencia y Alicante, y posibles chubascos en Murcia. En el norte, sol, con Vigo a 16 grados. Ávila y Soria amanecen a 1 bajo cero, con niebla en La Mancha albaceteña. Barcelona y Badajoz, con sol, y Maspalomas, en Gran Canaria, a 23 grados.",
+  "martes": "El martes es la Inmaculada, así que disfrutad del festivo, que llega seco en casi toda España. Eso sí, frío, con Molina de Aragón, en Guadalajara, a 2 bajo cero y Madrid a 1 grado.",
+  "miercoles": "El miércoles, Salamanca amanece a 1 bajo cero, la capital más fría, y no pasa de 8 grados. Ni una gota en toda la península y sol en Sevilla y Valencia.",
+  "jueves": "El jueves sigue seco, con niebla en A Coruña y Madrid a 0 grados al amanecer, así que bufanda. Zaragoza sube a 14 y Alicante a 17 con sol.",
+  "viernes": "El viernes vuelven los chubascos al norte, con hasta 9 litros en Santander y paraguas en Bilbao. Olas de hasta 3,6 metros al norte de Menorca, nada de acercarse a los diques. Y Las Palmas, la capital más cálida, a 22 grados.",
+  "general": "El día de tender la ropa, el miércoles, seco en toda la península y con 18 grados en Sevilla. El que no, el lunes, con 26 litros en Ceuta y paraguas en Málaga.",
+  "cierre": "¿Tú haces puente o trabajas el lunes? Te leo, y síguenos cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 29 s (desde el 0:15)"
+  ]
+ },
+ "primer_comentario": "📍 Tu pueblo + 👇 = tu previsión de mañana. ¡Prueba!",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-06T19:27:42.065Z"
+     },
+     "success": true,
+     "platform_post_id": "7716274628418702631",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7716274628418702631",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 21169610,
+     "post_title": "Málaga y Ceuta estrenan la semana con lluvia y Molina de Aragón baja a -2 el martes ☔🥶\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 7: máx. 22° · lluvia en Ceuta, Málaga\n☁️ Martes 8: máx. 21°\n☀️ Miércoles 9: máx. 22°\n☁️ Jueves 10: máx. 21°\n☁️ Viernes 11: máx. 22° · lluvia en Santander, Bilbao\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 110.067,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7716274228140492839",
+     "first_comment_posted": true,
+     "request_id": "ba93d7cebc2e40a6950f83ef81955e6b",
+     "request_id_logs": "ba93d7cebc2e40a6950f83ef81955e6b",
+     "job_id": "ccbd1c5730644a57a121d7fab86915a9",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-06T19:27:42.065Z"
+   },
+   "request_id": "ba93d7cebc2e40a6950f83ef81955e6b"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "IBYVpZByd7I",
+  "url": "https://youtube.com/shorts/IBYVpZByd7I",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-06T19:29:02.893Z"
+   },
+   "success": true,
+   "platform_post_id": "18152732248491218",
+   "post_url": "https://www.instagram.com/reel/DgnmvYtO_-f/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 21169610,
+   "post_title": "Málaga y Ceuta estrenan la semana con lluvia y Molina de Aragón baja a -2 el martes ☔🥶\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 7: máx. 22° · lluvia en Ceuta, Málaga\n☁️ Martes 8: máx. 21°\n☀️ Miércoles 9: máx. 22°\n☁️ Jueves 10: máx. 21°\n☁️ Viernes 11: máx. 22° · lluvia en Santander, Bilbao\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Málaga y Ceuta estrenan la semana con lluvia y Molina de Aragón baja a -2 el martes ☔🥶\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 7: máx. 22° · lluvia en Ceuta, Málaga\n☁️ Martes 8: máx. 21°\n☀️ Miércoles 9: máx. 22°\n☁️ Jueves 10: máx. 21°\n☁️ Viernes 11: máx. 22° · lluvia en Santander, Bilbao\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 110.067,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "961d3b2416084114be192f2dbdd8a78c",
+   "request_id_logs": "961d3b2416084114be192f2dbdd8a78c",
+   "job_id": "ae9df8f56b254fdd91943b626875ae8d",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
