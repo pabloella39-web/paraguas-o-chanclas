@@ -54,5 +54,19 @@
    "zona": "Santa Cruz de Tenerife",
    "hora": "2026-12-05T16:00:00+0000"
   }
+ },
+ "2026-12-06": {
+  "min": {
+   "valor": -4.4,
+   "sitio": "Fresno de Cantiespino",
+   "zona": "Segovia",
+   "hora": "2026-12-06T05:00:00+0000"
+  },
+  "max": {
+   "valor": 21.6,
+   "sitio": "Fuencaliente-salinas",
+   "zona": "Santa Cruz de Tenerife",
+   "hora": "2026-12-05T23:00:00+0000"
+  }
  }
 }

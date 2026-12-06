@@ -1153,7 +1153,9 @@
   "7715359021649265430",
   "7715554283177935638",
   "7715794655493948182",
-  "7715856743842726678"
+  "7715856743842726678",
+  "7716077047491445526",
+  "7716073885927342850"
  ],
  "hechas": [
   {
@@ -1880,6 +1882,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Mañana en Valencia: 17°/9°, 8 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-06",
+   "clave": "ciudad real|2026-12-06",
+   "lugar": "Ciudad Real",
+   "usuarios": [
+    "francesca.andujar"
+   ],
+   "motor": "solo texto",
+   "resumen": "Hoy en Ciudad Real: 9°/4°, 20 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
