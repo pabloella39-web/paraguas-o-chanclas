@@ -1,0 +1,147 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-06",
+ "caption": "⚠️ Aviso naranja por lluvias esta noche en Málaga y Sol y Guadalhorce\n\n🟠 Aviso naranja por lluvia: Sol y Guadalhorce, Málaga, Marbella\n🟡 Aviso amarillo por lluvia: Ceuta, Estrecho\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Málaga",
+ "titular": "MÁLAGA: AVISO NARANJA",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 56.1,
+ "firma": "naranja:lluvias:1",
+ "guion": {
+  "intro": "Málaga, atento: aviso naranja por lluvias. AEMET prevé hasta 30 litros en una hora, y puede haber tormentas.",
+  "zonas": "Desde las nueve de la noche hasta la medianoche, en toda la zona de Sol y Guadalhorce: Málaga, Marbella, Mijas, Fuengirola, Estepona y Torremolinos, entre otros. Atentos en Algeciras, con aviso amarillo. En Ceuta y el Estrecho, también aviso amarillo por lluvias.",
+  "evolucion": "Lo más fuerte llega hacia las once de la noche a Sol y Guadalhorce: unos 3 litros en una hora.",
+  "lluvia": "En Sol y Guadalhorce, a las once de la noche se rondan los 2 litros por metro cuadrado. Hacia la medianoche, unos 5.",
+  "temporal": "La lluvia pasa de Valencia, Teruel y Murcia por la mañana a Málaga, Melilla y Granada por la noche. Viento: 60 kilómetros por hora por la tarde en Pontevedra, Ourense y Lugo; 56 por la noche en Tarragona, Lleida y Baleares.",
+  "consejos": "Extrema las precauciones en zonas expuestas y consulta la última predicción. Si hay una emergencia, llama al 112.",
+  "cierre": "Reenvíaselo a quien tengas en Málaga."
+ },
+ "nivel_max": 2,
+ "avisos": [
+  {
+   "fenomeno": "lluvias",
+   "nivel": "naranja",
+   "zonas": [
+    "Sol y Guadalhorce"
+   ],
+   "ciudades": [
+    "Málaga",
+    "Marbella"
+   ],
+   "inicio": "2026-12-06T21:00:00+01:00",
+   "fin": "2026-12-06T23:59:59+01:00",
+   "descripcion": "Precipitación acumulada en una hora: 30 mm. Pueden ir acompañadas de tormentas."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-06T21:37:07.430Z"
+     },
+     "success": true,
+     "platform_post_id": "7716307962800688417",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7716307962800688417",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 11498087,
+     "post_title": "⚠️ Aviso naranja por lluvias esta noche en Málaga y Sol y Guadalhorce\n\n🟠 Aviso naranja por lluvia: Sol y Guadalhorce, Málaga, Marbella\n🟡 Aviso amarillo por lluvia: Ceuta, Estrecho\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Málaga",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 56.1,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7716303904849414183",
+     "request_id": "c9ca8937aea7488e8a2cfac8e4e23387",
+     "request_id_logs": "c9ca8937aea7488e8a2cfac8e4e23387",
+     "job_id": "4cf5e819002c4a75b335b1e48d4932fa",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-06T21:37:07.430Z"
+   },
+   "request_id": "c9ca8937aea7488e8a2cfac8e4e23387"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "2H1xjZlbKF0",
+  "url": "https://youtube.com/shorts/2H1xjZlbKF0",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-06T21:38:30.609Z"
+   },
+   "success": true,
+   "platform_post_id": "17975645451191036",
+   "post_url": "https://www.instagram.com/reel/Dgn1jJ0ic42/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 11498087,
+   "post_title": "⚠️ Aviso naranja por lluvias esta noche en Málaga y Sol y Guadalhorce\n\n🟠 Aviso naranja por lluvia: Sol y Guadalhorce, Málaga, Marbella\n🟡 Aviso amarillo por lluvia: Ceuta, Estrecho\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #Málaga",
+   "post_caption": "⚠️ Aviso naranja por lluvias esta noche en Málaga y Sol y Guadalhorce\n\n🟠 Aviso naranja por lluvia: Sol y Guadalhorce, Málaga, Marbella\n🟡 Aviso amarillo por lluvia: Ceuta, Estrecho\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #Málaga",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 56.1,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "02c86078f6264427a323a45fdbfd76cb",
+   "request_id_logs": "02c86078f6264427a323a45fdbfd76cb",
+   "job_id": "cb4674b8aea643279b04a96639fc1acd",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
