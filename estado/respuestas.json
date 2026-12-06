@@ -1159,7 +1159,8 @@
   "7716090936316707606",
   "7716088116675494678",
   "7716087775821021974",
-  "7716085232120136450"
+  "7716085232120136450",
+  "7716197266851693334"
  ],
  "hechas": [
   {
@@ -1897,6 +1898,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Hoy en Ciudad Real: 9°/4°, 20 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-06",
+   "clave": "ibros|2026-12-06",
+   "lugar": "Ibros",
+   "usuarios": [
+    "danifc_010"
+   ],
+   "motor": "solo texto",
+   "resumen": "Hoy en Ibros: 10°/5°, 95 % de lluvia → paraguas.",
    "publicado": true
   }
  ],
