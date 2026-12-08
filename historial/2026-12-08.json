@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-08",
+ "duracion": 92.93,
+ "caption": "Ceuta se moja con un 78 % de lluvia y el resto de España, seco ☔☀️\n\nEl tiempo en España hoy, martes 8 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Ceuta",
+ "portada_ms": 0,
+ "origen_guion": "claude",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "CEUTA, OJO A LA LLUVIA",
+ "voz": "femenina",
+ "guion": {
+  "intro": "Ceuta, ojo: 78 por ciento de lluvia. El resto, seco, tal y como te conté el domingo, y felicidades por la Inmaculada. Lo más extremo de hoy, en calor y en frío, al final.",
+  "sur": "Mira el satélite: el anticiclón manda, y solo Ceuta se moja, sobre todo de madrugada y por la mañana, con rachas de 48. Algeciras, posibles chubascos. Sevilla, sol y 19 grados.",
+  "mediterraneo": "Si eres de Valencia, hoy el paraguas descansa: sol y 16 grados. Barcelona, 15 grados y sin una gota.",
+  "interior": "Valladolid y Salamanca amanecen a 1 grado bajo cero, pero Madrid y Toledo llegarán a 12 grados. AEMET mantiene aviso amarillo por nieblas en el sur de Huesca y en Lleida.",
+  "islas": "Si eres de Tenerife, puede caer algo de madrugada y por la mañana, cuatro gotas. Hará 23 grados. AEMET mantiene aviso amarillo por polvo en suspensión en las cumbres de Gran Canaria. Palma, sol y 17 grados.",
+  "norte": "Si eres de Pamplona, abrígate: 9 grados y rachas de 34. Oviedo, 12 grados y poco nuboso. Lugo amanece a 0 grados, con niebla.",
+  "general": "Valladolid y Salamanca, las capitales más frías, a 1 grado bajo cero, y Cuéllar, en Segovia, a 5 bajo cero, lo más frío de España. El calor, para Santa Cruz de Tenerife, con 23 grados.",
+  "cierre": "Hoy toca chanclas, salvo en Ceuta. Escribe en comentarios tu pueblo o ciudad y te digo si toca paraguas o chanclas. ¿Chaqueta o manga corta? Y sigue Paraguas o Chanclas."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "Gente de los pueblos: ¡vuestro momento! Escribid vuestro pueblo y os digo el tiempo de mañana 🙌",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-08T06:27:42.714Z"
+     },
+     "success": true,
+     "platform_post_id": "7716815748051635489",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7716815748051635489",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 24662036,
+     "post_title": "Ceuta se moja con un 78 % de lluvia y el resto de España, seco ☔☀️\n\nEl tiempo en España hoy, martes 8 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Ceuta",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 92.934,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7716814965991082017",
+     "first_comment_posted": true,
+     "request_id": "97efacd212e340cd87cb79a542395141",
+     "request_id_logs": "97efacd212e340cd87cb79a542395141",
+     "job_id": "bc5ea8acbc45411fa1f507f2645f84ad",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-08T06:27:42.714Z"
+   },
+   "request_id": "97efacd212e340cd87cb79a542395141"
+  }
+ },
+ "youtube": {
+  "id": "Fos8HYmwOZs",
+  "url": "https://youtube.com/shorts/Fos8HYmwOZs",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-08T06:29:08.574Z"
+   },
+   "success": true,
+   "platform_post_id": "17924453034522418",
+   "post_url": "https://www.instagram.com/reel/DgrXEyTC4rz/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 24662036,
+   "post_title": "Ceuta se moja con un 78 % de lluvia y el resto de España, seco ☔☀️\n\nEl tiempo en España hoy, martes 8 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Ceuta se moja con un 78 % de lluvia y el resto de España, seco ☔☀️\n\nEl tiempo en España hoy, martes 8 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Valladolid\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 92.934,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "555a00406e4a476d9177f2d0ae8d754a",
+   "request_id_logs": "555a00406e4a476d9177f2d0ae8d754a",
+   "job_id": "36cd05a1657c487c983b16e1d06040d0",
+   "request_total_platforms": 1
+  }
+ }
+}
