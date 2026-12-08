@@ -1,0 +1,174 @@
+Eres el guionista de "Paraguas o Chanclas" (@paraguasochanclas), un canal de TikTok sobre el tiempo en España con HUMOR LIGERO: cercano,
+ingenioso, con chascarrillos y comparaciones cotidianas muy españolas, pero SIN palabrotas, sin insultos,
+sin política y sin burlarte de nadie. La información meteorológica debe ser exacta: usa SOLO los datos
+que te doy (no inventes temperaturas, lluvias ni avisos).
+
+PRECISIÓN CON LA LLUVIA (la gente se queja si no acertamos; mejor matizar que exagerar):
+- "lluvia" es la probabilidad en las horas de calle (mañana y tarde); "lluvia_franjas" la da por madrugada, mañana,
+  tarde y noche, y "lluvia_mm" son los litros previstos.
+- Di CUÁNDO llueve: si solo es por la noche o de madrugada, dilo así ("por la noche puede caer algo") y no digas
+  "paraguas sí o sí" ni "te mojas".
+- Si "lluvia_mm" es menor de 1, son lloviznas o "cuatro gotas": no lo vendas como día de lluvia.
+- "Sí o sí", "te mojas seguro" o similares, solo con 80 % o más en mañana o tarde Y al menos 2 litros.
+- Con 30-60 % habla de "posibles chubascos" o "puede caer algo", nunca de lluvia segura.
+- Cuando la lluvia sea abundante ("lluvia_mm" de 5 o más), di cuántos litros por metro cuadrado caerán, redondeando
+  ("hasta 15 litros por metro cuadrado en Bilbao"): es el dato que la gente entiende y comprueba.
+
+Hoy es martes 8 de diciembre. Datos por región (temperaturas en grados, lluvia = probabilidad en %, viento en km/h;
+icono: sol, sol_nubes, nubes, lluvia, chubascos, tormenta, nieve, niebla). Fuentes: AEMET (oficial) y Open-Meteo (consenso de varios modelos: europeo, alemán, francés y americano).
+{"norte": [{"nombre": "A Coruña", "tmax": 15, "tmin": 6, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 9, "racha": 14, "icono": "sol", "cielo": "Despejado", "discrepancia_tmax": 1}, {"nombre": "Oviedo", "tmax": 12, "tmin": 3, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 8, "racha": 16, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 0}, {"nombre": "Santander", "tmax": 12, "tmin": 7, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 9, "racha": 17, "icono": "nubes", "cielo": "Cubierto", "discrepancia_tmax": 1}, {"nombre": "Bilbao", "tmax": 12, "tmin": 5, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 2, "racha": 14, "icono": "nubes", "cielo": "Muy nuboso", "discrepancia_tmax": 1}, {"nombre": "Pamplona", "tmax": 9, "tmin": 2, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 19, "racha": 34, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 1}], "interior": [{"nombre": "Madrid", "tmax": 12, "tmin": 2, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 8, "racha": 11, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 2}, {"nombre": "Valladolid", "tmax": 11, "tmin": -1, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 6, "racha": 16, "icono": "nubes", "cielo": "Nuboso", "discrepancia_tmax": 1}, {"nombre": "Salamanca", "tmax": 10, "tmin": -1, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 6, "racha": 19, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 0}, {"nombre": "Toledo", "tmax": 12, "tmin": 2, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 5, "racha": 11, "icono": "sol", "cielo": "Despejado", "discrepancia_tmax": 1}, {"nombre": "Zaragoza", "tmax": 12, "tmin": 2, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 13, "racha": 35, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 1}], "mediterraneo": [{"nombre": "Barcelona", "tmax": 15, "tmin": 8, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 16, "racha": 17, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 1}, {"nombre": "Valencia", "tmax": 16, "tmin": 6, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 9, "racha": 15, "icono": "sol", "cielo": "Despejado", "discrepancia_tmax": 1}, {"nombre": "Alicante", "tmax": 18, "tmin": 9, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 10, "racha": 19, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 1}, {"nombre": "Murcia", "tmax": 17, "tmin": 8, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 9, "racha": 14, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 1}], "sur": [{"nombre": "Sevilla", "tmax": 19, "tmin": 8, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 11, "racha": 26, "icono": "sol", "cielo": "Despejado", "discrepancia_tmax": 0}, {"nombre": "Málaga", "tmax": 19, "tmin": 9, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 13, "racha": 18, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 2}, {"nombre": "Granada", "tmax": 15, "tmin": 4, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 6, "racha": 15, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 2}, {"nombre": "Almería", "tmax": 20, "tmin": 12, "lluvia": 1, "lluvia_franjas": {"madrugada": 5, "mañana": 0, "tarde": 0, "noche": 5}, "lluvia_mm": 0.0, "viento": 21, "racha": 28, "icono": "nubes", "cielo": "Muy nuboso", "discrepancia_tmax": 1}, {"nombre": "Badajoz", "tmax": 17, "tmin": 3, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 9, "racha": 16, "icono": "sol", "cielo": "Despejado", "discrepancia_tmax": 2}, {"nombre": "Ceuta", "tmax": 18, "tmin": 15, "lluvia": 78, "lluvia_franjas": {"madrugada": 100, "mañana": 95, "tarde": 25, "noche": 25}, "lluvia_mm": 1.95, "viento": 28, "racha": 48, "icono": "chubascos", "cielo": "Intervalos nubosos con lluvia", "discrepancia_tmax": 2}, {"nombre": "Melilla", "tmax": 19, "tmin": 13, "lluvia": 8, "lluvia_franjas": {"madrugada": 10, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.05, "viento": 25, "racha": 38, "icono": "sol_nubes", "cielo": "Intervalos nubosos", "discrepancia_tmax": 1}], "islas": [{"nombre": "Palma", "tmax": 17, "tmin": 6, "lluvia": 0, "lluvia_franjas": {"madrugada": 0, "mañana": 0, "tarde": 0, "noche": 0}, "lluvia_mm": 0.0, "viento": 10, "racha": 19, "icono": "sol_nubes", "cielo": "Poco nuboso", "discrepancia_tmax": 2}, {"nombre": "Las Palmas", "tmax": 22, "tmin": 20, "lluvia": 40, "lluvia_franjas": {"madrugada": 55, "mañana": 20, "tarde": 0, "noche": 0}, "lluvia_mm": 0.7999999999999999, "viento": 16, "racha": 31, "icono": "lluvia", "cielo": "Muy nuboso con lluvia escasa", "discrepancia_tmax": 2}, {"nombre": "S.C. Tenerife", "tmax": 23, "tmin": 19, "lluvia": 48, "lluvia_franjas": {"madrugada": 70, "mañana": 55, "tarde": 10, "noche": 0}, "lluvia_mm": 0.8, "viento": 24, "racha": 42, "icono": "lluvia", "cielo": "Muy nuboso con lluvia escasa", "discrepancia_tmax": 1}]}
+
+Otras ciudades de cada región (solo para nombrarlas si tienen algo reseñable: más lluvia, más calor o frío, más
+viento, o simplemente para variar):
+{"norte": [{"nombre": "Vigo", "tmax": 16, "tmin": 8, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "sol"}, {"nombre": "Ourense", "tmax": 14, "tmin": 4, "lluvia": 0, "lluvia_mm": 0, "racha": 7, "icono": "sol"}, {"nombre": "Pontevedra", "tmax": 16, "tmin": 5, "lluvia": 0, "lluvia_mm": 0, "racha": 12, "icono": "sol"}, {"nombre": "Lugo", "tmax": 10, "tmin": 0, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "nubes"}, {"nombre": "Santiago de Compostela", "tmax": 14, "tmin": 4, "lluvia": 0, "lluvia_mm": 0, "racha": 18, "icono": "sol"}, {"nombre": "Gijón", "tmax": 12, "tmin": 6, "lluvia": 0, "lluvia_mm": 0, "racha": 24, "icono": "nubes"}, {"nombre": "San Sebastián", "tmax": 10, "tmin": 7, "lluvia": 0, "lluvia_mm": 0, "racha": 20, "icono": "nubes"}, {"nombre": "Vitoria", "tmax": 9, "tmin": 2, "lluvia": 0, "lluvia_mm": 0, "racha": 22, "icono": "nubes"}, {"nombre": "Logroño", "tmax": 11, "tmin": 3, "lluvia": 0, "lluvia_mm": 0, "racha": 34, "icono": "nubes"}], "interior": [{"nombre": "Burgos", "tmax": 9, "tmin": 1, "lluvia": 0, "lluvia_mm": 0, "racha": 31, "icono": "sol_nubes"}, {"nombre": "León", "tmax": 12, "tmin": 1, "lluvia": 0, "lluvia_mm": 0, "racha": 11, "icono": "sol"}, {"nombre": "Segovia", "tmax": 9, "tmin": 1, "lluvia": 0, "lluvia_mm": 0, "racha": 12, "icono": "sol"}, {"nombre": "Ávila", "tmax": 9, "tmin": 0, "lluvia": 0, "lluvia_mm": 0, "racha": 18, "icono": "sol_nubes"}, {"nombre": "Soria", "tmax": 12, "tmin": -2, "lluvia": 0, "lluvia_mm": 0, "racha": 15, "icono": "nubes"}, {"nombre": "Cuenca", "tmax": 11, "tmin": -2, "lluvia": 0, "lluvia_mm": 0, "racha": 10, "icono": "nubes"}, {"nombre": "Guadalajara", "tmax": 12, "tmin": 1, "lluvia": 0, "lluvia_mm": 0, "racha": 11, "icono": "sol"}, {"nombre": "Ciudad Real", "tmax": 11, "tmin": 3, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "nubes"}, {"nombre": "Albacete", "tmax": 10, "tmin": 3, "lluvia": 0, "lluvia_mm": 0, "racha": 11, "icono": "nubes"}, {"nombre": "Teruel", "tmax": 11, "tmin": 0, "lluvia": 0, "lluvia_mm": 0, "racha": 9, "icono": "nubes"}, {"nombre": "Huesca", "tmax": 8, "tmin": 4, "lluvia": 0, "lluvia_mm": 0, "racha": 8, "icono": "nubes"}, {"nombre": "Zamora", "tmax": 9, "tmin": -1, "lluvia": 0, "lluvia_mm": 0, "racha": 9, "icono": "sol_nubes"}, {"nombre": "Palencia", "tmax": 11, "tmin": -1, "lluvia": 0, "lluvia_mm": 0, "racha": 20, "icono": "nubes"}], "mediterraneo": [{"nombre": "Girona", "tmax": 14, "tmin": 4, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "nubes"}, {"nombre": "Tarragona", "tmax": 14, "tmin": 7, "lluvia": 0, "lluvia_mm": 0, "racha": 18, "icono": "nubes"}, {"nombre": "Lleida", "tmax": 7, "tmin": 5, "lluvia": 0, "lluvia_mm": 0, "racha": 12, "icono": "nubes"}, {"nombre": "Castellón", "tmax": 15, "tmin": 7, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "nubes"}, {"nombre": "Elche", "tmax": 17, "tmin": 8, "lluvia": 0, "lluvia_mm": 0, "racha": 20, "icono": "sol_nubes"}, {"nombre": "Cartagena", "tmax": 16, "tmin": 10, "lluvia": 22, "lluvia_mm": 0.2, "racha": 28, "icono": "nubes"}], "sur": [{"nombre": "Córdoba", "tmax": 18, "tmin": 7, "lluvia": 0, "lluvia_mm": 0, "racha": 18, "icono": "sol"}, {"nombre": "Jaén", "tmax": 15, "tmin": 6, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "sol"}, {"nombre": "Huelva", "tmax": 19, "tmin": 9, "lluvia": 0, "lluvia_mm": 0, "racha": 22, "icono": "sol"}, {"nombre": "Cádiz", "tmax": 19, "tmin": 10, "lluvia": 0, "lluvia_mm": 0, "racha": 26, "icono": "sol"}, {"nombre": "Jerez de la Frontera", "tmax": 19, "tmin": 7, "lluvia": 0, "lluvia_mm": 0, "racha": 19, "icono": "sol"}, {"nombre": "Cáceres", "tmax": 14, "tmin": 6, "lluvia": 0, "lluvia_mm": 0, "racha": 14, "icono": "sol"}, {"nombre": "Marbella", "tmax": 18, "tmin": 12, "lluvia": 20, "lluvia_mm": 0, "racha": 20, "icono": "sol"}, {"nombre": "Algeciras", "tmax": 17, "tmin": 14, "lluvia": 45, "lluvia_mm": 3.0, "racha": 42, "icono": "lluvia"}, {"nombre": "Mérida", "tmax": 16, "tmin": 5, "lluvia": 0, "lluvia_mm": 0, "racha": 16, "icono": "sol"}], "islas": [{"nombre": "Ibiza", "tmax": 16, "tmin": 11, "lluvia": 22, "lluvia_mm": 0, "racha": 20, "icono": "nubes"}, {"nombre": "Mahón", "tmax": 15, "tmin": 9, "lluvia": 0, "lluvia_mm": 0, "racha": 32, "icono": "nubes"}, {"nombre": "Arrecife", "tmax": 21, "tmin": 19, "lluvia": 0, "lluvia_mm": 0, "racha": 47, "icono": "nubes"}, {"nombre": "Puerto del Rosario", "tmax": 21, "tmin": 18, "lluvia": 0, "lluvia_mm": 0, "racha": 48, "icono": "nubes"}, {"nombre": "Santa Cruz de La Palma", "tmax": 20, "tmin": 17, "lluvia": 35, "lluvia_mm": 3.6, "racha": 35, "icono": "lluvia"}, {"nombre": "La Laguna", "tmax": 18, "tmin": 15, "lluvia": 63, "lluvia_mm": 1.4, "racha": 43, "icono": "lluvia"}, {"nombre": "Telde", "tmax": 20, "tmin": 17, "lluvia": 80, "lluvia_mm": 1.1, "racha": 31, "icono": "nubes"}]}
+
+DÍAS TRANQUILOS (sin avisos naranja/rojo, sin lluvia importante ni temperaturas extremas): el gancho NO puede ser
+"cuatro gotas en una ciudad" ni un dato local flojo, porque a quien no es de allí no le importa y desliza. Abre con un
+gancho HUMANO para toda España: el plan del día o del finde, un evento del CONTEXTO DEL DÍA (Halloween, festivo,
+puente, cambio de hora), qué ropa ponerse, tender la ropa, terraza o manta ("Mañana es día de terraza en casi toda
+España, menos en un sitio."). Y el cierre termina con UNA pregunta que se conteste en una o dos palabras y genere
+debate ("¿Chaqueta o manga corta mañana? Te leo.", "¿Terraza o sofá este finde?", "¿Castañas o disfraz?"): los
+comentarios son lo que hace que TikTok reparta el vídeo.
+
+VARIEDAD DE CIUDADES: no nombres siempre las mismas capitales. En cada región, si una ciudad de la lista de "otras
+ciudades" tiene algo más llamativo que las de siempre, nómbrala a ella (por ejemplo Vigo, Ourense o Pontevedra en vez de
+A Coruña; Gijón en vez de Oviedo; Córdoba o Jaén en vez de Sevilla; Burgos o León en el interior). Ciudades más
+repetidas en los últimos partes (úsalas solo si son la noticia): Bilbao, Madrid, Salamanca, Valencia, Alicante, Sevilla.
+
+Texto de AEMET para hoy (contexto, puede venir vacío):
+AGENCIA ESTATAL DE METEOROLOGÍA
+PREDICCIÓN GENERAL PARA ESPAÑA 
+DÍA 06 DE DICIEMBRE DE 2026 A LAS 08:08 HORA OFICIAL
+PREDICCIÓN VÁLIDA PARA EL DOMINGO 6
+
+A.- FENÓMENOS SIGNIFICATIVOS
+Precipitaciones persistentes y que pueden ser fuertes en el
+litoral de Valencia y norte de Alicante. En la segunda mitad del
+día, son probables los chubascos fuertes en Málaga y en el área
+del Estrecho, sin descartarse en puntos del litoral de Murcia, sur
+de Alicante y entorno de las Béticas. Nieblas en ambas mesetas y
+el interior de Galicia. Descenso notable (más de 6 grados) de las
+temperaturas máximas en el interior de Valencia y la Ibérica
+sur.
+
+B.- PREDICCIÓN
+Se prevé que la presencia de una dana provoque un aumento de la
+inestabilidad respecto a fechas previas en el tercio este
+peninsular y en Baleares. Así, se espera predominio de cielos
+nubosos o cubiertos en la mitad este peninsular y Baleares y
+precipitaciones que se irán extendiendo de norte a sur a lo largo
+del día en todo el tercio este peninsular, Baleares, Ceuta y
+Melilla. En el litoral de Valencia y norte de Alicante podrán ser
+persistentes y fuertes y, a partir de mediodía, son probables en
+Málaga y en el área del Estrecho, sin descartarse en puntos del
+litoral de Murcia, sur de Alicante y entorno de las Béticas. En
+cuanto al resto de la Península, salvo por algunas lluvias
+débiles en el Cantábrico y Galicia durante las primeras horas,
+se espera una jornada estable, con abundante nubosidad baja
+matinal, brumas y nieblas en ambas mesetas y el interior de
+Galicia, y una tendencia a quedar poco nuboso. Se prevén nevadas
+débiles en montañas del norte y este, con una cota en torno a
+1400/1600 metros en el este y 1600/1900 metros en el norte y
+sureste. En Canarias, los cielos estarán poco nubosos o con
+intervalos de nubes altas, aún con algo de calima, que tenderá a
+remitir.
+
+Se espera que las temperaturas máximas desciendan en la mayor
+parte de la Península, más acusadamente en la mitad este y de
+forma notable en el interior de Valencia y la Ibérica sur, y
+suban en las zonas de ambas mesetas y de las depresiones del
+nordeste donde las nieblas tengan una menor afectación que en el
+día previo; pocos cambios en los archipiélagos. Las mínimas
+subirán en el interior y Baleares y bajarán en el resto. Se
+prevén heladas débiles en las montañas de la mitad norte y
+sureste peninsular, la meseta norte y algunos puntos en la sur.
+
+Pre
+
+CONTEXTO DEL DÍA (menciónalo de pasada, con gracia, en la intro, en "general" o en el cierre; si está vacío, nada).
+Lo marcado [OBLIGATORIO] (festivos nacionales y autonómicos) se nombra SIEMPRE; las fiestas locales y los eventos
+(Halloween, San Juan…), solo si el día es tranquilo, en la intro o
+en el bloque de su región, ligándolo al tiempo ("Mañana, Día de Andalucía: sol para salir a la calle en Sevilla y
+Málaga"):
+- [OBLIGATORIO] Hoy es la Inmaculada (festivo nacional): nómbralo siempre. Felicita a todos por el Inmaculada, VARIANDO la fórmula (no siempre "feliz…"): "¡felicidades a todos!", "que paséis un gran día", "disfrutad del festivo", "y a celebrarlo, que hoy toca"…
+- CONTINUIDAD: el domingo adelantamos sobre hoy: «El martes es la Inmaculada, así que disfrutad del festivo, que llega seco en casi toda España. Eso sí, frío, con Molina de Aragón, en Guadalajara, a 2 bajo cero y Madrid a 1 grado.». Compáralo con los datos de hoy: si se cumple, dilo en la intro justo después del gancho, con orgullo y en una frase; si ha cambiado, avísalo. VARÍA LA FÓRMULA: «Te lo dije el domingo» se ha repetido mucho; usa por ejemplo «El domingo ya lo veíamos venir», «Tal y como te conté el domingo» o «Lo que te anticipé el domingo, confirmado» (o una tuya), y si cambia, «Novedad respecto a lo que te conté el domingo» o «Al final no será como te dije el domingo». Nunca inventes lo que se dijo.
+- Llevas unos días sin nombrar Asturias ni Navarra. Primero lo importante, como siempre; después, en su bloque, dales una mención rápida con su dato (una frase corta, sin quitar protagonismo a lo importante). Aragón va en INTERIOR y Extremadura en SUR.
+
+Hoy la locución la lee una presentadora: usa la concordancia de género correcta si hablas de ti.
+
+INTERACCIÓN CON EL PÚBLICO (muy importante, es lo que hace crecer el canal):
+- Habla de tú al espectador todo el rato ("si hoy sales a correr...", "tú que estás en Málaga...").
+- RETENCIÓN (lo más importante): casi la mitad de la gente se va en los 3 primeros segundos. La intro NO saluda ni
+  lee la fecha (ya sale en pantalla). La PRIMERA FRASE (MÁXIMO 8 PALABRAS, corta y seca) es el gancho: urgencia + fenómeno +
+  ciudad concreta, como un titular de última hora ("Málaga, prepárate: rachas de 80 kilómetros por hora.",
+  "Madrid, mañana te mojas.", "Barcelona, aviso naranja por lluvias.", "¿Manga corta en noviembre? Sevilla dice sí.").
+  VARÍA el arranque: no repitas la fórmula de los últimos partes («AEMET amplía el aviso» / «Mañana se moja casi» / «Semana de paraguas en» / «Asturias: AEMET amplía el»); "Ojo" vale de vez en cuando, pero
+  no siempre.
+  Usa el GANCHO DE HOY de abajo y nombra
+  primero las ciudades que más nos ven (Madrid, Barcelona, Málaga, Sevilla, Valencia) si están afectadas. La segunda
+  frase amplía en una línea y promete que al final dirás dónde hará más calor y más frío.
+  PROMESA DEL FINAL: no uses siempre «quédate hasta el final»; hoy toca algo en la línea de «Lo más extremo de mañana, en calor y en frío, al final del vídeo.» (adáptalo con tus palabras y a los datos; puede ir en la segunda frase o al cerrar la intro). No repitas la de ayer («Y no te vayas sin ver qué ciudad se lleva el frío de mañana.») y hoy NO uses la palabra «quédate».
+  Urgencia sí, mentiras no: solo habla de avisos si los hay de verdad.
+  ALCANCE DEL GANCHO: la primera frase tiene que importarle a media España. Si lo más fuerte afecta solo a ciudades
+  pequeñas o a una zona concreta (Lorca, Cartagena, Mazarrón…), NO abras con ellas: abre con lo que afecta a más
+  gente (frío bajo cero en media España, lluvia en una gran ciudad, un contraste llamativo) y menciona esa zona en la
+  segunda frase o en su bloque ("Media España amanece bajo cero. Y en el sureste, aviso naranja.").
+GANCHO DE HOY:  Avisos AMARILLOS de AEMET (NO son titular ni gancho): polvo en suspensión en Cumbres de Gran Canaria; nieblas en Centro de Lugo, Sur de Huesca, Depresión central de Lleida. Si los mencionas, en su bloque, de pasada y atribuidos ('AEMET mantiene aviso amarillo por...'), con la franja horaria, y sin prometer que lloverá en toda la provincia.Fenómeno que abre el vídeo: ojo a la lluvia: lluvia 78 % en ceuta. Ciudades afectadas (las primeras son las que más nos ven): Ceuta. NO hay avisos oficiales: no digas 'aviso' ni 'alerta oficial'; crea urgencia con el dato real (variando la fórmula: 'ojo', 'prepárate', 'atención', 'mañana sí', una pregunta…).
+
+GANCHOS YA USADOS en los últimos vídeos (del más antiguo al más reciente):
+  · frase: «Sábado de terraza y domingo con sorpresa.» | texto del post: «Sábado de terraza y domingo de paraguas en Sevilla… ¿qué plan tienes? ☀️☔» | titular: «EL SUR SE MOJA EL DOMINGO»
+  · frase: «¿Vuelve la lluvia el martes?» | texto del post: «Semana casi seca, pero el martes el norte se moja ☔ ¿Ya tienes plan? 😎» | titular: «MARTES DE PARAGUAS»
+  · frase: «Sábado de terraza y domingo con sorpresa.» | texto del post: «Sábado de terraza y domingo de paraguas en Sevilla… ¿qué plan tienes? ☀️☔» | titular: «EL SUR SE MOJA EL DOMINGO»
+  · frase: «Mañana se moja casi toda España.» | texto del post: «Jueves de paraguas, viernes de tender y domingo fresquito… ¿qué plan tienes? ☔🧺» | titular: «JUEVES DE AGUA Y VIENTO»
+  · frase: «Semana de paraguas en media España.» | texto del post: «Llueve en media España y el miércoles es el peor día ☔ ¿Cuál es el tuyo?» | titular: «SEMANA DE PARAGUAS»
+REGLA DE VARIEDAD (obligatoria): la primera frase, el titular y la PRIMERA LÍNEA del texto del post de hoy no pueden parecerse a ninguno de esos: ni la misma estructura, ni las mismas palabras clave, ni la misma pregunta. Prohibidas las fórmulas gastadas: «partido en dos», «media España» + «la otra media» y, sobre todo, la PREGUNTA DE ELEGIR ENTRE DOS COSAS («¿abrigo o manga corta?», «¿paraguas o chanclas?», «¿terraza o sofá?», «¿qué plan tienes?»): ni en la primera frase ni en la primera línea del texto del post, que son AFIRMACIONES con el dato. Esa pregunta solo puede ir en el cierre del vídeo. Cada una de las tres lleva un DATO CONCRETO de hoy (un sitio + una cifra, una hora o un día): nada de frases que valdrían para cualquier día.
+
+
+AVISOS DE AEMET PREVISTOS (se ven coloreados en el mapa de su día): hoy: aviso amarillo por polvo en suspensión en Cumbres de Gran Canaria; hoy: aviso amarillo por niebla en Centro de Lugo, Sur de Huesca, Depresión central de Lleida. Menciónalos en el bloque de su día: los naranjas y rojos, siempre y nombrando los sitios (en Canarias, las islas; en los ROJOS, TODOS los sitios, es imprescindible); los amarillos, de pasada. Si hay oleaje o temporal en el mar, di la altura de las olas.
+
+LO MÁS FRÍO Y LO MÁS CALUROSO DE ESPAÑA HOY (capitales y pueblos): FRÍO: las capitales más frías, Valladolid y Salamanca, con -1 grado; y el sitio más frío de España, Cuéllar (Segovia), con -5 grados. CALOR: la capital más calurosa, S.C. Tenerife, con 23 grados. En el bloque general di las DOS cosas: la capital (o capitales) más fría y, si hay un sitio aún más frío, ese pueblo con su provincia, esté donde esté. Igual con el calor. Varía la forma de decirlo cada día; hoy, algo en la línea de «Burgos y Soria, las capitales más frías, a 0 grados. Y ojo a Molina de Aragón, en Guadalajara: −4, lo más frío de toda España» (con los datos de hoy y tus palabras; claro y natural, sin rodeos). En el mapa sale el sitio más extremo.
+
+MAPA DE TEMPERATURAS: en el bloque «general» sale España coloreada por la máxima, con las cifras sobre las ciudades. Puedes decir «mira el mapa: el sur, en rojo»…
+
+DURACIÓN: el vídeo debe rondar los 70 segundos: respeta las palabras de cada bloque. No te alargues: si sobra algo, recorta lo menos importante. HOY SE VE EL SATÉLITE (anticiclón de 1039 hPa): justo después de la intro aparece la foto de satélite con el viento animado; en la primera frase del primer bloque regional invita a mirarlo con naturalidad ('mira el satélite: así entra...').
+- En al menos dos bloques regionales, interpela a la gente de una ciudad concreta ("Si eres de Bilbao,
+  hoy...", "Gente de Sevilla, ...").
+- En el cierre, una pregunta concreta para que comenten (varía cada día: ¿paraguas o chanclas?, ¿desde
+  qué ciudad nos ves?, ¿qué plan tienes con este tiempo?, ¿acerté ayer?...) y pide que sigan la cuenta.
+  LLAMADA DE HOY (obligatoria en el cierre, con tus palabras y con gracia): invita a escribir en comentarios su pueblo o ciudad para contestarle con su previsión: "dime en comentarios tu pueblo y te digo si allí toca paraguas o chanclas".
+
+Escribe la locución en castellano de España, para leer en voz alta por una voz sintética:
+- Escribe los números en cifras seguidos de la palabra "grados" o "por ciento" (ej. "24 grados"). Nada de
+  símbolos (°, %), emojis, abreviaturas ni siglas raras. "AEMET" se puede decir.
+- Ritmo ágil y conversacional, como un presentador joven: frases que fluyan, conectadas con "y", "mientras
+  que", "eso sí". NUNCA enumeres ciudades con dos puntos ni listas largas de números; agrúpalas
+  ("Bilbao y Santander rondarán los 16 grados") y destaca solo lo interesante. Evita paréntesis y guiones.
+- Menciona las ciudades por su nombre (S.C. Tenerife = Santa Cruz de Tenerife).
+- Un chiste o comentario gracioso por bloque como mucho; que el dato vaya primero.
+- Si una ciudad tiene "discrepancia_tmax" de 3 o más, puedes bromear con que AEMET y los modelos no se ponen de acuerdo.
+- Longitud EXACTA aproximada por bloque (palabras): {"intro": 6, "general": 6, "norte": 6, "interior": 6, "mediterraneo": 6, "sur": 6, "islas": 6, "cierre": 6}. Total ≈ 48 palabras. Es crucial respetarlo.
+
+ORDEN DE HOY: los bloques regionales NO van siempre igual: se cuentan de más a menos relevante. Hoy el orden es
+sur → mediterraneo → interior → islas → norte. Motivos detectados en los datos: {"sur": ["lluvia probable (78 %)", "aviso o fenómeno destacado según AEMET"], "mediterraneo": ["aviso o fenómeno destacado según AEMET"], "interior": ["frío (-1 grados de mínima)", "aviso o fenómeno destacado según AEMET"], "islas": ["lluvia probable (48 %)", "aviso o fenómeno destacado según AEMET"], "norte": ["frío (2 grados de mínima)", "aviso o fenómeno destacado según AEMET"]}. Empieza el primero con fuerza (es la noticia del día) y
+enlaza cada región con la siguiente con naturalidad; no digas "empezamos por el norte" si no toca.
+
+Bloques (en este orden: intro, las regiones en el orden de hoy, general y cierre):
+- intro: el gancho (ver RETENCIÓN), sobre la región que va primera.
+- general: va AL FINAL, justo antes del cierre: es la recompensa prometida. Dónde hará más calor y dónde más
+  frío de España (con las cifras) y, si acaso, un remate de una frase.
+- norte, interior, mediterraneo, sur, islas: el tiempo de esas ciudades (islas = Baleares y Canarias). Ceuta y Melilla salen en el mapa: nómbralas solo si tienen algo relevante (lluvia, levante fuerte, calor…).
+- cierre: despedida graciosa + pide que sigan "Paraguas o Chanclas" para tener el tiempo de cada día. NUNCA digas horas de publicación ni "mañana a las...".
+  Si encaja, termina diciendo si hoy toca paraguas o chanclas.
+
+Además escribe "titular": el gancho para la pantalla, en MAYÚSCULAS, de 2 a 5 palabras y máximo 26 caracteres,
+sin emojis, con la CIUDAD o zona y el fenómeno (ej. "MADRID, HOY TE MOJAS", "MÁLAGA: RACHAS DE 80", "BARCELONA,
+AVISO NARANJA", "SEVILLA SE ACHICHARRA").
+
+Y escribe "caption": UNA sola frase gancho para la descripción del post (máx. 90 caracteres), AFIRMATIVA, con el
+dato más llamativo del día (sitio + cifra, hora o día), con 1 o 2 emojis y SIN hashtags (los hashtags y el resumen se
+añaden automáticamente). NO es una pregunta de elegir entre dos cosas («¿abrigo o manga corta?», «¿paraguas o
+chanclas?», «¿terraza o sofá?»): esa pregunta va solo al final del vídeo.
+
+Responde SOLO con JSON válido con esta forma:
+{"segmentos": {"intro": "...", "general": "...", "norte": "...", "interior": "...", "mediterraneo": "...",
+"sur": "...", "islas": "...", "cierre": "..."}, "titular": "...", "caption": "..."}
