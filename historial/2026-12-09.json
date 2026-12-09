@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-09",
+ "duracion": 77.03,
+ "caption": "Salamanca a 1 bajo cero y Tenerife a 23: 16 grados de diferencia 🥶🌴\n\nEl tiempo en España hoy, miércoles 9 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Salamanca\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Ceuta",
+ "portada_ms": 0,
+ "origen_guion": "claude",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "SALAMANCA, 1 BAJO CERO",
+ "voz": "femenina",
+ "guion": {
+  "intro": "Salamanca amanece a 1 bajo cero. Sin sorpresas respecto al domingo. Quédate, que al final te digo dónde hará más calor y más frío.",
+  "interior": "Abrígate, Valladolid: 0 grados de mínima y 9 de máxima. Zaragoza, cierzo con rachas de 52. AEMET mantiene aviso amarillo por frío en Albarracín, con hasta menos 6 grados.",
+  "sur": "Sevilla, sol y 18 grados. Solo Ceuta saca el paraguas por la mañana, con cuatro gotas: AEMET lo ve claro, los modelos no.",
+  "mediterraneo": "Valencia, sol y nubes con 16 grados; Alicante sube a 19. AEMET mantiene aviso amarillo costero en el Ampurdán y Menorca.",
+  "islas": "Santa Cruz de Tenerife marca 23 grados, 16 más que Salamanca: de abrigo a camiseta. Eso sí, AEMET avisa en amarillo de olas de 4 metros en Tenerife, Gran Canaria y La Palma.",
+  "norte": "Vigo, sol y 15 grados; Bilbao, muy nuboso y 11; Logroño, 9 con rachas de 35. AEMET mantiene aviso amarillo por niebla en Lugo.",
+  "general": "La capital más fría, Salamanca, con menos 1 grado; pero Cuéllar, en Segovia, se lleva menos 5. Y el calor, Santa Cruz de Tenerife con 23 grados.",
+  "cierre": "¿Cuántos grados marca tu ciudad? Sigue Paraguas o Chanclas. Hoy, ni paraguas."
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "¿Paraguas o chanclas mañana en tu ciudad? Escríbela y salimos de dudas 👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-09T06:27:28.277Z"
+     },
+     "success": true,
+     "platform_post_id": "7717186817208012071",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7717186817208012071",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 13606540,
+     "post_title": "Salamanca a 1 bajo cero y Tenerife a 23: 16 grados de diferencia 🥶🌴\n\nEl tiempo en España hoy, miércoles 9 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Salamanca\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Ceuta",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 77.034,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7717186192084830247",
+     "first_comment_posted": true,
+     "request_id": "9a75b75e3de5430890f3401e517d43b1",
+     "request_id_logs": "9a75b75e3de5430890f3401e517d43b1",
+     "job_id": "4c4d312f1fbc4385bff1ef5ad8985304",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-09T06:27:28.277Z"
+   },
+   "request_id": "9a75b75e3de5430890f3401e517d43b1"
+  }
+ },
+ "youtube": {
+  "id": "DQfFapnUmRE",
+  "url": "https://youtube.com/shorts/DQfFapnUmRE",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-09T06:28:40.006Z"
+   },
+   "success": true,
+   "platform_post_id": "18158986132533297",
+   "post_url": "https://www.instagram.com/reel/Dgt70X5vcCd/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 13606540,
+   "post_title": "Salamanca a 1 bajo cero y Tenerife a 23: 16 grados de diferencia 🥶🌴\n\nEl tiempo en España hoy, miércoles 9 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Salamanca\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "Salamanca a 1 bajo cero y Tenerife a 23: 16 grados de diferencia 🥶🌴\n\nEl tiempo en España hoy, miércoles 9 de diciembre 🇪🇸\n🌧️ Lluvia en Ceuta\n🔥 Máxima: 23° en S.C. Tenerife\n🥶 Mínima: -1° en Salamanca\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 77.034,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "27b44e36020c49aca247a4e594b49fec",
+   "request_id_logs": "27b44e36020c49aca247a4e594b49fec",
+   "job_id": "a3a158b2778b45c6918a041984bdff25",
+   "request_total_platforms": 1
+  }
+ }
+}
