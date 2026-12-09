@@ -1186,7 +1186,9 @@
   "7716827853677462295",
   "7716863587244278550",
   "7716971480090116903",
-  "7717248884937884438"
+  "7717248884937884438",
+  "7717389182100243222",
+  "7717392359423820583"
  ],
  "hechas": [
   {
@@ -1957,6 +1959,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Mañana en Granada: 15°/3°, 0 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-09",
+   "clave": "segovia|2026-12-10",
+   "lugar": "Segovia",
+   "usuarios": [
+    "blackblack145"
+   ],
+   "motor": "solo texto",
+   "resumen": "Mañana en Segovia: 5°/-3°, 0 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
