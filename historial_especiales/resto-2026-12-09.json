@@ -1,0 +1,132 @@
+{
+ "tipo": "resto",
+ "fecha": "2026-12-09",
+ "caption": "Mañana hasta -6 grados en Burgos y el viernes entra agua en Santander ❄️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 10: máx. 22°\n☁️ Viernes 11: máx. 24° · lluvia en Santander, Bilbao\n☀️ Sábado 12: máx. 25° · lluvia en Santander, Bilbao\n☀️ Domingo 13: máx. 22°\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "MENOS SEIS EN EL INTERIOR",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 99.73,
+ "guion": {
+  "intro": "Mañana, hasta seis grados bajo cero. Quédate, que al final va el mejor día de la semana y el peor.",
+  "jueves": "Mañana, seco casi todo el país, pero muy frío en el interior, con aviso amarillo por menos seis grados en la Ibérica de Burgos, Sanabria y la Ibérica zaragozana. Salamanca no pasa de 5 y Valladolid de 8, y los modelos no se ponen de acuerdo. Bilbao, 14. Sevilla, 18 y Murcia, 17. Badajoz, 12 con niebla. En Canarias, aviso por olas de 4 metros y polvo. Abrígate.",
+  "viernes": "El viernes entra agua en el Cantábrico, con Santander al 94 por ciento y Bilbao al 87. Aviso por rachas de 90 kilómetros por hora en el Pirineo oscense, Lleida y sur de Tarragona. Astorga baja a menos 2. Badajoz, entre 8 y 14 según el modelo. Paraguas en el norte.",
+  "sabado": "Sábado de sol en el sur y el Mediterráneo, con Málaga a 20 y Murcia a 18. En Bilbao y Santander, posibles chubascos, así que paraguas por si acaso. Las Palmas llega a 25 grados y La Aldea de San Nicolás, en Las Palmas, a 26. Aprovecha la terraza.",
+  "domingo": "Domingo tranquilo y casi todo seco, con Murcia a 19, Sevilla a 18 y Badajoz a 14. Solo Santander tiene un 30 por ciento de posibles chubascos. Valladolid se queda en 8 grados, así que chaqueta. Buen día de excursión.",
+  "general": "El mejor, el domingo, casi seco y con Murcia a 19 grados. El peor, el viernes, con agua en el Cantábrico, rachas de 90 y Astorga a menos 2.",
+  "cierre": "¿Excursión o sofá el domingo? Sigue la cuenta."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 25 s (desde el 0:08)"
+  ]
+ },
+ "primer_comentario": "¿Paraguas o chanclas mañana en tu ciudad? Escríbela y salimos de dudas 👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-09T19:27:12.118Z"
+     },
+     "success": true,
+     "platform_post_id": "7717387872986303777",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7717387872986303777",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 15852131,
+     "post_title": "Mañana hasta -6 grados en Burgos y el viernes entra agua en Santander ❄️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 10: máx. 22°\n☁️ Viernes 11: máx. 24° · lluvia en Santander, Bilbao\n☀️ Sábado 12: máx. 25° · lluvia en Santander, Bilbao\n☀️ Domingo 13: máx. 22°\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 99.734,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7717387674960594983",
+     "first_comment_posted": true,
+     "request_id": "e581346ec158443aba11415dfd6d92b4",
+     "request_id_logs": "e581346ec158443aba11415dfd6d92b4",
+     "job_id": "e9febaff7ce444af812815698b9011c4",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-09T19:27:12.118Z"
+   },
+   "request_id": "e581346ec158443aba11415dfd6d92b4"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "zqWG-KuQ1A4",
+  "url": "https://youtube.com/shorts/zqWG-KuQ1A4",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-09T19:29:23.013Z"
+   },
+   "success": true,
+   "platform_post_id": "17958826704294599",
+   "post_url": "https://www.instagram.com/reel/DgvVK9Dt1dK/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 15852131,
+   "post_title": "Mañana hasta -6 grados en Burgos y el viernes entra agua en Santander ❄️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 10: máx. 22°\n☁️ Viernes 11: máx. 24° · lluvia en Santander, Bilbao\n☀️ Sábado 12: máx. 25° · lluvia en Santander, Bilbao\n☀️ Domingo 13: máx. 22°\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Mañana hasta -6 grados en Burgos y el viernes entra agua en Santander ❄️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 10: máx. 22°\n☁️ Viernes 11: máx. 24° · lluvia en Santander, Bilbao\n☀️ Sábado 12: máx. 25° · lluvia en Santander, Bilbao\n☀️ Domingo 13: máx. 22°\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 99.734,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "111c0226db054ba6bcbf2c0dfb0a6aeb",
+   "request_id_logs": "111c0226db054ba6bcbf2c0dfb0a6aeb",
+   "job_id": "d79de4f1bfd740d988f7b604eb5a2535",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
