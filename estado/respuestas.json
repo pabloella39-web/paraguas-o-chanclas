@@ -1202,7 +1202,8 @@
   "7717931973789352726",
   "7717951742621975335",
   "7717975109411341078",
-  "7718131785285239574"
+  "7718131785285239574",
+  "7718142766367015702"
  ],
  "hechas": [
   {
@@ -1984,6 +1985,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Mañana en Segovia: 5°/-3°, 0 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-11",
+   "clave": "vitoriagasteiz|2026-12-12",
+   "lugar": "Vitoria",
+   "usuarios": [
+    "ivonny610"
+   ],
+   "motor": "solo texto",
+   "resumen": "Mañana en Vitoria: 11°/7°, 13 % de lluvia → paraguas.",
    "publicado": true
   }
  ],
