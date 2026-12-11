@@ -57,16 +57,16 @@
  },
  "2026-12-11": {
   "min": {
-   "valor": -2.9,
-   "sitio": "Lagunas de Somoza",
-   "zona": "León",
-   "hora": "2026-12-10T23:00:00+0000"
+   "valor": -5.3,
+   "sitio": "Puerto el Pico",
+   "zona": "Ávila",
+   "hora": "2026-12-11T04:00:00+0000"
   },
   "max": {
-   "valor": 23.5,
-   "sitio": "San Bartolome Tirajana-c.insular Turismo",
-   "zona": "Las Palmas",
-   "hora": "2026-12-10T23:00:00+0000"
+   "valor": 24.0,
+   "sitio": "Tacorón-lapillas-tortuga",
+   "zona": "Santa Cruz de Tenerife",
+   "hora": "2026-12-11T02:00:00+0000"
   }
  }
 }
