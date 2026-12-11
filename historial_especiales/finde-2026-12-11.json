@@ -1,0 +1,130 @@
+{
+ "tipo": "finde",
+ "fecha": "2026-12-11",
+ "caption": "Bilbao recibe 7 litros el sábado y Valladolid no pasa de 7 grados 🌧️🧣\n\nEl tiempo del fin de semana en España, 12-13 de diciembre 🇪🇸\n☀️ Mejor plan: Las Palmas (23° / 22°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Bilbao, Palma, S.C. Tenerife\n\n#eltiempo #finde #tiempofindesemana #paraguasochanclas",
+ "titular": "SÁBADO MOJADO EN BILBAO",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 82.63,
+ "guion": {
+  "intro": "Bilbao se empapa el sábado con 7 litros. Casi toda España se libra, aunque Valladolid pide bufanda. Te guardo para el final dónde toca terraza y dónde toca sofá.",
+  "sabado": "Mañana sábado la lluvia se queda en el Cantábrico, lo único que se pinta en el mapa, con unos 7 litros por metro cuadrado en Bilbao y lluvia segura en San Sebastián. En Gijón hay nubes y 14 grados, y niebla en el centro de Lugo. Valladolid solo llega a 7 y Puigcerdà baja a menos 1, mientras Madrid y Toledo tienen sol con 12 y 13 grados. Ojo al viento en Tarragona y Castellón, y a olas de 4 metros en Ampurdán y Menorca. Málaga sube a 21, y Tenerife, Gran Canaria y Lanzarote tienen aviso por polvo en suspensión.",
+  "domingo": "El domingo el norte se calma, con algún chubasco suelto en Bilbao y Santander, y ojo que los modelos no se ponen de acuerdo en Bilbao. Salamanca amanece a 0 grados. Hay niebla en la meseta de Ávila, la de Burgos y el Bierzo, y el polvo sigue en Canarias.",
+  "general": "Terraza para Málaga, con 21 grados y sol, y para Almería, con 20. Si quieres calor de verdad, Santa Cruz de Tenerife marca 24 y Adeje 25. Sofá y manta para Bilbao y para Valladolid, que no pasa de 7.",
+  "cierre": "¿Terraza o sofá este finde? Te leo, y sigue la cuenta para tener el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 31 s (desde el 0:14)"
+  ]
+ },
+ "primer_comentario": "¿Desde qué pueblo nos ves? Te contesto con tu previsión de mañana 🌦️👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-11T19:27:42.034Z"
+     },
+     "success": true,
+     "platform_post_id": "7718130011441499425",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7718130011441499425",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 13588360,
+     "post_title": "Bilbao recibe 7 litros el sábado y Valladolid no pasa de 7 grados 🌧️🧣\n\nEl tiempo del fin de semana en España, 12-13 de diciembre 🇪🇸\n☀️ Mejor plan: Las Palmas (23° / 22°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Bilbao, Palma, S.C. Tenerife\n\n#eltiempo #finde #tiempofindesemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 82.634,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7718129728020056097",
+     "first_comment_posted": true,
+     "request_id": "af7466149e144d7591dd0971978fb4c5",
+     "request_id_logs": "af7466149e144d7591dd0971978fb4c5",
+     "job_id": "db386e67d0ba40e2a44b1ac6f538fc94",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-11T19:27:42.034Z"
+   },
+   "request_id": "af7466149e144d7591dd0971978fb4c5"
+  }
+ },
+ "tipo_youtube": "finde",
+ "youtube": {
+  "id": "8qk-XLLtf2I",
+  "url": "https://youtube.com/shorts/8qk-XLLtf2I",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-11T19:29:56.834Z"
+   },
+   "success": true,
+   "platform_post_id": "18444720628144258",
+   "post_url": "https://www.instagram.com/reel/Dg0e0NRhLKP/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 13588360,
+   "post_title": "Bilbao recibe 7 litros el sábado y Valladolid no pasa de 7 grados 🌧️🧣\n\nEl tiempo del fin de semana en España, 12-13 de diciembre 🇪🇸\n☀️ Mejor plan: Las Palmas (23° / 22°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Bilbao, Palma, S.C. Tenerife\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempofindesemana #meteorologia",
+   "post_caption": "Bilbao recibe 7 litros el sábado y Valladolid no pasa de 7 grados 🌧️🧣\n\nEl tiempo del fin de semana en España, 12-13 de diciembre 🇪🇸\n☀️ Mejor plan: Las Palmas (23° / 22°)\n🔥 Máxima del finde: 24° en S.C. Tenerife\n🌧️ Lluvia en Bilbao, Palma, S.C. Tenerife\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempofindesemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 82.634,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "04bf295d699b4a21b51471893e1dc371",
+   "request_id_logs": "04bf295d699b4a21b51471893e1dc371",
+   "job_id": "113ab4c791f747a1bd722db09ed4156e",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
