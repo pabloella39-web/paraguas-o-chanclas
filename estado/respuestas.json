@@ -1206,7 +1206,8 @@
   "7718142766367015702",
   "7718194669187875606",
   "7718176375685710614",
-  "7718173717914272551"
+  "7718173717914272551",
+  "7718293142659072790"
  ],
  "hechas": [
   {
@@ -1999,6 +2000,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Mañana en Vitoria: 11°/7°, 13 % de lluvia → paraguas.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-12",
+   "clave": "la rioja|2026-12-12",
+   "lugar": "Logroño",
+   "usuarios": [
+    "ricardopedraza908"
+   ],
+   "motor": "solo texto",
+   "resumen": "Hoy en Logroño: 13°/8°, 5 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
