@@ -63,10 +63,10 @@
    "hora": "2026-12-12T07:00:00+0000"
   },
   "max": {
-   "valor": 24.2,
-   "sitio": "Tacorón-lapillas-tortuga",
+   "valor": 25.0,
+   "sitio": "Tenerife",
    "zona": "Santa Cruz de Tenerife",
-   "hora": "2026-12-12T03:00:00+0000"
+   "hora": "2026-12-12T11:00:00+0000"
   }
  }
 }
