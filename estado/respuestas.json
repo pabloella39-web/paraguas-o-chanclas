@@ -1211,7 +1211,9 @@
   "7718677883338998567",
   "7718675302222021398",
   "7718688969999434529",
-  "7718702694949028630"
+  "7718702694949028630",
+  "7718888726876652310",
+  "7718892756010124054"
  ],
  "hechas": [
   {
@@ -2038,6 +2040,17 @@
    "motor": "solo texto",
    "resumen": "Hoy en Huesca: 12°/3°, 0 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
+  },
+  {
+   "fecha": "2026-12-13",
+   "clave": "barcelona|2026-12-14",
+   "lugar": "Barcelona",
+   "usuarios": [
+    "javiersilva_nyc30"
+   ],
+   "motor": "solo texto",
+   "resumen": "Mañana en Barcelona: 16°/7°, 0 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
   }
  ],
  "v2": true,
@@ -2413,7 +2426,8 @@
   "7717951742621975335",
   "7717975109411341078",
   "7718173717914272551",
-  "7718688969999434529"
+  "7718688969999434529",
+  "7718888726876652310"
  ],
  "fallos": {
   "7701261555031114528": 1,
