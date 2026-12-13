@@ -1210,7 +1210,8 @@
   "7718293142659072790",
   "7718677883338998567",
   "7718675302222021398",
-  "7718688969999434529"
+  "7718688969999434529",
+  "7718702694949028630"
  ],
  "hechas": [
   {
@@ -2025,6 +2026,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Hoy en Granada: 15°/2°, 0 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-13",
+   "clave": "huesca|2026-12-13",
+   "lugar": "Huesca",
+   "usuarios": [
+    "rizos4671"
+   ],
+   "motor": "solo texto",
+   "resumen": "Hoy en Huesca: 12°/3°, 0 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
