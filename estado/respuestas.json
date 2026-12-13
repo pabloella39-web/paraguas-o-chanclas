@@ -1207,7 +1207,9 @@
   "7718194669187875606",
   "7718176375685710614",
   "7718173717914272551",
-  "7718293142659072790"
+  "7718293142659072790",
+  "7718677883338998567",
+  "7718675302222021398"
  ],
  "hechas": [
   {
@@ -2011,6 +2013,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Hoy en Logroño: 13°/8°, 5 % de lluvia → ni uno ni otro: chaqueta.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-13",
+   "clave": "granada|2026-12-13",
+   "lugar": "Granada",
+   "usuarios": [
+    "lolirodriguez047"
+   ],
+   "motor": "solo texto",
+   "resumen": "Hoy en Granada: 15°/2°, 0 % de lluvia → ni uno ni otro: chaqueta.",
    "publicado": true
   }
  ],
