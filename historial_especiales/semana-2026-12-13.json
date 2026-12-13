@@ -1,0 +1,136 @@
+{
+ "tipo": "semana",
+ "fecha": "2026-12-13",
+ "caption": "Lunes y martes sin lluvia y el jueves hasta 11 litros en Granada ☔🧥\n\nEl tiempo de la semana que viene en España 🇪🇸\n☀️ Lunes 14: máx. 22°\n☁️ Martes 15: máx. 23°\n☁️ Miércoles 16: máx. 24° · lluvia en A Coruña, Oviedo\n🌧️ Jueves 17: máx. 21° · lluvia en A Coruña, Oviedo\n🌧️ Viernes 18: máx. 21° · lluvia en A Coruña, Santander\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "SECO HASTA EL MIÉRCOLES",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 102.87,
+ "guion": {
+  "intro": "La Península no ve lluvia hasta el miércoles. Y al final te digo el mejor día de la semana y el que más te va a fastidiar.",
+  "lunes": "Mañana no llueve en la Península. Eso sí, el interior norte amanece helado, con León a 3 grados y Valladolid a 6, así que chaquetón. Bilbao y A Coruña, nublados pero a 16. En Extremadura hay aviso amarillo por niebla, y Logroño sopla con rachas de 30 kilómetros por hora. Murcia y Sevilla llegan a 19, ideal para tender. En La Palma, aviso amarillo por 15 litros en una hora.",
+  "martes": "Martes seco, pero Salamanca, la capital más fría, baja a menos 1 grado. Niebla en Ávila y Burgos, y olas de 3 metros en Galicia, lejos de los diques.",
+  "miercoles": "El miércoles A Coruña recibe 16 litros, aquí no hay duda, con olas de 3 metros. Posibles chubascos en Badajoz, hasta 8 litros. El Burgo de Osma, en Soria, el sitio más frío, a menos 3 grados.",
+  "avisos_jueves": "Olas de 4,5 metros en A Coruña, lejos de los diques, y nieve desde 1.300 metros en Picos de Europa.",
+  "jueves": "Jueves de paraguas y posibles chubascos casi en todas partes. Fíjate en el mapa, donde Granada y Ceuta pueden recibir unos 10 litros.",
+  "avisos_viernes": "Olas de 4,7 metros en Galicia y 4,2 en Cantabria, y nieve desde 1.200 metros en Picos de Europa.",
+  "viernes": "Viernes con posibles chubascos, unos 7 litros en Barcelona. En A Coruña, paraguas fijo.",
+  "general": "El mejor día, el lunes, seco y con 19 grados en Sevilla y Murcia. El peor, el jueves, con lluvia casi general y hasta 11 litros en Granada.",
+  "cierre": "¿Qué día te mojas? Sigue la cuenta y tendrás el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "la ficha de SANTANDER no cabe junto a su zona y no se pone",
+   "plano casi quieto durante 24 s (desde el 0:08)"
+  ]
+ },
+ "primer_comentario": "¿Acerté en tu pueblo? Cuéntame cómo está el cielo por ahí y te doy la previsión de mañana 👀",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-13T19:27:33.749Z"
+     },
+     "success": true,
+     "platform_post_id": "7718872185296735521",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7718872185296735521",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 16641513,
+     "post_title": "Lunes y martes sin lluvia y el jueves hasta 11 litros en Granada ☔🧥\n\nEl tiempo de la semana que viene en España 🇪🇸\n☀️ Lunes 14: máx. 22°\n☁️ Martes 15: máx. 23°\n☁️ Miércoles 16: máx. 24° · lluvia en A Coruña, Oviedo\n🌧️ Jueves 17: máx. 21° · lluvia en A Coruña, Oviedo\n🌧️ Viernes 18: máx. 21° · lluvia en A Coruña, Santander\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 102.867,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7718871898553190433",
+     "first_comment_posted": true,
+     "request_id": "1a846e425e614ae0a5e70b58223b8b64",
+     "request_id_logs": "1a846e425e614ae0a5e70b58223b8b64",
+     "job_id": "8e347acccb5841caa7df0d35967f212f",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-13T19:27:33.749Z"
+   },
+   "request_id": "1a846e425e614ae0a5e70b58223b8b64"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "EjlfMWmRIGY",
+  "url": "https://youtube.com/shorts/EjlfMWmRIGY",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-13T19:28:48.746Z"
+   },
+   "success": true,
+   "platform_post_id": "18155074525549499",
+   "post_url": "https://www.instagram.com/reel/Dg5oRXvhuCN/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 16641513,
+   "post_title": "Lunes y martes sin lluvia y el jueves hasta 11 litros en Granada ☔🧥\n\nEl tiempo de la semana que viene en España 🇪🇸\n☀️ Lunes 14: máx. 22°\n☁️ Martes 15: máx. 23°\n☁️ Miércoles 16: máx. 24° · lluvia en A Coruña, Oviedo\n🌧️ Jueves 17: máx. 21° · lluvia en A Coruña, Oviedo\n🌧️ Viernes 18: máx. 21° · lluvia en A Coruña, Santander\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Lunes y martes sin lluvia y el jueves hasta 11 litros en Granada ☔🧥\n\nEl tiempo de la semana que viene en España 🇪🇸\n☀️ Lunes 14: máx. 22°\n☁️ Martes 15: máx. 23°\n☁️ Miércoles 16: máx. 24° · lluvia en A Coruña, Oviedo\n🌧️ Jueves 17: máx. 21° · lluvia en A Coruña, Oviedo\n🌧️ Viernes 18: máx. 21° · lluvia en A Coruña, Santander\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 102.867,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "ef3a7b55f0394eea9d01228058db8c23",
+   "request_id_logs": "ef3a7b55f0394eea9d01228058db8c23",
+   "job_id": "8ff6b279d7354e08a2043351cffdeaa2",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
