@@ -12,7 +12,7 @@
   "comunidades": []
  },
  {
-  "fecha": "2027-02-28",
+  "fecha": "2027-03-01",
   "nombre": "Día de Andalucía",
   "nacional": false,
   "comunidades": [
@@ -25,6 +25,18 @@
   "nacional": false,
   "comunidades": [
    "ES-IB"
+  ]
+ },
+ {
+  "fecha": "2027-03-19",
+  "nombre": "San José",
+  "nacional": false,
+  "comunidades": [
+   "ES-GA",
+   "ES-MD",
+   "ES-MC",
+   "ES-NC",
+   "ES-VC"
   ]
  },
  {
@@ -151,8 +163,7 @@
   "nombre": "Sant Joan",
   "nacional": false,
   "comunidades": [
-   "ES-CT",
-   "ES-VC"
+   "ES-CT"
   ]
  },
  {
@@ -177,6 +188,19 @@
   "nombre": "Asunción",
   "nacional": true,
   "comunidades": []
+ },
+ {
+  "fecha": "2027-08-16",
+  "nombre": "Lunes siguiente a la Asunción de la Virgen",
+  "nacional": false,
+  "comunidades": [
+   "ES-AN",
+   "ES-AR",
+   "ES-AS",
+   "ES-CN",
+   "ES-CL",
+   "ES-MD"
+  ]
  },
  {
   "fecha": "2027-09-08",
@@ -211,11 +235,27 @@
   ]
  },
  {
+  "fecha": "2027-10-07",
+  "nombre": "Aniversario del primer Gobierno Vasco",
+  "nacional": false,
+  "comunidades": [
+   "ES-PV"
+  ]
+ },
+ {
   "fecha": "2027-10-09",
   "nombre": "Dia de la Comunitat Valenciana",
   "nacional": false,
   "comunidades": [
    "ES-VC"
+  ]
+ },
+ {
+  "fecha": "2027-10-11",
+  "nombre": "Sustitución 15 de agosto",
+  "nacional": false,
+  "comunidades": [
+   "ES-EX"
   ]
  },
  {

@@ -20,11 +20,23 @@
   ]
  },
  {
-  "fecha": "2026-03-01",
+  "fecha": "2026-03-02",
   "nombre": "Dia de les Illes Balears",
   "nacional": false,
   "comunidades": [
    "ES-IB"
+  ]
+ },
+ {
+  "fecha": "2026-03-19",
+  "nombre": "San José",
+  "nacional": false,
+  "comunidades": [
+   "ES-GA",
+   "ES-MC",
+   "ES-NC",
+   "ES-PV",
+   "ES-VC"
   ]
  },
  {
@@ -60,6 +72,7 @@
   "nombre": "Lunes de Pascua",
   "nacional": false,
   "comunidades": [
+   "ES-CM",
    "ES-CT",
    "ES-IB",
    "ES-RI",
@@ -152,6 +165,7 @@
   "nacional": false,
   "comunidades": [
    "ES-CT",
+   "ES-GA",
    "ES-VC"
   ]
  },
@@ -231,10 +245,42 @@
   "comunidades": []
  },
  {
+  "fecha": "2026-11-02",
+  "nombre": "Día siguiente a Todos los Santos",
+  "nacional": false,
+  "comunidades": [
+   "ES-AN",
+   "ES-AR",
+   "ES-AS",
+   "ES-CN",
+   "ES-CM",
+   "ES-CL",
+   "ES-EX",
+   "ES-MD",
+   "ES-NC"
+  ]
+ },
+ {
   "fecha": "2026-12-06",
   "nombre": "Día de la Constitución",
   "nacional": true,
   "comunidades": []
+ },
+ {
+  "fecha": "2026-12-07",
+  "nombre": "Lunes siguiente al Día de la Constitución Española",
+  "nacional": false,
+  "comunidades": [
+   "ES-AN",
+   "ES-AR",
+   "ES-AS",
+   "ES-CB",
+   "ES-CL",
+   "ES-EX",
+   "ES-MD",
+   "ES-MC",
+   "ES-RI"
+  ]
  },
  {
   "fecha": "2026-12-08",
@@ -253,7 +299,8 @@
   "nombre": "Feast of Saint Stephen",
   "nacional": false,
   "comunidades": [
-   "ES-CT"
+   "ES-CT",
+   "ES-IB"
   ]
  }
 ]
