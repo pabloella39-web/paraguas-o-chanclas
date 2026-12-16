@@ -57,10 +57,10 @@
  },
  "2026-12-16": {
   "min": {
-   "valor": -8.2,
-   "sitio": "Molina de Aragón",
-   "zona": "Guadalajara",
-   "hora": "2026-12-16T07:00:00+0000"
+   "valor": -8.4,
+   "sitio": "Salvacañete",
+   "zona": "Cuenca",
+   "hora": "2026-12-16T08:00:00+0000"
   },
   "max": {
    "valor": 23.6,
