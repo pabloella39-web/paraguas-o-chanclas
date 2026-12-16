@@ -1,13 +1,12 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "caption": "Hoy caen 13 litros en A Coruña y 14 en Badajoz ☔\n\nEl tiempo en España hoy, miércoles 16 de diciembre 🇪🇸\n🌧️ Lluvia en A Coruña y Salamanca\n🔥 Máxima: 25° en S.C. Tenerife\n🥶 Mínima: -1° en Valladolid\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #ACoruna",
- "voz": "femenina",
- "duracion": 65.4,
+ "anterior": true,
  "extras": [
   {
-   "titulo": "Lo que queda de semana",
-   "caption": "Olas de casi 11 metros el sábado en Galicia y 44 litros el domingo en Santander 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n🌧️ Jueves 17: máx. 22° · lluvia en A Coruña, Santander\n🌧️ Viernes 18: máx. 22° · lluvia en Oviedo, A Coruña\n🌧️ Sábado 19: máx. 22° · lluvia en A Coruña, Salamanca\n🌧️ Domingo 20: máx. 22° · lluvia en A Coruña, Oviedo\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
-   "hora": "19:56"
+   "titulo": "Aviso naranja",
+   "caption": "⚠️ Aviso naranja por lluvias en el litoral de Huelva, hasta las 00:59 de hoy\n\n🟠 Aviso naranja por lluvia: Litoral de Huelva, Huelva\n🟡 Aviso amarillo por lluvia: Sur de Badajoz, Litoral gaditano, Aracena, Andévalo y Condado, Sierra norte de Sevilla, Campiña sevillana\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Huelva",
+   "hora": "00:56"
   }
  ]
 }
