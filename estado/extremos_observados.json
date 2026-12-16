@@ -57,10 +57,10 @@
  },
  "2026-12-16": {
   "min": {
-   "valor": -8.0,
+   "valor": -8.2,
    "sitio": "Molina de Aragón",
    "zona": "Guadalajara",
-   "hora": "2026-12-16T06:00:00+0000"
+   "hora": "2026-12-16T07:00:00+0000"
   },
   "max": {
    "valor": 23.6,
