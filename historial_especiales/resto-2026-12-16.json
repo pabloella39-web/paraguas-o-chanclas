@@ -1,0 +1,140 @@
+{
+ "tipo": "resto",
+ "fecha": "2026-12-16",
+ "caption": "Olas de casi 11 metros el sábado en Galicia y 44 litros el domingo en Santander 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n🌧️ Jueves 17: máx. 22° · lluvia en A Coruña, Santander\n🌧️ Viernes 18: máx. 22° · lluvia en Oviedo, A Coruña\n🌧️ Sábado 19: máx. 22° · lluvia en A Coruña, Salamanca\n🌧️ Domingo 20: máx. 22° · lluvia en A Coruña, Oviedo\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "OLAS DE 11 METROS",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 123.03,
+ "guion": {
+  "intro": "El sábado, olas de casi 11 metros. Te guardo para el final qué día tender la ropa y cuál ni intentarlo.",
+  "jueves": "Mañana, paraguas en casi toda España. En el mapa, fíjate en las zonas en verde y amarillo, con más de 15 litros, como Pontevedra con 23 y Barcelona con 22; ahí no hay duda. En A Coruña, posibles tormentas y olas de casi 4 metros. Madrid 13 litros, Ciudad Real 14 y Bilbao 9. Sevilla 12, y en Badajoz los modelos no coinciden. En Canarias, 22 grados con algo de lluvia.",
+  "avisos_viernes": "Aviso naranja por olas de 6 metros en el noroeste y oeste de A Coruña. Lejos de diques. Nieve, 10 centímetros en la Cantábrica.",
+  "viernes": "Paraguas en el norte y el interior, con Oviedo en más de 5 litros, aunque los modelos no coinciden. El Mediterráneo se seca, buen día para tender en Valencia. Santa Cruz de Tenerife, 22 grados, la capital más calurosa.",
+  "avisos_sabado": "Olas de casi 11 metros en Galicia, 7 y medio en Asturias y casi 7 en Cantabria. Ni te acerques a diques ni paseos marítimos.",
+  "sabado": "Sábado de paraguas en Galicia, en Salamanca con casi 6 litros y en Granada con 12, aquí no hay duda. Plan de terraza en Murcia, 22 grados, y en Valencia, 20. Toledo sube a 15.",
+  "avisos_domingo": "Olas de casi 11 metros en Galicia, 9 en Cantabria y 8 en Asturias. Posibles tormentas en Santander. Aléjate de la costa.",
+  "domingo": "Domingo de agua en el Cantábrico, con más de 44 litros en Santander, 35 en Bilbao y 26 en Oviedo. Granada, 6 litros. Lo demás, seco, con Madrid y Sevilla sin paraguas. Salamanca, 3 grados, la capital más fría.",
+  "general": "El mejor día para tender, el domingo en Madrid, Sevilla o Valencia, casi sin lluvia. El peor, el jueves, con 22 litros en Barcelona y 13 en Madrid.",
+  "cierre": "¿Qué día te toca mojarte? Cuéntamelo y sigue la cuenta para tener el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "la ficha de ASTURIAS no cabe junto a su zona y no se pone",
+   "la ficha de CANTABRIA no cabe junto a su zona y no se pone",
+   "la ficha de C. VALENCIANA no cabe junto a su zona y no se pone",
+   "la ficha de SALAMANCA no cabe junto a su zona y no se pone",
+   "la ficha de SANTANDER no cabe junto a su zona y no se pone",
+   "plano casi quieto durante 25 s (desde el 0:10)"
+  ]
+ },
+ "primer_comentario": "📍 Tu pueblo + 👇 = tu previsión de mañana. ¡Prueba!",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-16T19:27:40.410Z"
+     },
+     "success": true,
+     "platform_post_id": "7719985435920895265",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7719985435920895265",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 19682472,
+     "post_title": "Olas de casi 11 metros el sábado en Galicia y 44 litros el domingo en Santander 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n🌧️ Jueves 17: máx. 22° · lluvia en A Coruña, Santander\n🌧️ Viernes 18: máx. 22° · lluvia en Oviedo, A Coruña\n🌧️ Sábado 19: máx. 22° · lluvia en A Coruña, Salamanca\n🌧️ Domingo 20: máx. 22° · lluvia en A Coruña, Oviedo\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 123.034,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7719985204055902247",
+     "first_comment_posted": true,
+     "request_id": "bc62bab508854fbcb61e144d4d130bc9",
+     "request_id_logs": "bc62bab508854fbcb61e144d4d130bc9",
+     "job_id": "5e73c45ca36b44b7b93970d6a2489237",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-16T19:27:40.410Z"
+   },
+   "request_id": "bc62bab508854fbcb61e144d4d130bc9"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "Pxfsd4B6-mk",
+  "url": "https://youtube.com/shorts/Pxfsd4B6-mk",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-16T19:28:57.922Z"
+   },
+   "success": true,
+   "platform_post_id": "18120756290015582",
+   "post_url": "https://www.instagram.com/reel/DhBWrcKBRKA/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 19682472,
+   "post_title": "Olas de casi 11 metros el sábado en Galicia y 44 litros el domingo en Santander 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n🌧️ Jueves 17: máx. 22° · lluvia en A Coruña, Santander\n🌧️ Viernes 18: máx. 22° · lluvia en Oviedo, A Coruña\n🌧️ Sábado 19: máx. 22° · lluvia en A Coruña, Salamanca\n🌧️ Domingo 20: máx. 22° · lluvia en A Coruña, Oviedo\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Olas de casi 11 metros el sábado en Galicia y 44 litros el domingo en Santander 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n🌧️ Jueves 17: máx. 22° · lluvia en A Coruña, Santander\n🌧️ Viernes 18: máx. 22° · lluvia en Oviedo, A Coruña\n🌧️ Sábado 19: máx. 22° · lluvia en A Coruña, Salamanca\n🌧️ Domingo 20: máx. 22° · lluvia en A Coruña, Oviedo\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 123.034,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "7a69e4cf4a83406b8b262c7c8b42ad92",
+   "request_id_logs": "7a69e4cf4a83406b8b262c7c8b42ad92",
+   "job_id": "deaf6d20ce974519b7ebf5be706167ce",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
