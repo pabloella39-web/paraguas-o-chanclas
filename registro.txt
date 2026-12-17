@@ -1,0 +1,30 @@
+2026-12-17 14:41:56,657 INFO Aviso: se añaden al guion los sitios que faltaban: Litoral occidental asturiano y Litoral oriental asturiano
+2026-12-17 14:43:03,384 INFO ElevenLabs (Pc51tQpUBlUP7gybDfkb, eleven_v4): 1756 caracteres, 117.0 s
+2026-12-17 14:43:03,386 WARNING Locución larga (117.0 s): el vídeo se alarga a 119.2 s
+2026-12-17 14:43:05,704 INFO Música: otono_2026-10-27.mp3
+2026-12-17 14:43:20,519 INFO Renderizando 118.37 s…
+2026-12-17 14:43:35,435 INFO Render 0/3551
+2026-12-17 14:43:48,578 INFO Render 300/3551
+2026-12-17 15:00:44,136 INFO Render 600/3551
+2026-12-17 15:00:53,500 INFO Render 900/3551
+2026-12-17 15:01:02,827 INFO Render 1200/3551
+2026-12-17 15:01:12,150 INFO Render 1500/3551
+2026-12-17 15:01:21,675 INFO Render 1800/3551
+2026-12-17 15:01:39,697 INFO Render 2100/3551
+2026-12-17 15:01:51,053 INFO Render 2400/3551
+2026-12-17 15:02:04,827 INFO Render 2700/3551
+2026-12-17 15:02:20,493 INFO Render 3000/3551
+2026-12-17 15:17:45,783 INFO Render 3300/3551
+2026-12-17 15:18:09,365 INFO Control de calidad: 0 graves, 1 avisos
+  · [aviso] plano casi quieto durante 47 s (desde el 0:16)
+2026-12-17 15:18:09,365 INFO Especial listo: /home/runner/work/paraguas-o-chanclas/paraguas-o-chanclas/salida_especial/aviso_2026-12-17_rojo.mp4 (118.37 s, voz elevenlabs (eleven_v4), guion claude)
+Created autostash: c1c5fe3
+Applied autostash.
+2026-12-17 15:18:13,257 INFO Texto del post publicado en la web (Texto del especial: Aviso rojo)
+2026-12-17 15:18:18,545 INFO Upload-Post: subida iniciada (c55ddc6d18f5449c83c74566c9a019c9)
+2026-12-17 15:20:21,271 INFO Publicado en TikTok vía Upload-Post: {'status': 'completed', 'completed': 1, 'total': 1, 'results': [{'user_email': 'tiempotiktok39@gmail.com', 'profile_username': 'paraguasochanclas', 'platform': 'tiktok', 'media_type': 'video', 'upload_timestamp': {'$date': '2026-12-17T15:20:14.465Z'}, 'success': True, 'platform_post_id': '7720292685
+2026-12-17 15:20:23,301 INFO Subido a YouTube Shorts (Paraguas o Chanclas): https://youtube.com/shorts/Q8Te043i4tE
+2026-12-17 15:20:30,441 INFO Instagram: subida iniciada (f2969e7201ef441494c636ba21a24b73)
+2026-12-17 15:22:02,486 INFO Publicado en Instagram: {'user_email': 'tiempotiktok39@gmail.com', 'profile_username': 'default', 'platform': 'instagram', 'media_type': 'video', 'upload_timestamp': {'$date': '2026-12-17T15:21:58.638Z'}, 'success': True, 'platform_post_id': '18086690882752936', 'post_url': 'https://www.instagram.com/reel/DhDfLckCE1L/', 'e
+2026-12-17 15:22:02,492 INFO AEMET amplía el aviso naranja a ['Noroeste de A Coruña', 'Oeste de A Coruña', 'A Mariña', 'Suroeste de A Coruña', 'Rias Baixas', 'Miño de Pontevedra', 'Litoral occidental asturiano', 'Litoral oriental asturiano', 'Litoral cántabro', 'Bizkaia litoral', 'Gipuzkoa litoral', 'A Coruña']: sin vídeo propio (se cuenta en el parte)
+2026-12-17 15:22:02,492 INFO El vídeo de avisos naranjas de hoy ya está publicado (sin sitios nuevos). En vigor: Noroeste de A Coruña, Oeste de A Coruña, A Mariña, Suroeste de A Coruña, Rias Baixas, Miño de Pontevedra, Litoral occidental asturiano, Litoral oriental asturiano, Litoral cántabro, Bizkaia litoral, Gipuzkoa litoral

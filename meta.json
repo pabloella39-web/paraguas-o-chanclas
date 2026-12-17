@@ -1,0 +1,55 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-17",
+ "video": "/home/runner/work/paraguas-o-chanclas/paraguas-o-chanclas/salida_especial/aviso_2026-12-17_rojo.mp4",
+ "caption": "⚠️ Aviso rojo por olas de hasta 10 metros en Galicia, Asturias y Cantabria\n\n🔴 Aviso rojo por oleaje: Noroeste de A Coruña, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral occidental asturiano, Litoral oriental asturiano, Litoral cántabro, A Coruña, Costa - Oeste de A Coruña, Costa - A Mariña, Costa - Rias Baixas, Costa - Miño de Pontevedra y más\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+ "titular": "COSTA NORTE: AVISO ROJO",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 118.37,
+ "firma": "rojo:costeros:9",
+ "guion": {
+  "intro": "Aviso rojo por oleaje: Galicia, Asturias y Cantabria. Olas de 8 a 10 metros y viento de hasta 74 kilómetros por hora. El mar puede ser muy peligroso en puertos, playas y paseos marítimos.",
+  "zonas": "El aviso rojo va desde el sábado a las doce del mediodía hasta las doce de la noche. Afecta a toda la costa del Noroeste, el Oeste y el Suroeste de A Coruña, a toda A Mariña, a las Rías Baixas y al Miño de Pontevedra. Y también a todo el litoral occidental asturiano, al litoral oriental asturiano y al litoral cántabro. Hay núcleos como A Coruña, Santa Uxía de Ribeira, Sanxenxo, Fisterra, Rianxo, Vilanova de Arousa, Porto do Son, Santa Marta de Ortigueira y Tapia de Casariego, entre otros. El aviso es para toda la zona, también para los sitios que no se nombran. Además, hay aviso naranja por oleaje en esa costa y en el litoral de Bizkaia y Gipuzkoa. Atentos en Oviedo, Santander, Bilbao, Valladolid y Madrid: por ahora, sin aviso.",
+  "temporal": "Mira cómo avanza el temporal. La lluvia empieza en el sur: Sevilla, Málaga y Huelva, con hasta 5 litros en una hora. Después se mueve al noroeste. A medianoche del viernes, Lugo y Asturias pueden recibir hasta 9 litros en una hora, y Pontevedra, 6. El viento se intensifica. El viernes a medianoche, Asturias, Palencia y Ourense llegan a rachas de entre 77 y 80 kilómetros por hora. El viernes por la noche, Asturias alcanza los 97, y Pontevedra y Ourense, 91. Y el sábado por la noche llega lo más fuerte: rachas de 112 kilómetros por hora en Cantabria, León y Palencia.",
+  "consejos": "No viajes salvo que sea estrictamente necesario y sigue las indicaciones de las autoridades. Y si hay una emergencia, llama al 112.",
+  "cierre": "Pásalo a tu gente de la costa norte."
+ },
+ "nivel_max": 3,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "rojo",
+   "zonas": [
+    "Costa - Noroeste de A Coruña",
+    "Costa - Oeste de A Coruña",
+    "Costa - Suroeste de A Coruña",
+    "Costa - A Mariña",
+    "Costa - Rias Baixas",
+    "Costa - Miño de Pontevedra",
+    "Costa - Litoral occidental asturiano",
+    "Costa - Litoral oriental asturiano",
+    "Costa - Litoral cántabro"
+   ],
+   "ciudades": [
+    "A Coruña",
+    "Costa - Oeste de A Coruña",
+    "Costa - A Mariña",
+    "Costa - Rias Baixas",
+    "Costa - Miño de Pontevedra",
+    "Costa - Litoral occidental asturiano",
+    "Costa - Litoral oriental asturiano",
+    "Costa - Litoral cántabro"
+   ],
+   "inicio": "2026-12-19T12:00:00+01:00",
+   "fin": "2026-12-19T23:59:59+01:00",
+   "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 47 s (desde el 0:16)"
+  ]
+ }
+}
