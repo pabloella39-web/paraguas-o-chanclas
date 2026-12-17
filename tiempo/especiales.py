@@ -1002,7 +1002,9 @@ def avisos_relevantes(avisos: list[dict], momento: datetime, horas: int = 12) ->
         except (TypeError, ValueError):
             continue
         # los rojos, con más antelación (36 h): el de Ávila y Cáceres del martes empezaba de madrugada/mañana
-        if not (fin > momento and ini < momento + timedelta(hours=36 if a["nivel"] == "rojo" else horas)):
+        # ADELANTAR_HORAS: a mano («avisos publicar adelantar»), para avisos que empiezan de aquí a un par de días
+        antes = int(os.environ.get("ADELANTAR_HORAS") or 0)
+        if not (fin > momento and ini < momento + timedelta(hours=max(36 if a["nivel"] == "rojo" else horas, antes))):
             continue
         ciudades = afectadas([a.get("poligono") or []], a.get("zona", ""))
         if not ciudades and a["nivel"] == "rojo":
@@ -1026,7 +1028,7 @@ def avisos_relevantes(avisos: list[dict], momento: datetime, horas: int = 12) ->
             continue
         # las demás zonas con ese aviso en las próximas 24 h (el de Gran Canaria empezaba a las 12:00 y el vídeo de
         # la medianoche lo dejó fuera)
-        if fin > momento and ini < momento + timedelta(hours=max(horas, 24)):
+        if fin > momento and ini < momento + timedelta(hours=max(horas, 24, int(os.environ.get("ADELANTAR_HORAS") or 0))):
             out.append({**a, "ciudades": []})
     return out
 

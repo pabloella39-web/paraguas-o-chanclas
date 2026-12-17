@@ -66,6 +66,7 @@ jobs:
             grep -qi rehacer lanzar_especial.txt && echo "REHACER=1" >> $GITHUB_ENV
             grep -qi mismo-guion lanzar_especial.txt && echo "MISMO_GUION=1" >> $GITHUB_ENV
             grep -qi sin-control lanzar_especial.txt && echo "OMITIR_CONTROL=1" >> $GITHUB_ENV
+            grep -qi adelantar lanzar_especial.txt && echo "ADELANTAR_HORAS=72" >> $GITHUB_ENV
             grep -qi solo-naranja lanzar_especial.txt && echo "SOLO_NIVEL=naranja" >> $GITHUB_ENV
             grep -qi solo-rojo lanzar_especial.txt && echo "SOLO_NIVEL=rojo" >> $GITHUB_ENV
           else
