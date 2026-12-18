@@ -1,0 +1,161 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-18",
+ "caption": "⚠️ Aviso rojo por oleaje el sábado en Galicia, Asturias y Cantabria\n\n🔴 Aviso rojo por oleaje: Noroeste de A Coruña, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral occidental asturiano, Litoral oriental asturiano, Litoral cántabro, A Coruña, Costa - Oeste de A Coruña, Costa - A Mariña, Costa - Rias Baixas, Costa - Miño de Pontevedra y más\n🟡 Aviso amarillo por oleaje: Gipuzkoa litoral, Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+ "titular": "GALICIA: AVISO ROJO",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 98.07,
+ "firma": "rojo:costeros:9",
+ "guion": {
+  "intro": "Galicia, sábado al mediodía: aviso rojo por oleaje. AEMET prevé mar combinada de 8 a 10 metros, con golpes de mar muy peligrosos en puertos, playas y espigones de Galicia, Asturias y Cantabria.",
+  "zonas": "El aviso rojo va desde el sábado a las doce del mediodía hasta las doce de la noche. Afecta a toda la costa del noroeste, oeste y suroeste de A Coruña, A Mariña, las Rías Baixas y el Miño de Pontevedra. También a todo el litoral occidental y oriental asturiano y a todo el litoral cántabro. Con núcleos como A Coruña, Ribeira, Sanxenxo, Fisterra, Tapia de Casariego, Rianxo, Vilanova de Arousa, Porto do Son y Ortigueira, entre otros. Es para toda la zona, también para los pueblos que no se nombran. Hay aviso naranja por oleaje en la costa gallega y asturiana, y amarillo en el litoral de Gipuzkoa y Bizkaia. Atentos en Oviedo y Santander, sin aviso por ahora, por si el temporal se desvía.",
+  "temporal": "Una borrasca de 977 hectopascales trae el temporal. Llueve más de madrugada en Pontevedra, Ourense y Lugo, con 8 litros en una hora. El sábado, entre 3 y 4 litros en Vizcaya, Guipúzcoa y Cantabria. El viento: el sábado a las siete, rachas de 113 kilómetros por hora en Lugo, Ourense y Palencia. Por la noche, 109 en Vizcaya.",
+  "consejos": "Evita cualquier desplazamiento que no sea imprescindible y mantente informado de la última predicción. Si hay una emergencia, llama al 112.",
+  "cierre": "Haz que les llegue a tus amigos del litoral norte."
+ },
+ "nivel_max": 3,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "rojo",
+   "zonas": [
+    "Costa - Noroeste de A Coruña",
+    "Costa - Oeste de A Coruña",
+    "Costa - Suroeste de A Coruña",
+    "Costa - A Mariña",
+    "Costa - Rias Baixas",
+    "Costa - Miño de Pontevedra",
+    "Costa - Litoral occidental asturiano",
+    "Costa - Litoral oriental asturiano",
+    "Costa - Litoral cántabro"
+   ],
+   "ciudades": [
+    "A Coruña",
+    "Costa - Oeste de A Coruña",
+    "Costa - A Mariña",
+    "Costa - Rias Baixas",
+    "Costa - Miño de Pontevedra",
+    "Costa - Litoral occidental asturiano",
+    "Costa - Litoral oriental asturiano",
+    "Costa - Litoral cántabro"
+   ],
+   "inicio": "2026-12-19T12:00:00+01:00",
+   "fin": "2026-12-19T23:59:59+01:00",
+   "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 74 km/h (fuerza 8), rolando a noroeste."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 42 s (desde el 0:17)"
+  ]
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-18T09:29:07.832Z"
+     },
+     "success": true,
+     "platform_post_id": "7720573107991301415",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7720573107991301415",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 19404225,
+     "post_title": "⚠️ Aviso rojo por oleaje el sábado en Galicia, Asturias y Cantabria\n\n🔴 Aviso rojo por oleaje: Noroeste de A Coruña, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral occidental asturiano, Litoral oriental asturiano, Litoral cántabro, A Coruña, Costa - Oeste de A Coruña, Costa - A Mariña, Costa - Rias Baixas, Costa - Miño de Pontevedra y más\n🟡 Aviso amarillo por oleaje: Gipuzkoa litoral, Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 98.067,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7720572892261435425",
+     "request_id": "b5654166e0e1481ab105e3e529443f1f",
+     "request_id_logs": "b5654166e0e1481ab105e3e529443f1f",
+     "job_id": "e0538d1363b54c72a7e1ccbd288913c8",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-18T09:29:07.832Z"
+   },
+   "request_id": "b5654166e0e1481ab105e3e529443f1f"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "bPF3az8iUR4",
+  "url": "https://youtube.com/shorts/bPF3az8iUR4",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-18T09:30:28.712Z"
+   },
+   "success": true,
+   "platform_post_id": "18394670068235779",
+   "post_url": "https://www.instagram.com/reel/DhFbxmsPski/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 19404225,
+   "post_title": "⚠️ Aviso rojo por oleaje el sábado en Galicia, Asturias y Cantabria\n\n🔴 Aviso rojo por oleaje: Noroeste de A Coruña, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral occidental asturiano, Litoral oriental asturiano, Litoral cántabro, A Coruña, Costa - Oeste de A Coruña, Costa - A Mariña, Costa - Rias Baixas, Costa - Miño de Pontevedra y más\n🟡 Aviso amarillo por oleaje: Gipuzkoa litoral, Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #ACoruña",
+   "post_caption": "⚠️ Aviso rojo por oleaje el sábado en Galicia, Asturias y Cantabria\n\n🔴 Aviso rojo por oleaje: Noroeste de A Coruña, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral occidental asturiano, Litoral oriental asturiano, Litoral cántabro, A Coruña, Costa - Oeste de A Coruña, Costa - A Mariña, Costa - Rias Baixas, Costa - Miño de Pontevedra y más\n🟡 Aviso amarillo por oleaje: Gipuzkoa litoral, Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #ACoruña",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 98.067,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "8d35095aacc74c1981862c39045abc68",
+   "request_id_logs": "8d35095aacc74c1981862c39045abc68",
+   "job_id": "1e722cce932341fa9ae64f4c982b8b64",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
