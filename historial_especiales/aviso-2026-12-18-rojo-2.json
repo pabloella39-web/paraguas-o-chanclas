@@ -1,0 +1,147 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-18",
+ "caption": "⚠️ AEMET amplía el aviso rojo por oleaje al litoral de Gipuzkoa y Bizkaia\n\n🔴 Aviso rojo por oleaje: Gipuzkoa litoral, Bizkaia litoral, Costa - Gipuzkoa litoral, Costa - Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #CostaGipuzkoalitoral",
+ "titular": "GIPUZKOA Y BIZKAIA: ROJO",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 101.57,
+ "firma": "rojo:costeros:2",
+ "guion": {
+  "intro": "AEMET amplía el aviso rojo: Gipuzkoa y Bizkaia. Se esperan olas de 8 a 10 metros y viento de hasta 88 kilómetros por hora, con mar capaz de barrer paseos marítimos y espigones.",
+  "zonas": "El aviso es para todo el litoral de Gipuzkoa y todo el litoral de Bizkaia, también para los pueblos costeros que no se nombran. Empieza el sábado a las doce del mediodía y dura hasta el domingo a las seis de la tarde. Y atentos en Bilbao, Donostia, Gasteiz, Pamplona y Santander: de momento, sin aviso.",
+  "temporal": "Una borrasca de 979 hectopascales avanza desde Galicia. La lluvia no es lo más grave: el viernes a medianoche caen hasta 8 litros en una hora en Pontevedra, Ourense y Lugo, y el sábado baja a 2. El sábado por la noche llega al nordeste, y el domingo por la noche toca Lleida, Girona y Álava. El viento sí aprieta. El viernes a medianoche, rachas de 81 kilómetros por hora en Galicia. El sábado a medianoche, 94 en Asturias. El sábado a las once de la noche, hasta 118 en Vizcaya y 114 en Palencia y León. El domingo a las once de la noche, 107 en Zaragoza, Valencia y Teruel.",
+  "sigue": "Y recuerda: sigue el aviso rojo en la costa de Galicia, Asturias y Cantabria, y ha cambiado. Ahora el viento llega a 88 kilómetros por hora y el aviso dura hasta el domingo por la tarde.",
+  "consejos": "No viajes salvo que sea estrictamente necesario y sigue las indicaciones de las autoridades. Si hay una emergencia, llama al 112.",
+  "cierre": "Envíaselo a quien tengas en Bizkaia o Gipuzkoa."
+ },
+ "nivel_max": 3,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "rojo",
+   "zonas": [
+    "Costa - Gipuzkoa litoral",
+    "Costa - Bizkaia litoral"
+   ],
+   "ciudades": [
+    "Costa - Gipuzkoa litoral",
+    "Costa - Bizkaia litoral"
+   ],
+   "inicio": "2026-12-19T12:00:00+01:00",
+   "fin": "2026-12-20T17:59:59+01:00",
+   "descripcion": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 88 km/h (fuerza 8 o 9)."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-18T12:50:25.985Z"
+     },
+     "success": true,
+     "platform_post_id": "7720624998397889825",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7720624998397889825",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 20570446,
+     "post_title": "⚠️ AEMET amplía el aviso rojo por oleaje al litoral de Gipuzkoa y Bizkaia\n\n🔴 Aviso rojo por oleaje: Gipuzkoa litoral, Bizkaia litoral, Costa - Gipuzkoa litoral, Costa - Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #CostaGipuzkoalitoral",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 101.567,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7720624891787266087",
+     "request_id": "74234d91742a4ffa89b4d72270816f2f",
+     "request_id_logs": "74234d91742a4ffa89b4d72270816f2f",
+     "job_id": "921e93bff8d04f3cac81b6a53169faab",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-18T12:50:25.985Z"
+   },
+   "request_id": "74234d91742a4ffa89b4d72270816f2f"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "oiB53GioMng",
+  "url": "https://youtube.com/shorts/oiB53GioMng",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-18T12:52:03.023Z"
+   },
+   "success": true,
+   "platform_post_id": "17886217221627814",
+   "post_url": "https://www.instagram.com/reel/DhFy2G1OSLh/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 20570446,
+   "post_title": "⚠️ AEMET amplía el aviso rojo por oleaje al litoral de Gipuzkoa y Bizkaia\n\n🔴 Aviso rojo por oleaje: Gipuzkoa litoral, Bizkaia litoral, Costa - Gipuzkoa litoral, Costa - Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #CostaGipuzkoalitoral",
+   "post_caption": "⚠️ AEMET amplía el aviso rojo por oleaje al litoral de Gipuzkoa y Bizkaia\n\n🔴 Aviso rojo por oleaje: Gipuzkoa litoral, Bizkaia litoral, Costa - Gipuzkoa litoral, Costa - Bizkaia litoral\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #CostaGipuzkoalitoral",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 101.567,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "5af8de84e5524afa9bc16cb2426b6722",
+   "request_id_logs": "5af8de84e5524afa9bc16cb2426b6722",
+   "job_id": "e9b1372add444f688c37a77e102ac28d",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
