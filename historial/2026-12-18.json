@@ -1,0 +1,132 @@
+{
+ "fecha": "2026-12-18",
+ "duracion": 143.43,
+ "caption": "A Coruña, aviso naranja por olas de 8 metros y Pontevedra con 13 litros 🌊☔\n\nEl tiempo en España hoy, viernes 18 de diciembre 🇪🇸\n🌧️ Lluvia en Santander y Bilbao\n🔥 Máxima: 22° en S.C. Tenerife\n🥶 Mínima: 2° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Santander",
+ "portada_ms": 0,
+ "origen_guion": "claude",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "titular": "CORUÑA: OLAS DE 8 METROS",
+ "voz": "femenina",
+ "guion": {
+  "intro": "A Coruña, aviso naranja: olas de 8 metros. Sin sorpresas respecto al miércoles: paraguas en el norte y el interior. Lo más caluroso y lo más frío de España te lo guardo para el final.",
+  "aviso": "AEMET mantiene aviso naranja por oleaje en toda la costa noroeste y oeste de A Coruña, con puntos como la propia A Coruña, Fisterra o Santa Marta de Ortigueira, entre otros. Olas de 8 metros hoy: nada de acercarse a diques ni paseos marítimos. El aviso es para toda la zona, también para los pueblos que no nombramos.",
+  "sistema": "Una borrasca de 977 hectopascales se queda al norte de la península hasta la madrugada del domingo. Llueve sin parar desde las 0 horas de hoy hasta las 5 de la tarde del domingo, con hasta 70 litros acumulados y rachas de hasta 153 kilómetros por hora.",
+  "norte": "Mira el satélite: así entra el Atlántico en el norte. Si eres de Pontevedra, hasta 13 litros por metro cuadrado y olas de hasta 5 metros en Galicia. Oviedo, unos 8 litros, y Santander, 6. Pamplona, 8 grados y lluvia casi todo el día, y Logroño, 5 litros.",
+  "islas": "En Baleares, Palma tendrá chubascos por la tarde, pero con poca agua, y rachas de 57 kilómetros por hora. Canarias se libra con 21 y 22 grados y cuatro gotas sueltas.",
+  "interior": "Gente de Madrid, paraguas por la mañana y afloja por la tarde. Burgos, hasta 13 litros, y en Soria puede asomar la nieve. AEMET avisa en amarillo por nieve en la Cordillera Cantábrica de León y Palencia y el Pirineo oscense.",
+  "sur": "Gente de Sevilla, la lluvia llega ya por la mañana y por la tarde caerán unos 8 litros. Huelva amaneció con 43 litros tras la noche. Málaga y Almería se salvan, aunque con aviso amarillo por oleaje de 5 metros en la costa de Almería y Granada.",
+  "mediterraneo": "Valencia, Alicante y Barcelona tienen lluvia por la mañana, pero menos de 1 litro: cuatro gotas. AEMET lo ve claro y casi ningún modelo, así que mira el cielo antes de tender.",
+  "general": "Lo más caluroso: Santa Cruz de Tenerife, 22 grados, entre las capitales. Lo más frío: Pamplona, con 2 grados de mínima, y en toda España Benasque, en Huesca, con menos 4.",
+  "cierre": "Mañana empieza el finde. Escríbeme en comentarios tu pueblo o ciudad y te digo si allí toca paraguas o chanclas. Sigue Paraguas o Chanclas para tener el tiempo cada día. Hoy toca paraguas. ¿Sofá o manta?"
+ },
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": "Gente de los pueblos: ¡vuestro momento! Escribid vuestro pueblo y os digo el tiempo de mañana 🙌",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-18T06:29:05.846Z"
+     },
+     "success": true,
+     "platform_post_id": "7720526805567933729",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7720526805567933729",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 32857472,
+     "post_title": "A Coruña, aviso naranja por olas de 8 metros y Pontevedra con 13 litros 🌊☔\n\nEl tiempo en España hoy, viernes 18 de diciembre 🇪🇸\n🌧️ Lluvia en Santander y Bilbao\n🔥 Máxima: 22° en S.C. Tenerife\n🥶 Mínima: 2° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\n#eltiempo #tiempohoy #paraguasochanclas #lluvia #Santander",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 143.434,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7720526286828865569",
+     "first_comment_posted": true,
+     "request_id": "db271635d9bd486d9a7f637324615f0b",
+     "request_id_logs": "db271635d9bd486d9a7f637324615f0b",
+     "job_id": "c5b8a659c6ed4d7a8f8aef740bd4f1be",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-18T06:29:05.846Z"
+   },
+   "request_id": "db271635d9bd486d9a7f637324615f0b"
+  }
+ },
+ "youtube": {
+  "id": "Udl6q30tBnM",
+  "url": "https://youtube.com/shorts/Udl6q30tBnM",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-18T06:30:38.757Z"
+   },
+   "success": true,
+   "platform_post_id": "17972316819209228",
+   "post_url": "https://www.instagram.com/reel/DhFHKTQw84S/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 32857472,
+   "post_title": "A Coruña, aviso naranja por olas de 8 metros y Pontevedra con 13 litros 🌊☔\n\nEl tiempo en España hoy, viernes 18 de diciembre 🇪🇸\n🌧️ Lluvia en Santander y Bilbao\n🔥 Máxima: 22° en S.C. Tenerife\n🥶 Mínima: 2° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "post_caption": "A Coruña, aviso naranja por olas de 8 metros y Pontevedra con 13 litros 🌊☔\n\nEl tiempo en España hoy, viernes 18 de diciembre 🇪🇸\n🌧️ Lluvia en Santander y Bilbao\n🔥 Máxima: 22° en S.C. Tenerife\n🥶 Mínima: 2° en Pamplona\n📍 Dime tu pueblo en comentarios y te digo si toca paraguas o chanclas\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempohoy #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 143.434,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "a1a5fc6f76d24aa88c3f34d0638d856a",
+   "request_id_logs": "a1a5fc6f76d24aa88c3f34d0638d856a",
+   "job_id": "133608fe834e44d78a78c34c00178a3a",
+   "request_total_platforms": 1
+  }
+ }
+}
