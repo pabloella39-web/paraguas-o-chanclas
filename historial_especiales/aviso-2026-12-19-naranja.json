@@ -1,0 +1,180 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-19",
+ "caption": "⚠️ Aviso naranja por oleaje y viento en Galicia y el Cantábrico hasta el domingo\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral cántabro, Bizkaia litoral, Gipuzkoa litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Poniente y Almería Capital, Costa granadina, Melilla y más\n🟠 Aviso naranja por viento: Litoral oriental asturiano, Noroeste de A Coruña, Oeste de A Coruña, A Mariña, Litoral occidental asturiano, Guadix y Baza, Bizkaia litoral, Valle del Almanzora y Los Vélez, Gijón\n🟡 Aviso amarillo por viento: Metropolitana y Henares, Subbética cordobesa, Ronda, Sol y Guadalhorce, Ribera del Ebro de La Rioja, Ibérica riojana, Cordillera Cantábrica de Burgos, Ibérica de Burgos, Ibérica de Soria, Meseta de Ávila, Sistema Central de Ávila, Norte de Burgos, Meseta de Salamanca, Sistema Central de Salamanca\n🟡 Aviso amarillo por oleaje: Litoral sur de Alicante, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Estrecho, Ceuta, Levante almeriense, Sol y Guadalhorce, Axarquía\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+ "titular": "GALICIA Y NORTE: NARANJA",
+ "motor_voz": "elevenlabs (eleven_v4)",
+ "origen_guion": "claude",
+ "duracion": 93.17,
+ "firma": "naranja:costeros:14|naranja:vientos:8",
+ "guion": {
+  "intro": "Galicia y Cantábrico: aviso naranja por oleaje. Olas de hasta 8 metros y rachas de 110 kilómetros por hora.",
+  "zonas": "Desde las cero horas de hoy sábado hasta la medianoche del domingo, en todo el litoral gallego: Noroeste, Suroeste y Oeste de A Coruña, A Mariña, Rías Baixas y Miño de Pontevedra. Y en todo el Cantábrico: litoral occidental y oriental asturiano, litoral cántabro, Bizkaia litoral y Gipuzkoa litoral. Con Gijón, A Coruña, Ferrol, Avilés, Barakaldo y Santa Uxía de Ribeira, entre otros: el aviso es para toda la zona. El viento naranja empieza a las ocho. Atentos Vigo, Valladolid, Madrid y Móstoles, en amarillo. También hay amarillo por viento en Ávila, Burgos, Soria, Salamanca y La Rioja.",
+  "temporal": "La borrasca entra por Galicia en la madrugada del sábado y por la tarde avanza hacia el Ebro. El domingo deja 11 litros en una hora en León y Cantabria. Las rachas llegan a 115 kilómetros por hora en Asturias.",
+  "zonas2": "Y nos vamos al sur: naranja por oleaje en Poniente y Almería Capital, Costa granadina y Melilla. Naranja por viento en Guadix y Baza, y en el Valle del Almanzora y Los Vélez. Con Melilla, Adra, Baza y Huércal-Overa, entre otros: es para toda la zona, con los mismos horarios. Atentos Málaga y Almería, en amarillo.",
+  "consejos": "Aléjate de la costa y consulta la predicción actualizada. Si hay una emergencia, llama al 112.",
+  "cierre": "Avisa a quien tengas en Galicia o el Cantábrico."
+ },
+ "nivel_max": 2,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "naranja",
+   "zonas": [
+    "Costa - Noroeste de A Coruña",
+    "Costa - Suroeste de A Coruña",
+    "Costa - A Mariña",
+    "Costa - Rias Baixas",
+    "Costa - Miño de Pontevedra",
+    "Costa - Litoral cántabro",
+    "Costa - Bizkaia litoral",
+    "Costa - Gipuzkoa litoral",
+    "Costa - Litoral occidental asturiano",
+    "Costa - Litoral oriental asturiano",
+    "Costa - Oeste de A Coruña",
+    "Costa - Poniente y Almería Capital",
+    "Costa - Costa granadina",
+    "Costa - Melilla"
+   ],
+   "ciudades": [
+    "A Coruña"
+   ],
+   "inicio": "2026-12-19T00:00:00+01:00",
+   "fin": "2026-12-20T23:59:59+01:00",
+   "descripcion": "Viento del oeste o suroeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 6 m aumentando a 7 a 8 m."
+  },
+  {
+   "fenomeno": "vientos",
+   "nivel": "naranja",
+   "zonas": [
+    "Litoral oriental asturiano",
+    "Noroeste de A Coruña",
+    "Oeste de A Coruña",
+    "A Mariña",
+    "Litoral occidental asturiano",
+    "Guadix y Baza",
+    "Bizkaia litoral",
+    "Valle del Almanzora y Los Vélez"
+   ],
+   "ciudades": [
+    "Gijón"
+   ],
+   "inicio": "2026-12-19T08:00:00+01:00",
+   "fin": "2026-12-20T20:59:59+01:00",
+   "descripcion": "Rachas máximas: 110 km/h. Viento de componente oeste."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 27 s (desde el 0:11)"
+  ]
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-19T09:48:52.923Z"
+     },
+     "success": true,
+     "platform_post_id": "7720949419071393063",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7720949419071393063",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 23468484,
+     "post_title": "⚠️ Aviso naranja por oleaje y viento en Galicia y el Cantábrico hasta el domingo\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral cántabro, Bizkaia litoral, Gipuzkoa litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Poniente y Almería Capital, Costa granadina, Melilla y más\n🟠 Aviso naranja por viento: Litoral oriental asturiano, Noroeste de A Coruña, Oeste de A Coruña, A Mariña, Litoral occidental asturiano, Guadix y Baza, Bizkaia litoral, Valle del Almanzora y Los Vélez, Gijón\n🟡 Aviso amarillo por viento: Metropolitana y Henares, Subbética cordobesa, Ronda, Sol y Guadalhorce, Ribera del Ebro de La Rioja, Ibérica riojana, Cordillera Cantábrica de Burgos, Ibérica de Burgos, Ibérica de Soria, Meseta de Ávila, Sistema Central de Ávila, Norte de Burgos, Meseta de Salamanca, Sistema Central de Salamanca\n🟡 Aviso amarillo por oleaje: Litoral sur de Alicante, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Estrecho, Ceuta, Levante almeriense, Sol y Guadalhorce, Axarquía\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 93.167,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7720949036589516833",
+     "request_id": "8405ee3c54b94ef298e3b0f781fcd902",
+     "request_id_logs": "8405ee3c54b94ef298e3b0f781fcd902",
+     "job_id": "a85dfe0d1d124d6691933aa17eae58ef",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-19T09:48:52.923Z"
+   },
+   "request_id": "8405ee3c54b94ef298e3b0f781fcd902"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "0psnxv3zgI4",
+  "url": "https://youtube.com/shorts/0psnxv3zgI4",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-19T09:49:59.968Z"
+   },
+   "success": true,
+   "platform_post_id": "18100885562394551",
+   "post_url": "https://www.instagram.com/reel/DhICzxXTjlR/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 23468484,
+   "post_title": "⚠️ Aviso naranja por oleaje y viento en Galicia y el Cantábrico hasta el domingo\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral cántabro, Bizkaia litoral, Gipuzkoa litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Poniente y Almería Capital, Costa granadina, Melilla y más\n🟠 Aviso naranja por viento: Litoral oriental asturiano, Noroeste de A Coruña, Oeste de A Coruña, A Mariña, Litoral occidental asturiano, Guadix y Baza, Bizkaia litoral, Valle del Almanzora y Los Vélez, Gijón\n🟡 Aviso amarillo por viento: Metropolitana y Henares, Subbética cordobesa, Ronda, Sol y Guadalhorce, Ribera del Ebro de La Rioja, Ibérica riojana, Cordillera Cantábrica de Burgos, Ibérica de Burgos, Ibérica de Soria, Meseta de Ávila, Sistema Central de Ávila, Norte de Burgos, Meseta de Salamanca, Sistema Central de Salamanca\n🟡 Aviso amarillo por oleaje: Litoral sur de Alicante, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Estrecho, Ceuta, Levante almeriense, Sol y Guadalhorce, Axarquía\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #ACoruña",
+   "post_caption": "⚠️ Aviso naranja por oleaje y viento en Galicia y el Cantábrico hasta el domingo\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, Litoral cántabro, Bizkaia litoral, Gipuzkoa litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Poniente y Almería Capital, Costa granadina, Melilla y más\n🟠 Aviso naranja por viento: Litoral oriental asturiano, Noroeste de A Coruña, Oeste de A Coruña, A Mariña, Litoral occidental asturiano, Guadix y Baza, Bizkaia litoral, Valle del Almanzora y Los Vélez, Gijón\n🟡 Aviso amarillo por viento: Metropolitana y Henares, Subbética cordobesa, Ronda, Sol y Guadalhorce, Ribera del Ebro de La Rioja, Ibérica riojana, Cordillera Cantábrica de Burgos, Ibérica de Burgos, Ibérica de Soria, Meseta de Ávila, Sistema Central de Ávila, Norte de Burgos, Meseta de Salamanca, Sistema Central de Salamanca\n🟡 Aviso amarillo por oleaje: Litoral sur de Alicante, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Estrecho, Ceuta, Levante almeriense, Sol y Guadalhorce, Axarquía\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #ACoruña",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 93.167,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "aa028fa5af094ee6a293e6234989fe4a",
+   "request_id_logs": "aa028fa5af094ee6a293e6234989fe4a",
+   "job_id": "a687a749cf2b44818a2e0b0254e31693",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
