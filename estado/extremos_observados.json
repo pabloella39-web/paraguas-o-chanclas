@@ -1,18 +1,4 @@
 {
- "2026-12-14": {
-  "min": {
-   "valor": -6.7,
-   "sitio": "Puerto el Pico",
-   "zona": "Ávila",
-   "hora": "2026-12-14T08:00:00+0000"
-  },
-  "max": {
-   "valor": 24.4,
-   "sitio": "Adeje-caldera b",
-   "zona": "Santa Cruz de Tenerife",
-   "hora": "2026-12-14T15:00:00+0000"
-  }
- },
  "2026-12-15": {
   "min": {
    "valor": -7.7,
@@ -67,6 +53,20 @@
    "sitio": "Vallehermoso-dama",
    "zona": "San Cristóbal de La Laguna",
    "hora": "2026-12-18T14:00:00+0000"
+  }
+ },
+ "2026-12-19": {
+  "min": {
+   "valor": -0.2,
+   "sitio": "Martinet",
+   "zona": "Lleida",
+   "hora": "2026-12-19T01:00:00+0000"
+  },
+  "max": {
+   "valor": 20.7,
+   "sitio": "el Hierro",
+   "zona": "San Cristóbal de La Laguna",
+   "hora": "2026-12-18T23:00:00+0000"
   }
  }
 }
