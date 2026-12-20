@@ -1289,7 +1289,8 @@
   "7720917107509117718",
   "7720916687949071127",
   "7720953312373277462",
-  "7720962928933569319"
+  "7720962928933569319",
+  "7721298973886432022"
  ],
  "hechas": [
   {
@@ -2159,6 +2160,17 @@
    ],
    "motor": "solo texto",
    "resumen": "Hoy en Luque: 15°/8°, 88 % de lluvia → paraguas.",
+   "publicado": true
+  },
+  {
+   "fecha": "2026-12-20",
+   "clave": "granada|2026-12-20",
+   "lugar": "Granada",
+   "usuarios": [
+    "lolirodriguez047"
+   ],
+   "motor": "solo texto",
+   "resumen": "Hoy en Granada: 10°/6°, 78 % de lluvia → paraguas.",
    "publicado": true
   }
  ],
