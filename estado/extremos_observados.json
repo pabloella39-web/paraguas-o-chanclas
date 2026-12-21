@@ -57,10 +57,10 @@
  },
  "2026-12-21": {
   "min": {
-   "valor": -1.7,
-   "sitio": "Aguilar de Campoo",
-   "zona": "Palencia",
-   "hora": "2026-12-21T04:00:00+0000"
+   "valor": -1.8,
+   "sitio": "Sant Pau de Seguries",
+   "zona": "Girona",
+   "hora": "2026-12-21T06:00:00+0000"
   },
   "max": {
    "valor": 20.7,
