@@ -1,0 +1,167 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-22",
+ "caption": "⚠️ Aviso naranja por oleaje y viento en la costa mediterránea con la borrasca Charles\n\n🟠 Aviso naranja por oleaje: Poniente y Almería Capital, Ampurdán, Menorca, Norte y nordeste de Mallorca, Levante mallorquín, Sierra Tramontana, Melilla, Ibiza y Formentera, Almería\n🟠 Aviso naranja por viento: Litoral sur de Castellón, Costa granadina, Litoral norte de Castellón, Castellón de la Plana\n🟡 Aviso amarillo por viento: Valle del Almanzora y Los Vélez, Nacimiento y Campo de Tabernas, Poniente y Almería Capital, Altiplano de Murcia, Noroeste de Murcia, Vega del Segura, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Interior norte de Castellón, Gúdar y Maestrazgo, Prelitoral sur de Tarragona, Pirineo oscense, Prepirineo de Barcelona, Pirineo de Girona\n🟡 Aviso amarillo por oleaje: Campo de Cartagena y Mazarrón, Costa granadina, Sol y Guadalhorce, Axarquía, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral norte de Castellón, Litoral norte de Alicante, Litoral sur de Tarragona, Litoral sur de Girona, Litoral sur de Castellón, Litoral norte de Valencia, Litoral sur de Valencia\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Almería",
+ "titular": "CASTELLÓN: AVISO NARANJA",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 50.97,
+ "firma": "naranja:costeros:8|naranja:vientos:3",
+ "guion": {
+  "intro": "Aviso naranja en Valencia y Andalucía. Charles trae olas de 4 metros y rachas de 90 kilómetros por hora.",
+  "zonas": "Oleaje desde las seis de la mañana hasta el miércoles a medianoche en toda la costa de Ampurdán, Menorca, norte y nordeste de Mallorca, Levante mallorquín, Sierra Tramontana, Ibiza y Formentera. Y viento en todo el litoral de Castellón hasta las ocho de la tarde. El aviso es para toda la zona, también para los pueblos que no nombramos.",
+  "temporal": "Lluvia de hasta 7 litros en una hora en Álava, Vizcaya y Palencia. Rachas de 98 kilómetros por hora en Girona y Barcelona; el miércoles, 97 en Zaragoza.",
+  "zonas2": "Y nos vamos al sur: oleaje en Poniente y Almería Capital y Melilla, y viento en toda la Costa granadina: Motril, Adra, Almuñécar. El aviso es para toda la zona, también para los pueblos que no nombramos.",
+  "consejos": "Prepárate, toma precauciones y sigue la última predicción. Y si hay una emergencia, llama al 112.",
+  "cierre": "Pásaselo a quien esté en la costa."
+ },
+ "nivel_max": 2,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "naranja",
+   "zonas": [
+    "Costa - Poniente y Almería Capital",
+    "Costa - Ampurdán",
+    "Costa - Menorca",
+    "Costa - Norte y nordeste de Mallorca",
+    "Costa - Levante mallorquín",
+    "Costa - Sierra Tramontana",
+    "Costa - Melilla",
+    "Costa - Ibiza y Formentera"
+   ],
+   "ciudades": [
+    "Almería"
+   ],
+   "inicio": "2026-12-22T06:00:00+01:00",
+   "fin": "2026-12-23T23:59:59+01:00",
+   "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) y olas de 3 a 4 m."
+  },
+  {
+   "fenomeno": "vientos",
+   "nivel": "naranja",
+   "zonas": [
+    "Litoral sur de Castellón",
+    "Costa granadina",
+    "Litoral norte de Castellón"
+   ],
+   "ciudades": [
+    "Castellón de la Plana"
+   ],
+   "inicio": "2026-12-22T11:00:00+01:00",
+   "fin": "2026-12-22T19:59:59+01:00",
+   "descripcion": "Rachas máximas: 90 km/h. Se han observado rachas máximas de más de 90 km/h que pueden continuar hasta primera hora de la tarde, después volverán a bajar a unos 70 km/h."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-22T12:49:10.735Z"
+     },
+     "success": true,
+     "platform_post_id": "7722108791566667041",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7722108791566667041",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 11458252,
+     "post_title": "⚠️ Aviso naranja por oleaje y viento en la costa mediterránea con la borrasca Charles\n\n🟠 Aviso naranja por oleaje: Poniente y Almería Capital, Ampurdán, Menorca, Norte y nordeste de Mallorca, Levante mallorquín, Sierra Tramontana, Melilla, Ibiza y Formentera, Almería\n🟠 Aviso naranja por viento: Litoral sur de Castellón, Costa granadina, Litoral norte de Castellón, Castellón de la Plana\n🟡 Aviso amarillo por viento: Valle del Almanzora y Los Vélez, Nacimiento y Campo de Tabernas, Poniente y Almería Capital, Altiplano de Murcia, Noroeste de Murcia, Vega del Segura, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Interior norte de Castellón, Gúdar y Maestrazgo, Prelitoral sur de Tarragona, Pirineo oscense, Prepirineo de Barcelona, Pirineo de Girona\n🟡 Aviso amarillo por oleaje: Campo de Cartagena y Mazarrón, Costa granadina, Sol y Guadalhorce, Axarquía, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral norte de Castellón, Litoral norte de Alicante, Litoral sur de Tarragona, Litoral sur de Girona, Litoral sur de Castellón, Litoral norte de Valencia, Litoral sur de Valencia\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Almería",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 50.967,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7722108667134232609",
+     "request_id": "2dd99c78a99546319d62894fabb0236b",
+     "request_id_logs": "2dd99c78a99546319d62894fabb0236b",
+     "job_id": "9a8c52d4600c4ce4b83e34032cc9230b",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-22T12:49:10.735Z"
+   },
+   "request_id": "2dd99c78a99546319d62894fabb0236b"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "q3FWyH9_6sE",
+  "url": "https://youtube.com/shorts/q3FWyH9_6sE",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-22T12:50:23.104Z"
+   },
+   "success": true,
+   "platform_post_id": "18019298729763116",
+   "post_url": "https://www.instagram.com/reel/DhQF1imuQY0/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 11458252,
+   "post_title": "⚠️ Aviso naranja por oleaje y viento en la costa mediterránea con la borrasca Charles\n\n🟠 Aviso naranja por oleaje: Poniente y Almería Capital, Ampurdán, Menorca, Norte y nordeste de Mallorca, Levante mallorquín, Sierra Tramontana, Melilla, Ibiza y Formentera, Almería\n🟠 Aviso naranja por viento: Litoral sur de Castellón, Costa granadina, Litoral norte de Castellón, Castellón de la Plana\n🟡 Aviso amarillo por viento: Valle del Almanzora y Los Vélez, Nacimiento y Campo de Tabernas, Poniente y Almería Capital, Altiplano de Murcia, Noroeste de Murcia, Vega del Segura, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Interior norte de Castellón, Gúdar y Maestrazgo, Prelitoral sur de Tarragona, Pirineo oscense, Prepirineo de Barcelona, Pirineo de Girona\n🟡 Aviso amarillo por oleaje: Campo de Cartagena y Mazarrón, Costa granadina, Sol y Guadalhorce, Axarquía, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral norte de Castellón, Litoral norte de Alicante, Litoral sur de Tarragona, Litoral sur de Girona, Litoral sur de Castellón, Litoral norte de Valencia, Litoral sur de Valencia\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #Almería",
+   "post_caption": "⚠️ Aviso naranja por oleaje y viento en la costa mediterránea con la borrasca Charles\n\n🟠 Aviso naranja por oleaje: Poniente y Almería Capital, Ampurdán, Menorca, Norte y nordeste de Mallorca, Levante mallorquín, Sierra Tramontana, Melilla, Ibiza y Formentera, Almería\n🟠 Aviso naranja por viento: Litoral sur de Castellón, Costa granadina, Litoral norte de Castellón, Castellón de la Plana\n🟡 Aviso amarillo por viento: Valle del Almanzora y Los Vélez, Nacimiento y Campo de Tabernas, Poniente y Almería Capital, Altiplano de Murcia, Noroeste de Murcia, Vega del Segura, Valle del Guadalentín, Lorca y Águilas, Campo de Cartagena y Mazarrón, Interior norte de Castellón, Gúdar y Maestrazgo, Prelitoral sur de Tarragona, Pirineo oscense, Prepirineo de Barcelona, Pirineo de Girona\n🟡 Aviso amarillo por oleaje: Campo de Cartagena y Mazarrón, Costa granadina, Sol y Guadalhorce, Axarquía, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral norte de Castellón, Litoral norte de Alicante, Litoral sur de Tarragona, Litoral sur de Girona, Litoral sur de Castellón, Litoral norte de Valencia, Litoral sur de Valencia\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #Almería",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 50.967,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "4e91ae6f89134bc79fea5c8ef5f26d4e",
+   "request_id_logs": "4e91ae6f89134bc79fea5c8ef5f26d4e",
+   "job_id": "1d4e09d8d67b4839a9afce190bea628b",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
