@@ -54,5 +54,19 @@
    "zona": "San Cristóbal de La Laguna",
    "hora": "2026-12-21T13:00:00+0000"
   }
+ },
+ "2026-12-22": {
+  "min": {
+   "valor": -1.9,
+   "sitio": "Benasque",
+   "zona": "Huesca",
+   "hora": "2026-12-22T05:00:00+0000"
+  },
+  "max": {
+   "valor": 20.5,
+   "sitio": "el Hierro",
+   "zona": "San Cristóbal de La Laguna",
+   "hora": "2026-12-22T01:00:00+0000"
+  }
  }
 }
