@@ -1,0 +1,137 @@
+{
+ "tipo": "resto",
+ "fecha": "2026-12-23",
+ "caption": "Sol en Navidad y 8 litros en Bilbao el domingo ☀️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 24: máx. 22°\n☀️ Viernes 25: máx. 23°\n☀️ Sábado 26: máx. 23°\n☁️ Domingo 27: máx. 22° · lluvia en Bilbao, Santander\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "PARAGUAS, SOLO EL DOMINGO",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 110.17,
+ "guion": {
+  "intro": "El paraguas espera hasta el domingo en Bilbao. Y atento al final, que te cuento el mejor día de la semana y el que más te va a fastidiar.",
+  "avisos_jueves": "Aviso naranja por olas de 9 metros en Menorca. Amarillo por niebla en Burgos y León, y por polvo en Lanzarote y Fuerteventura. Lejos de los diques.",
+  "jueves": "Nochebuena seca casi en todas partes, así que disfrutad del festivo. Ayer Atzeneta del Maestrat, en Castellón, midió 73 km/h de racha. En el norte, 17 grados en A Coruña y olas de 3,7 metros, así que nada de paseos junto al mar. En el interior hace fresco, con Valladolid a 8 grados y los modelos bailando 7 en la máxima. Madrid, 13 con sol. Valencia y Almería, 18 grados, y Algeciras con rachas de 61 km/h. En Canarias, lloviznas en Las Palmas.",
+  "avisos_viernes": "Aviso naranja por viento en El Hierro, con rachas de 90 km/h. Amarillo por viento y polvo en Tenerife, Lanzarote y Fuerteventura, y niebla en León, Palencia y Salamanca.",
+  "viernes": "Navidad con sol, y a celebrarlo, que hoy toca. Alicante llega a 23 grados, la capital más calurosa. Madrid, 15. Valladolid, solo 8 grados y con dudas entre los modelos, así que chaqueta gorda.",
+  "sabado": "Sábado de San Esteban, festivo en Cataluña y Baleares, con 17 grados en Barcelona y sol y nubes en Palma, ideal para pasear. Valladolid, la capital más fría, baja a menos 2 grados, así que abrígate. Alicante sube a 23. Polvo en suspensión en Tenerife, Gran Canaria y Lanzarote.",
+  "domingo": "Domingo de paraguas en Bilbao, con 8 litros por metro cuadrado, y aquí todos los modelos coinciden. En el mapa de lluvia, el Cantábrico es lo más cargado, con Santander en unos 4 litros. Olas de 3,9 metros en el norte de Menorca y de más de 3 en Galicia y Cantabria. Madrid, seco, 13 grados.",
+  "general": "El mejor día, el viernes, con Navidad seca y 23 grados en Alicante. El peor, el domingo, con 8 litros en Bilbao y agua en todo el Cantábrico. Y el sábado, ojo al frío, con menos 2 grados en Valladolid.",
+  "cierre": "¿Qué plan tienes este finde? Sigue la cuenta para tener el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "la ficha de BALEARES no cabe junto a su zona y no se pone",
+   "la ficha de ANDALUCÍA no cabe junto a su zona y no se pone",
+   "la ficha de SALAMANCA no cabe junto a su zona y no se pone",
+   "plano casi quieto durante 27 s (desde el 0:14)"
+  ]
+ },
+ "primer_comentario": "¿Acerté en tu pueblo? Cuéntame cómo está el cielo por ahí y te doy la previsión de mañana 👀",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-23T19:28:15.589Z"
+     },
+     "success": true,
+     "platform_post_id": "7722583237997940007",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7722583237997940007",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 16353434,
+     "post_title": "Sol en Navidad y 8 litros en Bilbao el domingo ☀️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 24: máx. 22°\n☀️ Viernes 25: máx. 23°\n☀️ Sábado 26: máx. 23°\n☁️ Domingo 27: máx. 22° · lluvia en Bilbao, Santander\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 110.167,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7722582800888743969",
+     "first_comment_posted": true,
+     "request_id": "4ec42e5d80a34a5cbf1bcdd2cadf2ca6",
+     "request_id_logs": "4ec42e5d80a34a5cbf1bcdd2cadf2ca6",
+     "job_id": "36df1dc655494052b9410f50f6fa05bb",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-23T19:28:15.589Z"
+   },
+   "request_id": "4ec42e5d80a34a5cbf1bcdd2cadf2ca6"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "YQWwQIaKHmk",
+  "url": "https://youtube.com/shorts/YQWwQIaKHmk",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-23T19:29:44.366Z"
+   },
+   "success": true,
+   "platform_post_id": "18124822852966788",
+   "post_url": "https://www.instagram.com/reel/DhTYTR7hyqA/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 16353434,
+   "post_title": "Sol en Navidad y 8 litros en Bilbao el domingo ☀️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 24: máx. 22°\n☀️ Viernes 25: máx. 23°\n☀️ Sábado 26: máx. 23°\n☁️ Domingo 27: máx. 22° · lluvia en Bilbao, Santander\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Sol en Navidad y 8 litros en Bilbao el domingo ☀️☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 24: máx. 22°\n☀️ Viernes 25: máx. 23°\n☀️ Sábado 26: máx. 23°\n☁️ Domingo 27: máx. 22° · lluvia en Bilbao, Santander\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 110.167,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "b2971993aab947b6bc1eb8694b7285b6",
+   "request_id_logs": "b2971993aab947b6bc1eb8694b7285b6",
+   "job_id": "e0c3dcff04ea4caa89c083dda1aad5b9",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
