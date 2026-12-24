@@ -1,0 +1,147 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-24",
+ "caption": "⚠️ Aviso naranja por oleaje en Cádiz y Menorca hasta las 22:00 de hoy\n\n🟠 Aviso naranja por oleaje: Litoral gaditano, Menorca, Estrecho, Cádiz\n🟡 Aviso amarillo por oleaje: Norte y nordeste de Mallorca\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Cádiz",
+ "titular": "CÁDIZ: AVISO NARANJA",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 51.33,
+ "firma": "naranja:costeros:3",
+ "guion": {
+  "intro": "Cádiz y Menorca, atentos: aviso naranja por oleaje. Levante de 62 a 74 kilómetros por hora, fuerza 8, en el Estrecho.",
+  "zonas": "Afecta a todo el Litoral gaditano y a todo el Estrecho, con Cádiz y Rota, también a los pueblos que no se nombran. Desde ayer a las once de la mañana hasta casi las diez de esta noche. Sevilla, sin aviso, atenta.",
+  "temporal": "El viento pega fuerte en Cádiz: rachas de 86 kilómetros por hora a las ocho de la mañana y 83 a las tres de la tarde. A las once de la noche bajan a 74, y Málaga y Ceuta llegan a 57.",
+  "zonas2": "Y nos vamos a Baleares: aviso naranja por oleaje en toda Menorca, desde ayer a las once de la mañana hasta casi las diez de esta noche. En el norte y nordeste de Mallorca, aviso amarillo por oleaje. El aviso es para toda la zona, también para los pueblos que no nombramos.",
+  "consejos": "Prepárate y extrema las precauciones. Revisa la predicción de AEMET antes de salir. Si hay una emergencia, llama al 112.",
+  "cierre": "Pásaselo a quien esté en Cádiz o Menorca."
+ },
+ "nivel_max": 2,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "naranja",
+   "zonas": [
+    "Costa - Litoral gaditano",
+    "Costa - Menorca",
+    "Costa - Estrecho"
+   ],
+   "ciudades": [
+    "Cádiz"
+   ],
+   "inicio": "2026-12-23T11:00:00+01:00",
+   "fin": "2026-12-24T21:59:59+01:00",
+   "descripcion": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 62 a 74 km/h (fuerza 8)."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-24T08:26:08.253Z"
+     },
+     "success": true,
+     "platform_post_id": "7722783682129366311",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7722783682129366311",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 9785089,
+     "post_title": "⚠️ Aviso naranja por oleaje en Cádiz y Menorca hasta las 22:00 de hoy\n\n🟠 Aviso naranja por oleaje: Litoral gaditano, Menorca, Estrecho, Cádiz\n🟡 Aviso amarillo por oleaje: Norte y nordeste de Mallorca\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #Cádiz",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 51.334,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7722783352771807271",
+     "request_id": "3c2f6232a54641a8b57f1e383b157df3",
+     "request_id_logs": "3c2f6232a54641a8b57f1e383b157df3",
+     "job_id": "fc43524f9645428ea190014c78e7d44c",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-24T08:26:08.253Z"
+   },
+   "request_id": "3c2f6232a54641a8b57f1e383b157df3"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "f7VBugOaPUc",
+  "url": "https://youtube.com/shorts/f7VBugOaPUc",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-24T08:26:59.498Z"
+   },
+   "success": true,
+   "platform_post_id": "17915913720305222",
+   "post_url": "https://www.instagram.com/reel/DhUxUWIph4u/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 9785089,
+   "post_title": "⚠️ Aviso naranja por oleaje en Cádiz y Menorca hasta las 22:00 de hoy\n\n🟠 Aviso naranja por oleaje: Litoral gaditano, Menorca, Estrecho, Cádiz\n🟡 Aviso amarillo por oleaje: Norte y nordeste de Mallorca\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #Cádiz",
+   "post_caption": "⚠️ Aviso naranja por oleaje en Cádiz y Menorca hasta las 22:00 de hoy\n\n🟠 Aviso naranja por oleaje: Litoral gaditano, Menorca, Estrecho, Cádiz\n🟡 Aviso amarillo por oleaje: Norte y nordeste de Mallorca\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #Cádiz",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 51.334,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "6e1f8590c74746258bb63ccba9fbdb37",
+   "request_id_logs": "6e1f8590c74746258bb63ccba9fbdb37",
+   "job_id": "2f4fd822e73c404bbd28712f5cbf2530",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
