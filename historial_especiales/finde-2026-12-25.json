@@ -1,0 +1,130 @@
+{
+ "tipo": "finde",
+ "fecha": "2026-12-25",
+ "caption": "Málaga y Murcia a 23 grados el sábado y Bilbao con 6 litros el domingo 😎🌧️\n\nEl tiempo del fin de semana en España, 26-27 de diciembre 🇪🇸\n☀️ Mejor plan: Málaga (23° / 22°)\n🔥 Máxima del finde: 23° en Murcia\n🌧️ Lluvia en A Coruña, Bilbao, Oviedo\n\n#eltiempo #finde #tiempofindesemana #paraguasochanclas",
+ "titular": "MÁLAGA LLEGA A 23 GRADOS",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 89.57,
+ "guion": {
+  "intro": "Mañana toca paseo con 23 grados en Málaga. El domingo, eso sí, el norte se moja de verdad, y al final te cuento dónde está el mejor plan del finde.",
+  "sabado": "Sábado de sol casi en todas partes. Galicia y el Cantábrico, entre 15 y 17 grados, con A Coruña apenas en llovizna. Madrid 15, Toledo 16 y Badajoz 16. Ojo en Valladolid, Zamora y Palencia, con niebla, 7 grados de máxima y aviso amarillo, y avisos por frío en Burgos, León y Palencia, así que abrígate. Barcelona y Palma, en San Esteban festivo, 17 y 21 con sol. Murcia, la capital más calurosa, 23, y Málaga también. En Canarias, aviso amarillo por polvo en Tenerife, Gran Canaria y Lanzarote, y por viento en La Palma y El Hierro.",
+  "domingo": "El domingo el norte se moja. Bilbao recibe 6 litros por metro cuadrado y Santander tiene lluvia segura. Fíjate en el mapa de lluvia, lo más cargado está en el Cantábrico. Olas de 3,6 metros en A Coruña y 3,4 en Cantabria, lejos de los diques. Aviso amarillo por olas de 4 metros en Ampurdán, Mallorca y Menorca. Valladolid baja a menos 2 grados, la capital más fría.",
+  "general": "El mejor plan del finde está en Málaga, con 23 grados el sábado, 22 el domingo y ni una gota. Sofá y manta para Bilbao y Santander el domingo, y para Valladolid, que no pasa de 8 grados.",
+  "cierre": "¿Playa, monte o sofá este finde? Te leo, y sigue la cuenta para tener el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "plano casi quieto durante 36 s (desde el 0:10)"
+  ]
+ },
+ "primer_comentario": "¿Qué tal por tu ciudad? Escríbela y te digo si mañana sales con paraguas o con chanclas 👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-25T19:29:36.341Z"
+     },
+     "success": true,
+     "platform_post_id": "7723325719836757281",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7723325719836757281",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 13811786,
+     "post_title": "Málaga y Murcia a 23 grados el sábado y Bilbao con 6 litros el domingo 😎🌧️\n\nEl tiempo del fin de semana en España, 26-27 de diciembre 🇪🇸\n☀️ Mejor plan: Málaga (23° / 22°)\n🔥 Máxima del finde: 23° en Murcia\n🌧️ Lluvia en A Coruña, Bilbao, Oviedo\n\n#eltiempo #finde #tiempofindesemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 89.567,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7723325387819763745",
+     "first_comment_posted": true,
+     "request_id": "9bd32dff8b9b4b329a345e596f3efcf5",
+     "request_id_logs": "9bd32dff8b9b4b329a345e596f3efcf5",
+     "job_id": "29ed0244893c4811bc6e145530a5142a",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-25T19:29:36.341Z"
+   },
+   "request_id": "9bd32dff8b9b4b329a345e596f3efcf5"
+  }
+ },
+ "tipo_youtube": "finde",
+ "youtube": {
+  "id": "oKm74E-3m7Y",
+  "url": "https://youtube.com/shorts/oKm74E-3m7Y",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-25T19:30:53.873Z"
+   },
+   "success": true,
+   "platform_post_id": "18134345545853490",
+   "post_url": "https://www.instagram.com/reel/DhYiDKHqMkZ/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 13811786,
+   "post_title": "Málaga y Murcia a 23 grados el sábado y Bilbao con 6 litros el domingo 😎🌧️\n\nEl tiempo del fin de semana en España, 26-27 de diciembre 🇪🇸\n☀️ Mejor plan: Málaga (23° / 22°)\n🔥 Máxima del finde: 23° en Murcia\n🌧️ Lluvia en A Coruña, Bilbao, Oviedo\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempofindesemana #meteorologia",
+   "post_caption": "Málaga y Murcia a 23 grados el sábado y Bilbao con 6 litros el domingo 😎🌧️\n\nEl tiempo del fin de semana en España, 26-27 de diciembre 🇪🇸\n☀️ Mejor plan: Málaga (23° / 22°)\n🔥 Máxima del finde: 23° en Murcia\n🌧️ Lluvia en A Coruña, Bilbao, Oviedo\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiempofindesemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 89.567,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "df9273c6ff574d3e9043231378aa4117",
+   "request_id_logs": "df9273c6ff574d3e9043231378aa4117",
+   "job_id": "595c40ab18424ef488436e983fbb985a",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
