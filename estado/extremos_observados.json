@@ -1,18 +1,4 @@
 {
- "2026-12-21": {
-  "min": {
-   "valor": -1.9,
-   "sitio": "Sant Pau de Seguries",
-   "zona": "Girona",
-   "hora": "2026-12-21T09:00:00+0000"
-  },
-  "max": {
-   "valor": 26.0,
-   "sitio": "Vallehermoso-dama",
-   "zona": "San Cristóbal de La Laguna",
-   "hora": "2026-12-21T13:00:00+0000"
-  }
- },
  "2026-12-22": {
   "min": {
    "valor": -2.0,
@@ -67,6 +53,20 @@
    "sitio": "Esteribar Embalse de Eugi",
    "zona": "Navarra",
    "hora": "2026-12-25T02:00:00+0000"
+  }
+ },
+ "2026-12-26": {
+  "min": {
+   "valor": -3.3,
+   "sitio": "el Puente (casa Forestal)",
+   "zona": "Zamora",
+   "hora": "2026-12-26T00:00:00+0000"
+  },
+  "max": {
+   "valor": 24.2,
+   "sitio": "L?estartit",
+   "zona": "Girona",
+   "hora": "2026-12-25T23:00:00+0000"
   }
  }
 }
