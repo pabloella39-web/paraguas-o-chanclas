@@ -1,0 +1,138 @@
+{
+ "tipo": "semana",
+ "fecha": "2026-12-27",
+ "caption": "Nochevieja con 0 grados en Salamanca y casi 14 litros en Santander 🧣☔\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 28: máx. 21° · lluvia en Bilbao, Santander\n☁️ Martes 29: máx. 21°\n☁️ Miércoles 30: máx. 22° · lluvia en Oviedo, A Coruña\n☁️ Jueves 31: máx. 21° · lluvia en Santander, A Coruña\n🌧️ Viernes 1: máx. 19° · lluvia en Santander, Bilbao\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "NOCHEVIEJA A CERO GRADOS",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 126.2,
+ "guion": {
+  "intro": "Cero grados en Salamanca para despedir el año. Mañana arranca con aviso naranja por olas de 7 metros en el Ampurdán, el miércoles vuelve la lluvia al norte, y al final te digo qué día merece la pena salir y cuál se queda en casa.",
+  "avisos_lunes": "Aviso naranja por oleaje en el Ampurdán, con olas de 7 metros: nada de acercarse al mar. Amarillo por viento en Menorca y el Pirineo.",
+  "lunes": "Mañana, paraguas en el Cantábrico: Bilbao, 14 grados y lluvia segura con 4 litros; San Sebastián, 5 litros por metro cuadrado; Santander, posibles chubascos, porque los modelos no se ponen de acuerdo. Pamplona, 12 grados y llovizna; Logroño, 12. Galicia, seca pero con olas de 3,6 metros. Interior seco, con niebla en Segovia, Ávila y Palencia: Madrid 14 grados, Salamanca 11, chaqueta. Valencia y Sevilla, 18 grados. Las Palmas, 21.",
+  "martes": "Martes seco casi en todas partes, con niebla en Valladolid, León y el sur de Huesca, y olas de 3 metros en el Ampurdán. Salamanca, 9 grados, aunque los modelos bailan: chaqueta. Murcia, 19, y a tender la ropa.",
+  "avisos_miercoles": "Olas de hasta 4,6 metros en A Coruña y 4,1 en Asturias; nieve en Picos de Europa desde 1500 metros.",
+  "miercoles": "Vuelve la lluvia al norte: A Coruña, 7 litros por metro cuadrado, y aquí no hay duda; Oviedo, 6. Saca el paraguas. Madrid, seco con 11 grados. Tenerife, 22, la capital más calurosa.",
+  "avisos_jueves": "Olas de hasta 6,8 metros en Asturias y Cantabria; nieve desde 800 metros en la montaña de Lugo y León, y desde 900 en el Pirineo navarro.",
+  "jueves": "Nochevieja mojada en el Cantábrico: Santander, casi 14 litros, y aquí no hay duda; Oviedo, hasta 10. Fíjate en el mapa de lluvia: ahí cae lo gordo. Pamplona, 8 grados y 3 litros. Salamanca, la capital más fría, 0 grados. ¡Felicidades a todos!",
+  "avisos_viernes": "Olas de hasta 6,8 metros en Cantabria; nieve desde 800 metros en el Pirineo aragonés y navarro, hasta 16 centímetros.",
+  "viernes": "Año Nuevo con casi 13 litros por metro cuadrado en Santander y el interior helado: Griegos, en Teruel, el sitio más frío de España, baja a menos 4 grados. Abrígate bien. ¡Disfrutad del festivo!",
+  "general": "El mejor día, el martes: seco casi en todas partes y 19 grados en Murcia. El peor, el jueves: casi 14 litros en Santander, olas de 6,8 metros y 0 grados en Salamanca.",
+  "cierre": "¿Qué día te toca mojarte? Cuéntamelo y sigue la cuenta para tener el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "la ficha de SALAMANCA no cabe junto a su zona y no se pone",
+   "plano casi quieto durante 26 s (desde el 0:16)"
+  ]
+ },
+ "primer_comentario": "¿Llueve, hace sol o ni fu ni fa por tu pueblo? Dímelo y te cuento lo de mañana 🌤️",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-27T19:29:00.449Z"
+     },
+     "success": true,
+     "platform_post_id": "7724067640586603815",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7724067640586603815",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 22518380,
+     "post_title": "Nochevieja con 0 grados en Salamanca y casi 14 litros en Santander 🧣☔\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 28: máx. 21° · lluvia en Bilbao, Santander\n☁️ Martes 29: máx. 21°\n☁️ Miércoles 30: máx. 22° · lluvia en Oviedo, A Coruña\n☁️ Jueves 31: máx. 21° · lluvia en Santander, A Coruña\n🌧️ Viernes 1: máx. 19° · lluvia en Santander, Bilbao\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 126.2,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7724067349665630247",
+     "first_comment_posted": true,
+     "request_id": "7c73b506502d4300a1b4e397d504f614",
+     "request_id_logs": "7c73b506502d4300a1b4e397d504f614",
+     "job_id": "4d3d1888939a463ea4321d6ed27bb417",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-27T19:29:00.449Z"
+   },
+   "request_id": "7c73b506502d4300a1b4e397d504f614"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "JdzM9nQdAog",
+  "url": "https://youtube.com/shorts/JdzM9nQdAog",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-27T19:30:16.211Z"
+   },
+   "success": true,
+   "platform_post_id": "18187113361436997",
+   "post_url": "https://www.instagram.com/reel/DhdrkjJhsCk/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 22518380,
+   "post_title": "Nochevieja con 0 grados en Salamanca y casi 14 litros en Santander 🧣☔\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 28: máx. 21° · lluvia en Bilbao, Santander\n☁️ Martes 29: máx. 21°\n☁️ Miércoles 30: máx. 22° · lluvia en Oviedo, A Coruña\n☁️ Jueves 31: máx. 21° · lluvia en Santander, A Coruña\n🌧️ Viernes 1: máx. 19° · lluvia en Santander, Bilbao\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Nochevieja con 0 grados en Salamanca y casi 14 litros en Santander 🧣☔\n\nEl tiempo de la semana que viene en España 🇪🇸\n☁️ Lunes 28: máx. 21° · lluvia en Bilbao, Santander\n☁️ Martes 29: máx. 21°\n☁️ Miércoles 30: máx. 22° · lluvia en Oviedo, A Coruña\n☁️ Jueves 31: máx. 21° · lluvia en Santander, A Coruña\n🌧️ Viernes 1: máx. 19° · lluvia en Santander, Bilbao\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 126.2,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "33e7083fb3304bd7bff0902f2309ac4a",
+   "request_id_logs": "33e7083fb3304bd7bff0902f2309ac4a",
+   "job_id": "e2428372be644015bca42f0a096ba63f",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
