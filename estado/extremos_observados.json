@@ -1,18 +1,4 @@
 {
- "2026-12-24": {
-  "min": {
-   "valor": -5.7,
-   "sitio": "Puerto el Pico",
-   "zona": "Ávila",
-   "hora": "2026-12-24T07:00:00+0000"
-  },
-  "max": {
-   "valor": 25.4,
-   "sitio": "Vallehermoso-dama",
-   "zona": "San Cristóbal de La Laguna",
-   "hora": "2026-12-24T13:00:00+0000"
-  }
- },
  "2026-12-25": {
   "min": {
    "valor": -23.0,
@@ -67,6 +53,20 @@
    "sitio": "Vallehermoso-dama",
    "zona": "San Cristóbal de La Laguna",
    "hora": "2026-12-28T14:00:00+0000"
+  }
+ },
+ "2026-12-29": {
+  "min": {
+   "valor": -1.4,
+   "sitio": "el Puente (casa Forestal)",
+   "zona": "Zamora",
+   "hora": "2026-12-29T01:00:00+0000"
+  },
+  "max": {
+   "valor": 20.4,
+   "sitio": "el Hierro",
+   "zona": "San Cristóbal de La Laguna",
+   "hora": "2026-12-29T00:00:00+0000"
   }
  }
 }
