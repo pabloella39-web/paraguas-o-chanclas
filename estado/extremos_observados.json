@@ -57,10 +57,10 @@
  },
  "2026-12-29": {
   "min": {
-   "valor": -3.2,
+   "valor": -3.5,
    "sitio": "el Puente (casa Forestal)",
    "zona": "Zamora",
-   "hora": "2026-12-29T06:00:00+0000"
+   "hora": "2026-12-29T07:00:00+0000"
   },
   "max": {
    "valor": 20.4,
