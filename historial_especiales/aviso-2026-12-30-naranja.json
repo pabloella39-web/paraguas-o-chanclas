@@ -1,0 +1,154 @@
+{
+ "tipo": "aviso",
+ "fecha": "2026-12-30",
+ "caption": "⚠️ Aviso naranja por oleaje en Galicia y el Cantábrico: olas de hasta 8 metros\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, A Coruña\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+ "titular": "GALICIA: AVISO NARANJA",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 38.4,
+ "firma": "naranja:costeros:11",
+ "guion": {
+  "intro": "Aviso naranja por oleaje en Galicia. Olas de 6 a 8 metros que pueden barrer espigones y paseos marítimos.",
+  "zonas": "Desde las 00:00 del jueves y durante todo el día: A Mariña, Rías Baixas, Miño de Pontevedra, Noroeste, Oeste y Suroeste de A Coruña, litoral occidental y oriental asturiano, litoral cántabro, Bizkaia y Gipuzkoa. El aviso es para toda la zona, con A Coruña, Sanxenxo y Fisterra, entre otros. Atentos en Bilbao y Oviedo, sin aviso.",
+  "temporal": "La lluvia llega el miércoles a Vizcaya y Cantabria, y el jueves a Álava y Navarra. Rachas de 108 kilómetros por hora en Cantabria, León y Palencia a las siete.",
+  "consejos": "Prepárate y sigue la predicción de AEMET. Si hay una emergencia, llama al 112.",
+  "cierre": "Pásaselo a quien tengas en la costa."
+ },
+ "nivel_max": 2,
+ "avisos": [
+  {
+   "fenomeno": "costeros",
+   "nivel": "naranja",
+   "zonas": [
+    "Costa - Noroeste de A Coruña",
+    "Costa - Litoral cántabro",
+    "Costa - Gipuzkoa litoral",
+    "Costa - Bizkaia litoral",
+    "Costa - Litoral occidental asturiano",
+    "Costa - Litoral oriental asturiano",
+    "Costa - Oeste de A Coruña",
+    "Costa - Suroeste de A Coruña",
+    "Costa - A Mariña",
+    "Costa - Rias Baixas",
+    "Costa - Miño de Pontevedra"
+   ],
+   "ciudades": [
+    "A Coruña"
+   ],
+   "inicio": "2026-12-31T00:00:00+01:00",
+   "fin": "2026-12-31T23:59:59+01:00",
+   "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche."
+  }
+ ],
+ "control": {
+  "graves": [],
+  "avisos": []
+ },
+ "primer_comentario": null,
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-30T12:10:27.777Z"
+     },
+     "success": true,
+     "platform_post_id": "7725068015812840737",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7725068015812840737",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 7883395,
+     "post_title": "⚠️ Aviso naranja por oleaje en Galicia y el Cantábrico: olas de hasta 8 metros\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, A Coruña\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\n#aviso #AEMET #eltiempo #paraguasochanclas #ACoruña",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 38.4,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7725067840470157351",
+     "request_id": "5608367f13384366aa7c8ca990d162ea",
+     "request_id_logs": "5608367f13384366aa7c8ca990d162ea",
+     "job_id": "57c6592e6b7447c98eb721cdbf360502",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-30T12:10:27.777Z"
+   },
+   "request_id": "5608367f13384366aa7c8ca990d162ea"
+  }
+ },
+ "tipo_youtube": "aviso",
+ "youtube": {
+  "id": "u1lpiCxofRQ",
+  "url": "https://youtube.com/shorts/u1lpiCxofRQ",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-30T12:11:46.394Z"
+   },
+   "success": true,
+   "platform_post_id": "18140274079742830",
+   "post_url": "https://www.instagram.com/reel/DhknxXPhzaT/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 7883395,
+   "post_title": "⚠️ Aviso naranja por oleaje en Galicia y el Cantábrico: olas de hasta 8 metros\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, A Coruña\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #ACoruña",
+   "post_caption": "⚠️ Aviso naranja por oleaje en Galicia y el Cantábrico: olas de hasta 8 metros\n\n🟠 Aviso naranja por oleaje: Noroeste de A Coruña, Litoral cántabro, Gipuzkoa litoral, Bizkaia litoral, Litoral occidental asturiano, Litoral oriental asturiano, Oeste de A Coruña, Suroeste de A Coruña, A Mariña, Rias Baixas, Miño de Pontevedra, A Coruña\nℹ️ Fuente: AEMET. Sigue las indicaciones de Protección Civil. Emergencias: 112.\nMapa de núcleos: GeoNames (CC BY 4.0).\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#avisoaemet #eltiempo #previsiondeltiempo #tiempoespaña #ACoruña",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 38.4,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "71b2823514fa49548c6870aa0505aba7",
+   "request_id_logs": "71b2823514fa49548c6870aa0505aba7",
+   "job_id": "c3609e2ed0f440749f141b7e8fecb414",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
