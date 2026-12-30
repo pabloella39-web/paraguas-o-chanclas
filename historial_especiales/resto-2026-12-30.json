@@ -1,0 +1,142 @@
+{
+ "tipo": "resto",
+ "fecha": "2026-12-30",
+ "caption": "Olas de 8 metros mañana y casi 24 litros en Bilbao el sábado 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 31: máx. 21° · lluvia en Santander, Bilbao\n☁️ Viernes 1: máx. 20° · lluvia en A Coruña, S.C. Tenerife\n🌧️ Sábado 2: máx. 20° · lluvia en A Coruña, Oviedo\n🌧️ Domingo 3: máx. 20° · lluvia en Bilbao, Santander\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+ "titular": "OLAS DE 8 METROS",
+ "motor_voz": "edge-tts",
+ "origen_guion": "claude",
+ "duracion": 137.23,
+ "guion": {
+  "intro": "Olas de 8 metros mañana en el Cantábrico. Y el sábado, casi 24 litros por metro cuadrado en Bilbao. Al final de todo, el mejor y el peor día de la semana.",
+  "avisos_jueves": "Aviso naranja por olas de 8 metros en el litoral cántabro, Bizkaia, Gipuzkoa, el litoral asturiano, la costa gallega y las Rías Baixas. Lejos de diques y paseos. Nieve amarilla en Picos desde 1.100 metros.",
+  "jueves": "Y a celebrarlo, que hoy es Nochevieja. En el norte, paraguas: Santander y San Sebastián con 15 litros por metro cuadrado, Bilbao casi 10, aunque los modelos no se aclaran en Santander ni en Bilbao. Gijón, rachas de 54 kilómetros por hora. Interior seco y frío, con Salamanca en 1 grado de mínima; Madrid y Logroño, 10 grados sin lluvia. Mediterráneo y sur, secos, con 18 grados en Valencia y Murcia y 16 en Sevilla; ojo al viento en Tarragona, 64 kilómetros por hora. En las islas, Tenerife marca 21 grados, pero con lluvia, y Santa Cruz de La Palma, casi 7 litros. Tiende fuera, salvo en el norte.",
+  "avisos_viernes": "Aviso naranja por olas de 7 metros en Asturias, Cantabria, Bizkaia, Gipuzkoa, A Coruña y las Rías Baixas. Nieve amarilla en el Pirineo oscense y el Valle de Arán.",
+  "viernes": "Año Nuevo: disfrutad del festivo. Seco en casi todo el país, con sol en Sevilla, Málaga y Granada, y Madrid en 10 grados. Solo A Coruña tiene lluvia probable, con 91 por ciento, y Las Palmas, posibles chubascos de hasta 6 litros. Tiende sin miedo.",
+  "avisos_sabado": "Olas de hasta 5,6 metros en Galicia y el Cantábrico; ni te acerques al mar. Nieve floja en Picos desde 1.200 metros.",
+  "sabado": "Es el día más mojado. Fíjate en el mapa, en las zonas en verde y amarillo del Cantábrico caerán más de 15 litros: Bilbao 24, A Coruña 23, Santander 22 y Oviedo 20. En A Coruña todos los modelos coinciden. Salamanca también se moja, y en Madrid, posible llovizna con 10 grados. Levante y sur, secos y suaves, y Maspalomas, en Las Palmas, llega a 22 grados.",
+  "avisos_domingo": "Nieve en Picos de Europa desde 1.200 metros, hasta 18 centímetros, y en el Pirineo navarro desde 800 metros.",
+  "domingo": "Sigue el agua en el Cantábrico, con Santander en 21 litros, donde todos los modelos coinciden, y Bilbao casi 14. Bilbao se queda en 9 grados y Pamplona en 7, y Puigcerdà, en Girona, baja a -5. Sevilla y Málaga suben a 20. Saca la chaqueta gorda.",
+  "general": "El mejor día, el viernes, seco en casi todo el país, con 17 grados en Málaga y sol en el sur. El peor, el sábado, con casi 24 litros en Bilbao y lluvia en el norte y parte del interior.",
+  "cierre": "¿Terraza o sofá el viernes? Cuéntamelo y sígueme para tener el tiempo de cada día."
+ },
+ "control": {
+  "graves": [],
+  "avisos": [
+   "la ficha de ASTURIAS no cabe junto a su zona y no se pone",
+   "la ficha de PAÍS VASCO no cabe junto a su zona y no se pone",
+   "la ficha de CANTABRIA no cabe junto a su zona y no se pone",
+   "la ficha de CASTILLA Y LEÓN no cabe junto a su zona y no se pone",
+   "la ficha de CATALUÑA no cabe junto a su zona y no se pone",
+   "la ficha de ARAGÓN no cabe junto a su zona y no se pone",
+   "plano casi quieto durante 32 s (desde el 0:20)"
+  ]
+ },
+ "primer_comentario": "📍 Escribe tu pueblo y te digo si mañana toca paraguas o chanclas 👇",
+ "tiktok": {
+  "via": "upload-post",
+  "respuesta": {
+   "status": "completed",
+   "completed": 1,
+   "total": 1,
+   "results": [
+    {
+     "user_email": "tiempotiktok39@gmail.com",
+     "profile_username": "paraguasochanclas",
+     "platform": "tiktok",
+     "media_type": "video",
+     "upload_timestamp": {
+      "$date": "2026-12-30T19:28:27.636Z"
+     },
+     "success": true,
+     "platform_post_id": "7725180856247012647",
+     "post_url": "https://www.tiktok.com/@paraguasochanclas/video/7725180856247012647",
+     "error_message": null,
+     "error_signature": null,
+     "error_code": null,
+     "failure_stage": null,
+     "media_size_bytes": 18031525,
+     "post_title": "Olas de 8 metros mañana y casi 24 litros en Bilbao el sábado 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 31: máx. 21° · lluvia en Santander, Bilbao\n☁️ Viernes 1: máx. 20° · lluvia en A Coruña, S.C. Tenerife\n🌧️ Sábado 2: máx. 20° · lluvia en A Coruña, Oviedo\n🌧️ Domingo 3: máx. 20° · lluvia en Bilbao, Santander\n\n#eltiempo #tiempomañana #tiemposemana #paraguasochanclas",
+     "post_caption": "",
+     "is_async": true,
+     "dashboard": false,
+     "source": "api",
+     "client": "python_generic",
+     "client_version": null,
+     "video_was_transcoded": false,
+     "changes": [],
+     "prevalidation_metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration": 137.233333,
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+     },
+     "target_linkedin_page_id": null,
+     "original_publish_id": "v_pub_url~v2.7725180443028604967",
+     "first_comment_posted": true,
+     "request_id": "3d25d173d17641db95a4dd07c034d4f4",
+     "request_id_logs": "3d25d173d17641db95a4dd07c034d4f4",
+     "job_id": "b1ef2cb9d18b4e26973532ebe9ef9f2f",
+     "request_total_platforms": 1
+    }
+   ],
+   "external_id": null,
+   "last_update": {
+    "$date": "2026-12-30T19:28:27.636Z"
+   },
+   "request_id": "3d25d173d17641db95a4dd07c034d4f4"
+  }
+ },
+ "tipo_youtube": "semana",
+ "youtube": {
+  "id": "m70StE1YnVI",
+  "url": "https://youtube.com/shorts/m70StE1YnVI",
+  "canal": "Paraguas o Chanclas"
+ },
+ "instagram": {
+  "via": "upload-post",
+  "respuesta": {
+   "user_email": "tiempotiktok39@gmail.com",
+   "profile_username": "default",
+   "platform": "instagram",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-30T19:30:01.058Z"
+   },
+   "success": true,
+   "platform_post_id": "18153285646583951",
+   "post_url": "https://www.instagram.com/reel/DhlZ5cnhAuG/",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 18031525,
+   "post_title": "Olas de 8 metros mañana y casi 24 litros en Bilbao el sábado 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 31: máx. 21° · lluvia en Santander, Bilbao\n☁️ Viernes 1: máx. 20° · lluvia en A Coruña, S.C. Tenerife\n🌧️ Sábado 2: máx. 20° · lluvia en A Coruña, Oviedo\n🌧️ Domingo 3: máx. 20° · lluvia en Bilbao, Santander\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "post_caption": "Olas de 8 metros mañana y casi 24 litros en Bilbao el sábado 🌊☔\n\nLo que queda de semana y el finde en España 🇪🇸\n☁️ Jueves 31: máx. 21° · lluvia en Santander, Bilbao\n☁️ Viernes 1: máx. 20° · lluvia en A Coruña, S.C. Tenerife\n🌧️ Sábado 2: máx. 20° · lluvia en A Coruña, Oviedo\n🌧️ Domingo 3: máx. 20° · lluvia en Bilbao, Santander\n\nPrevisión del tiempo en España con datos de AEMET · Sigue la cuenta para el parte de cada día\n\n#eltiempo #previsiondeltiempo #tiempoespaña #tiemposemana #meteorologia",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "python_generic",
+   "client_version": null,
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration": 137.233333,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "request_id": "af15b0c859824a82bc43c63eb289a19e",
+   "request_id_logs": "af15b0c859824a82bc43c63eb289a19e",
+   "job_id": "926c4f79446840229346360e21e7a63d",
+   "request_total_platforms": 1
+  }
+ },
+ "voz": "masculina"
+}
